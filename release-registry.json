@@ -386,8 +386,8 @@
     },
     {
       "path": "claude-api/SKILL.md",
-      "version": "1.0.2",
-      "sha256": "2a8f4d4498c76fc34cc74abc1b778f947fb60d9dce1b311ac5685997c13632b1",
+      "version": "1.0.3",
+      "sha256": "4010d3d69c947f54b9575af6035f86a79c44e138c1ab6ede6d70bfc7218ccf5e",
       "source": "claude-api/SKILL.md",
       "guide": "claude-api/README.md"
     },

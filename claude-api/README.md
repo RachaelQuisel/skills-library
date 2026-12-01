@@ -15,3 +15,5 @@ Select this skill and describe your request. The assistant uses the information 
 The [working instructions](SKILL.md) describe the skill's steps, required tools, and limits.
 
 The [technical guide and examples](TECHNICAL-GUIDE.md) retain the earlier detailed documentation.
+
+For fast mode, check [Anthropic's current availability table](https://platform.claude.com/docs/en/build-with-claude/fast-mode#availability) for your provider and model before following the [migration checklist](shared/model-migration.md#fast-mode-migration).
