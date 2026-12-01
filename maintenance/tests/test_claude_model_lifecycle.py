@@ -28,6 +28,28 @@ def model_ids(cell):
 
 
 class ClaudeModelLifecycleTests(unittest.TestCase):
+    def test_fast_mode_guidance_uses_live_availability_without_model_pins(self):
+        skill_root = SHARED.parent
+        availability = "https://platform.claude.com/docs/en/build-with-claude/fast-mode#availability"
+        sections = {
+            skill_root / "SKILL.md": r"## Fast Mode \(Quick Reference\)\n(.*?)(?=\n\*\*Priority Tier|\n---)",
+            SHARED / "model-migration.md": r"### Fast mode migration\n(.*?)(?=\n### )",
+            SHARED / "platform-availability.md": r"(\| &nbsp;&nbsp;Fast mode[^\n]+)",
+            SHARED / "managed-agents-core.md": r"(For fast mode,[^\n]+)",
+            SHARED / "managed-agents-api-reference.md": r"(\*\*Model shorthand:\*\*[^\n]+)",
+            skill_root / "csharp" / "claude-api" / "README.md": r"## Fast Mode\n(.*?)(?=\n## )",
+        }
+
+        for path, pattern in sections.items():
+            with self.subTest(path=path):
+                match = re.search(pattern, path.read_text(encoding="utf-8"), re.S)
+                self.assertIsNotNone(match)
+                guidance = match.group(1)
+                self.assertIn(availability, guidance)
+                self.assertNotRegex(guidance, r"(?i)\bclaude-(?:fable|haiku|mythos|opus|sonnet)-\d")
+                self.assertNotRegex(guidance, r"(?i)\b(?:fable|haiku|mythos|opus|sonnet)\s+\d")
+                self.assertNotIn("fast-mode-2026-02-01", guidance)
+
     def test_45_retirements_and_recommendations_agree(self):
         catalog = (SHARED / "models.md").read_text(encoding="utf-8")
         migration = (SHARED / "model-migration.md").read_text(encoding="utf-8")
