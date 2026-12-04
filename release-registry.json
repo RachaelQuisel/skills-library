@@ -1002,8 +1002,8 @@
     },
     {
       "path": "rubric/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "53a5c74a4f18d1734107c05e72b0d2b30f991f003df0d0a28668d8f18fee05d4",
+      "version": "1.0.2",
+      "sha256": "6def21cfd87b684cb9584cf803e4f0dae8b204936efe74f4db4fde0318f1f98d",
       "source": "rubric/SKILL.md",
       "guide": "rubric/README.md"
     },

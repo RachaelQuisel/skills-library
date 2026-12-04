@@ -1,6 +1,6 @@
 ---
 name: rubric
-version: 1.0.1
+version: 1.0.2
 description: Build a plan or specification, create a task-specific grading rubric, grade the first draft honestly, and revise it before presenting the final result. Use when the user invokes `$rubric`, asks for the rubric workflow, requests an ultrathought self-correction loop, or wants a project-tracking table evaluated and improved.
 ---
 
@@ -37,7 +37,8 @@ When the artifact is a Deliverables, Pain Points, Decisions Log, Outcomes, or Ta
 ### Scope deliverables correctly
 
 - Treat a deliverable as a client-facing pain-point fix, including an interface, automation, schema change, integration, form, PDF template, or data migration that closes a documented pain point.
-- Exclude vision, PRD, discovery documents, demo scripts, walkthrough videos, build plans, migration field references, and internal dry-run test scripts. These explain how work was done rather than what the client received.
+- Exclude vision, PRD, discovery documents, demo scripts, build plans, migration field references, and internal dry-run test scripts. These explain how work was done rather than what the client received.
+- Count a training or walkthrough video made for the client as a deliverable. Rachael decided this on 2026-12-03.
 - Count schema or library tables when they enable a pain-point fix. Treat meta-tracking tables as deliverables.
 
 ### Count and deduplicate
