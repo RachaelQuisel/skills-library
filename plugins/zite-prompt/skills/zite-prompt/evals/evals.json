@@ -36,6 +36,12 @@
       "prompt": "Write the first Zite prompt for a new inventory app built on our Airtable base. It lists items and lets staff update stock counts. No table holds people.",
       "expected_output": "A first prompt that starts with the universal preamble with FULL NAMES, EDITING NAMES, and the name tests deleted, lists the fields the app cannot save, and gives the items list search, filters, and sort tied to field IDs.",
       "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Write a Zite prompt to fix our Airtable orders list. The Open filter uses filterByFormula. It matches 235 orders, but the list and count show only 100.",
+      "expected_output": "The prompt keeps the same filter on every request, passes each returned offset to the next request, and stops when there is no offset. With pages of 100, 100, and 35 orders, the list and count include all 235 matches. The same rule applies when the filter is cleared.",
+      "files": []
     }
   ]
 }

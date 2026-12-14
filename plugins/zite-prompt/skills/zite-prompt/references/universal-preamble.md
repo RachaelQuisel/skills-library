@@ -65,7 +65,7 @@ SEARCH, FILTERS, AND SORT ON EVERY LIST
 - Every page that lists records has a search box. It searches the record's name and any other field staff look records up by, such as phone or email.
 - Every list has a filter for each field it is grouped by, each status or select field it shows, and a date range for each date it shows. Skip a filter the list has no field for.
 - Every list can be sorted by the dates it shows. The date staff act on, such as a due date, sorts first.
-- Search and filters cover every matching record in Airtable. Airtable returns 100 records per request, so follow its offset to load every page, or search with filterByFormula. Escape quotes and backslashes in search text before putting it in a formula.
+- Search and filters cover every matching record in Airtable. Airtable returns up to 100 records per page. For every list request, including searches that use `filterByFormula`, keep the same filters and pass the returned `offset` to the next request. Stop only when Airtable returns no `offset`. Escape quotes and backslashes in search text before putting it in a formula.
 - On a page for members, applicants, contractors, or the public:
   - Records about a person, and contact details, are limited to the signed-in person's own.
   - Shared content, such as activities or events, lists for everyone.

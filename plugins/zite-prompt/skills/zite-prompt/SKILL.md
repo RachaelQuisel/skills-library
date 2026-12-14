@@ -1,6 +1,6 @@
 ---
 name: zite-prompt
-version: 1.3.0
+version: 1.3.1
 description: "Create lean, paste-ready prompts for Zite. Use whenever the user asks what to tell Zite, asks for a Zite prompt, wants a Zite prompt shortened or corrected, or is stepping through a Zite build by pasting prompts into Zite. Keep expensive Zite usage focused on implementation: resolve research, codebase questions, schema details, conflicts, and known IDs outside Zite first, and ask the user when a genuine product decision or missing fact remains."
 ---
 
@@ -97,7 +97,7 @@ These defaults apply when a prompt creates a page or a list, or changes how a li
 - **Missing fields:** skip a filter or sort the list has no field for.
 - **Field IDs:** name the field ID behind every search, filter, and sort. For a value the page works out, such as a due date, say it is worked out on the page.
 - **Visible:** filters are shown on screen. Each has a toggle, a clear-filter button, or a count of hidden records.
-- **All records:** search and filters cover every record, not only the first page Airtable returns.
+- **All records:** search and filters cover every matching record. For both filtered and unfiltered lists, keep the same query and pass each returned `offset` to the next request until Airtable returns no `offset`. This also applies when using `filterByFormula`.
 
 ## Write the prompt as a brief
 
