@@ -64,6 +64,11 @@
           "source_path": "plugins/zite-prompt/skills/zite-prompt/references/examples.md",
           "mode": "exact"
         },
+        "skills/zite-prompt/references/universal-preamble.md": {
+          "repository": "RachaelQuisel/Skills",
+          "source_path": "plugins/zite-prompt/skills/zite-prompt/references/universal-preamble.md",
+          "mode": "exact"
+        },
         "source-manifests/claude.json": {
           "repository": "RachaelQuisel/Skills",
           "source_path": "plugins/zite-prompt/.claude-plugin/plugin.json",

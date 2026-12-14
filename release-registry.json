@@ -95,7 +95,7 @@
     {
       "name": "zite-prompt",
       "root": "plugins/zite-prompt",
-      "version": "1.0.5",
+      "version": "1.3.0",
       "manifests": [
         "plugins/zite-prompt/plugin.json",
         "plugins/zite-prompt/.claude-plugin/plugin.json",
@@ -869,8 +869,8 @@
     },
     {
       "path": "plugins/zite-prompt/skills/zite-prompt/SKILL.md",
-      "version": "1.0.5",
-      "sha256": "d4c59558966a163b061a817d98fa56b9a71169e9772b127b3750135e33b48be2",
+      "version": "1.3.0",
+      "sha256": "b69b906a5083e754779fcefb5279bd1e292ee64b38f878c9f28c994b167cd66b",
       "source": "plugins/zite-prompt/skills/zite-prompt/SKILL.md",
       "guide": "plugins/zite-prompt/skills/zite-prompt/README.md"
     },
