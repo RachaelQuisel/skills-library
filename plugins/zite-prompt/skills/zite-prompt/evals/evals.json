@@ -3,8 +3,8 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Write the next Zite prompt to build the mobile cleaner scheduling screen. Airtable, GitHub, and Twilio are already connected. Use the field IDs we already verified. I only want the interface built right now, not SMS or new schema.",
-      "expected_output": "One compact paste-ready Zite prompt that uses existing IDs and references, focuses only on the interface, does not re-explain integrations, and does not ask Zite to research or report.",
+      "prompt": "Write the next Zite prompt for a mock-up of the mobile cleaner scheduling screen. I want to approve the layout before anything saves. Airtable, GitHub, and Twilio are already connected. Use the field IDs we already verified. Leave out SMS and new schema.",
+      "expected_output": "One compact paste-ready Zite prompt for a mock-up that uses existing IDs and references, focuses only on the interface, defers saving, SMS, and schema changes because the user asked for a mock-up, does not re-explain integrations, and does not ask Zite to research or report.",
       "files": []
     },
     {
@@ -17,6 +17,24 @@
       "id": 3,
       "prompt": "Give me the Zite prompt to update the cleaner cascade to the current order. Check GitHub first because there are old versions in the repo.",
       "expected_output": "Resolve the current implementation from GitHub outside Zite, then return only the implementation prompt. The Zite prompt itself should not ask Zite to compare versions, investigate GitHub history, or produce a report.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Here is the daily email report our Airtable automation sends about registrations that need a follow-up note. Write a Zite prompt to build it as a report page in our existing Reports app.",
+      "expected_output": "One paste-ready Zite prompt that uses table and field IDs, has a search on the person's name, filters on each grouping, status, or date field shown, and a sort by due date, and gives staff an action that saves to a named Airtable table and fields. It does not say the page is read-only or must not write to Airtable.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Write a Zite prompt to fix the banner that overlaps the heading on the Activities list page on phones. Just that fix.",
+      "expected_output": "One short Zite prompt that fixes only the banner overlap. It does not add search, filters, sort, or Airtable saving, because the prompt does not create or change a list.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Write the first Zite prompt for a new inventory app built on our Airtable base. It lists items and lets staff update stock counts. No table holds people.",
+      "expected_output": "A first prompt that starts with the universal preamble with FULL NAMES, EDITING NAMES, and the name tests deleted, lists the fields the app cannot save, and gives the items list search, filters, and sort tied to field IDs.",
       "files": []
     }
   ]

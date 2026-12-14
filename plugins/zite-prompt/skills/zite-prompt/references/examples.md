@@ -2,10 +2,9 @@
 
 Use these examples to learn the workflow. They are not live instructions. Project IDs below came from the supplied La Maison example and have not been revalidated by packaging this plugin.
 
-## 1. Build the visible interface first
+## 1. A mock-up the user asked for
 
-
-User wants the first La Maison cleaner scheduling screen built.
+The user wants to see the first La Maison cleaner scheduling screen before anything is wired. This is the only case where a prompt defers saving to Airtable.
 
 > Build the first version of the **La Maison contractor scheduling interface**.
 >
@@ -16,19 +15,19 @@ User wants the first La Maison cleaner scheduling screen built.
 > - `src/v1.html`
 > - `docs/design-schema.md`
 >
-> Use Airtable base `appExample0000155`.
+> Use Airtable base `appHGrlcFtobZhuRz`.
 >
 > Relevant fields:
-> - Cleaning table: `tblExample0000156`
-> - Date: `fldExample0000157`
-> - Cleaner: `fldExample0000158`
-> - Inspector: `fldExample0000159`
-> - Start time: `fldExample0000160`
-> - End time: `fldExample0000161`
+> - Cleaning table: `tblCBDcALpBjdz0qB`
+> - Date: `fldiX2VGCV2O3S6CM`
+> - Cleaner: `fldcbczu1xMOgfbFW`
+> - Inspector: `fldayjr9mcT8RcTur`
+> - Start time: `fldMYE5OEwgmRNLrs`
+> - End time: `fldhhWXmxOnn8o9z0`
 >
 > Build a mobile screen with one or multiple assignment cards. Each card should show the date and time and have clear **Accept** and **Reject** controls.
 >
-> Match the reference design closely. For this step, focus on the working visual interface and responsive mobile layout. Do not send Twilio messages or create new Airtable fields or tables yet.
+> Mock it up first. Match the reference design closely. For this step, focus on the visual interface and responsive mobile layout. Each cleaner sees only their own assignments. Accept and Reject do not save yet. Do not send Twilio messages or create new Airtable fields or tables yet.
 
 
 ## 2. Shorten an overbuilt prompt
@@ -64,3 +63,25 @@ Return only:
 Context: A new screen exists only in Zite. The user cannot identify it, and no repository export or screenshot is available. Identifying it is required for the requested change.
 
 A narrow discovery prompt may ask Zite to identify that screen. Do not bundle an integration audit, project history, or planning report. Do not claim to have inspected it yourself.
+
+## 6. A report page still saves to Airtable and gets search and filters
+
+Context: The user asks to turn an emailed daily report into a Zite page. The report lists people whose follow-up note is coming due. The email automation only reads data. That does not make the page read-only.
+
+Avoid: "This page is read-only. Never write to Airtable." Avoid leaving search and filters out because the user did not list them.
+
+Return a prompt shaped like this, with the real IDs:
+
+> Add a page **Follow-ups Due** to this Reports app. Staff log each follow-up from the page into Airtable.
+>
+> Relevant IDs: Registrations `tblXXX` (Person `fldXXX`, Created `fldXXX`, Agency `fldXXX`), Notes `tblXXX` (Person `fldXXX`, Date `fldXXX`, Author `fldXXX`, Body `fldXXX`).
+>
+> [The due-date rule and the exclusions, stated once.]
+>
+> Sections: Due today, Due next business day, Due later.
+>
+> Search by person name `fldXXX` and phone `fldXXX`. Filter by agency `fldXXX`, section (worked out on the page), and registration date range `fldXXX`. Sort by due date (worked out on the page), soonest first.
+>
+> At the bottom, show how many registrations each exclusion hides.
+>
+> A **Log note** button on each row opens a form (Author, Date, Body). Saving it creates one Notes record linked to the person, and the person drops off the list. Do not edit or delete existing records.
