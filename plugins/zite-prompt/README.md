@@ -14,11 +14,11 @@ The included [examples](skills/zite-prompt/references/examples.md) cover La Mais
 ## Install in Claude Code
 
 ```text
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install zite-prompt@rachael-quisel-skills
 ```
 
-Use `/zite-prompt:zite-prompt` or ask for a Zite prompt in plain English. Repository access is required. Installation has not been tested in this build environment.
+Use `/zite-prompt:zite-prompt` or ask for a Zite prompt in plain English. Installation has not been tested in this build environment.
 
 ## Connections and limits
 
@@ -26,7 +26,7 @@ This is an instruction-only plugin. It does not bundle GitHub, Airtable, Twilio,
 
 It drafts prompts without executing them in Zite. Execution requires a separate user request. It does not create tables, send messages, or install integrations by itself.
 
-The standalone skill at `zite-prompt/` remains available for existing users. Keep its instructions, references, and evaluation cases in sync with this packaged copy.
+The [Zite Prompt instructions](skills/zite-prompt/SKILL.md) and references are included in this package.
 
 ## Validation status
 

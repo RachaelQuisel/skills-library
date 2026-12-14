@@ -34,4 +34,4 @@ The host's enabled tools and permissions determine which actions the plugin can 
 
 ## Contact
 
-Through the repository's [issue tracker](https://github.com/RachaelQuisel/Skills/issues).
+Through the repository's [issue tracker](https://github.com/RachaelQuisel/skills-library/issues).

@@ -18,7 +18,7 @@
       }
     }
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/automation-briefing",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/automation-briefing",
   "keywords": [
     "automation",
     "no-code",
@@ -32,6 +32,6 @@
   ],
   "license": "MIT",
   "name": "automation-briefing",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "version": "1.0.5"
 }

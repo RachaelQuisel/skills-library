@@ -27,8 +27,8 @@
     "Pipedream",
     "Fillout"
   ],
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/automation-briefing",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/automation-briefing",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "MIT",
   "skills": "./skills"
 }

@@ -8,4 +8,4 @@ When authorized, the assistant sends the brief to the configured Slack direct me
 
 Store only necessary report content and delivery metadata. Keep credentials in the host's credential manager. Do not place tokens, client records, private conversation content, or personal recipient settings in this distributable plugin. Remove archived reports or Slack messages through the respective service to delete them; disconnect integrations to revoke further access.
 
-Report issues through the repository's [issue tracker](https://github.com/RachaelQuisel/Skills/issues).
+Report issues through the repository's [issue tracker](https://github.com/RachaelQuisel/skills-library/issues).

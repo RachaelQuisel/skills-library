@@ -12,4 +12,4 @@ The README's dollar-prefixed skill name is Codex invocation syntax. It does not 
 
 Outputs remain in the selected project, local output folder, messaging destination and host conversation under their retention policies. The plugin does not create a publisher copy. Account-specific schedules and channel identifiers are not part of this distributed package.
 
-Questions can be sent through the private Skills repository's issue tracker: https://github.com/RachaelQuisel/Skills/issues
+Use the [public issue tracker](https://github.com/RachaelQuisel/skills-library/issues) for questions. Omit personal information, customer data and credentials.

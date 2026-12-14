@@ -6,8 +6,8 @@
   "author": {
     "name": "Rachael Quisel"
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/client-docs",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/client-docs",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "UNLICENSED",
   "keywords": [
     "client-docs",
@@ -22,7 +22,7 @@
     "tasks",
     "transcripts"
   ],
-  "documentationUrl": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/client-docs#readme",
-  "supportUrl": "https://github.com/RachaelQuisel/Skills/issues",
-  "privacyPolicyUrl": "https://github.com/RachaelQuisel/Skills/blob/main/plugins/client-docs/PRIVACY.md"
+  "documentationUrl": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/client-docs#readme",
+  "supportUrl": "https://github.com/RachaelQuisel/skills-library/issues",
+  "privacyPolicyUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/client-docs/PRIVACY.md"
 }

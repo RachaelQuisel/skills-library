@@ -9,7 +9,7 @@ Reviewed October 11, 2026 with Publish a Plugin, Ghibli Icon Maker and Voice Ali
 | Update Automation Catalog | automation-catalog | plugins/automation-catalog |
 | Check Catalog Reports | automation-catalog-failure-check | plugins/automation-catalog-failure-check |
 
-Both are private review version 0.2.0. Their shared marketplace is rachael-quisel-skills. The catalog identifier stays unchanged so existing references still work. Display names use plain English.
+This historical review covered version 0.2.0. See the [current packages](../../plugins/) for the latest files. Their shared marketplace is rachael-quisel-skills. The catalog identifier stays unchanged so existing references still work. Display names use plain English.
 
 ## Verified here
 
@@ -26,11 +26,11 @@ Both are private review version 0.2.0. Their shared marketplace is rachael-quise
 
 Claude Code is not installed in this environment. The official strict validator, marketplace installation, plugin loading and Claude runtime evaluation have not run. Local preflight and offline tests are not substitutes for those checks.
 
-The repository is private. The packages retain all rights and do not grant a public license. Public distribution terms and a release version must be selected before public submission. The packages have not been submitted, approved or listed in Anthropic's directory.
+The reviewed repository was private. The current package files are public on GitHub. The packages retain all rights and do not grant a public license. Public distribution terms and a release version must be selected before public submission. The packages have not been submitted, approved or listed in Anthropic's directory.
 
 ## Claude verification steps
 
-Use a checkout of the feat/automation-catalog-plugin branch in an authorized Claude Code environment. Run these commands from the repository root. Use Claude Code 2.1.281 or later so directory listing fields are recognized.
+Use a checkout of the public `RachaelQuisel/skills-library` main branch in an authorized Claude Code environment. Run these commands from the repository root. Use Claude Code 2.1.281 or later so directory listing fields are recognized.
 
 ```sh
 claude --version

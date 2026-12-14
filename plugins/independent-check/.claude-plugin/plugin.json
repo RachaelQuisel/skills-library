@@ -6,8 +6,8 @@
   "author": {
     "name": "Rachael Quisel"
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/independent-check",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/independent-check",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "UNLICENSED",
   "keywords": [
     "verification",
@@ -18,7 +18,7 @@
     "automation-check"
   ],
   "icon": "./icon.png",
-  "documentationUrl": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/independent-check#readme",
-  "supportUrl": "https://github.com/RachaelQuisel/Skills/issues/new",
-  "privacyPolicyUrl": "https://github.com/RachaelQuisel/Skills/blob/main/plugins/independent-check/PRIVACY.md"
+  "documentationUrl": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/independent-check#readme",
+  "supportUrl": "https://github.com/RachaelQuisel/skills-library/issues/new",
+  "privacyPolicyUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/independent-check/PRIVACY.md"
 }

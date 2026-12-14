@@ -44,7 +44,12 @@ For an approved recurring run, use one saved status record and at most five tota
 
 ## Installation and review
 
-This package is in a private draft pull request. It has not been submitted to Anthropic or tested through a Claude installation. See the repository's [marketplace review notes](../../deployments/automation-catalog/marketplace-review.md).
+The source is public. Review the [license](LICENSE) before installing. See the [original review notes](../../deployments/automation-catalog/marketplace-review.md) for the checks performed at that time.
+
+```sh
+claude plugin marketplace add RachaelQuisel/skills-library
+claude plugin install automation-catalog@rachael-quisel-skills
+```
 
 The Claude manifest is in .claude-plugin. Portable and Codex manifests are also included. The repository-level marketplace lists both plugins. Each host still needs its own connections and permissions.
 
@@ -61,6 +66,6 @@ Use a new output directory for another run. The example is fictional. Its author
 
 ## Maintenance
 
-Version: 0.2.0, a private review version. Owner: Rachael Quisel. Report problems in the existing Skills repository. Include the version, expected result, actual result and sanitized evidence. Do not include credentials or private client details in a public issue.
+Rachael Quisel maintains this package. [Report a problem](https://github.com/RachaelQuisel/skills-library/issues). Include the version, expected result, actual result and sanitized evidence. Do not include credentials or private client details in a public issue.
 
 Review changes before adopting an update. Keep the previous commit for rollback. Restoring a plugin does not undo documents or messages it changed. The included tests are separate from the repository's top-level maintained-skills tests.

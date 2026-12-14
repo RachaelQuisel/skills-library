@@ -2,6 +2,13 @@
 
 An evidence-based review and repair workflow for prior assistant work, illustrated by a tiny smiling eraser clearing a pencil scribble.
 
+## Install in Claude Code
+
+```sh
+claude plugin marketplace add RachaelQuisel/skills-library
+claude plugin install find-fix-mistakes@rachael-quisel-skills
+```
+
 ## Included skills
 
 - **Mistakes** reviews the request, evidence, actions, and claimed results. It hands substantiated findings to the bundled Fix Mistakes skill in the same turn.
@@ -24,7 +31,7 @@ Official packaging instructions: https://developers.openai.com/plugins/build/plu
 
 ## Source and releases
 
-Version: **1.0.4**. This folder is the canonical source for the complete plugin: both skills, their interface files, all three manifests, the icon, and the privacy guide. [Open the source on GitHub](https://github.com/RachaelQuisel/Skills/tree/main/plugins/find-fix-mistakes). The repository is private, so access is required.
+Version: **1.0.4**. This folder is the canonical source for the complete plugin: both skills, their interface files, all three manifests, the icon, and the privacy guide. [Open the source on GitHub](https://github.com/RachaelQuisel/skills-library/tree/main/plugins/find-fix-mistakes). The package is available in the public repository.
 
 Edit this source first. Keep the package and both skill versions together in the repository's `release-registry.json`, run the release and maintenance checks, and update the existing built plugin from this folder. Compare the saved archive with the source before marking the release synchronized. Update the existing catalog entry rather than adding a duplicate.
 

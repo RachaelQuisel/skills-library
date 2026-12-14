@@ -12,4 +12,4 @@ GitHub retains commits, issues, workflow logs, and artifacts according to the re
 
 Notification delivery requires a separately configured destination. The agent must state the destination and verify it before claiming alerts are active. Credentials must stay in the host's supported secret store and must not be pasted into skill files or chat.
 
-These are instructions, not technical access controls. The host's enabled tools and permissions determine which actions are possible. Contact the maintainer through the repository's [issue tracker](https://github.com/RachaelQuisel/Skills/issues).
+These are instructions, not technical access controls. The host's enabled tools and permissions determine which actions are possible. Contact the maintainer through the repository's [issue tracker](https://github.com/RachaelQuisel/skills-library/issues).

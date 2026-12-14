@@ -66,8 +66,14 @@ Each writing skill has a finished example for a made-up client in its `reference
 
 ## Install
 
-- **Claude Code:** `/plugin install client-docs --marketplace RachaelQuisel/Skills`
-- **claude.ai and Claude Desktop:** open Customize, then Plugins, then Add, then Add marketplace, and enter `RachaelQuisel/Skills`; then install Client Docs.
+For Claude Code, use the public marketplace.
+
+```sh
+claude plugin marketplace add RachaelQuisel/skills-library
+claude plugin install client-docs@rachael-quisel-skills
+```
+
+For Claude apps that support adding a marketplace, enter `RachaelQuisel/skills-library` and choose Client Docs.
 
 ## Maintenance
 

@@ -24,9 +24,9 @@ Claude CLI validation and installation were unavailable because the CLI is not i
 
 ```text
 claude plugin validate plugins/skillkeeper --strict
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install skillkeeper@rachael-quisel-skills
 claude plugin details skillkeeper
 ```
 
-The repository remains private and proprietary. This review does not submit the plugin to Anthropic's directory, establish directory approval, certify live integrations, or prove alert delivery. Public distribution and license permissions require a separate publication decision.
+The source is now public on GitHub. The license remains proprietary. This review does not submit the plugin to Anthropic's directory, establish directory approval, certify live integrations, or prove alert delivery. Public distribution and license permissions require a separate publication decision.

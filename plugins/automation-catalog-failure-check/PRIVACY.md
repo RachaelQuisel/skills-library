@@ -10,4 +10,4 @@ The instructions require audience checks, minimal disclosure and verified delive
 
 The plugin has no publisher copy of this content. Outputs remain in the selected messaging service, private delivery record and host conversation under their retention policies. Personal task and channel identifiers stay outside the distributed package.
 
-Questions can be sent through the private Skills repository's issue tracker: https://github.com/RachaelQuisel/Skills/issues
+Use the [public issue tracker](https://github.com/RachaelQuisel/skills-library/issues) for questions. Omit personal information, customer data and credentials.
