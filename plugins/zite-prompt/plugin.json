@@ -16,7 +16,7 @@
       }
     }
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/zite-prompt",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/zite-prompt",
   "keywords": [
     "zite",
     "prompts",
@@ -26,6 +26,6 @@
   ],
   "license": "UNLICENSED",
   "name": "zite-prompt",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "version": "1.3.1"
 }

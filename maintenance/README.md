@@ -1,7 +1,7 @@
 # Maintaining this skill collection
 
 Owner and final update decision: **Rachael Quisel (@RachaelQuisel)**.
-Support intake: [report a skill problem](https://github.com/RachaelQuisel/Skills/issues/new?template=skill-maintenance.yml).
+Support intake: [report a skill problem](https://github.com/RachaelQuisel/skills-library/issues/new).
 The assigned owner coordinates fixes. The hourly Skill Check Alerts task is authorized to investigate confirmed failures and prepare fixes on separate branches. It opens draft pull requests for Rachael's review. This is not a promised response-time contract.
 
 ## What is set up
@@ -18,8 +18,8 @@ The assigned owner coordinates fixes. The hourly Skill Check Alerts task is auth
 ## Where to see updates
 
 - **Slack:** [La Maison #automations](https://example.slack.com/archives/C0EXAMPLE01) receives one opening message per unresolved problem and one verified recovery notice. Repeated failed runs, repair progress, and healthy unchanged checks stay quiet.
-- **Reports:** [Skill checks in GitHub Actions](https://github.com/RachaelQuisel/Skills/actions/workflows/release-consistency.yml) holds combined release, inventory, and regression results. Downloads are retained for 30 days.
-- **Proposed fixes:** [Pull requests](https://github.com/RachaelQuisel/Skills/pulls) hold changes for Rachael to review. Repair attempt records stay on the candidate branch and are linked from the pull request.
+- **Reports** — See [GitHub Actions](https://github.com/RachaelQuisel/skills-library/actions) for runs on this repository.
+- **Proposed fixes:** [Pull requests](https://github.com/RachaelQuisel/skills-library/pulls) hold changes for Rachael to review. Repair attempt records stay on the candidate branch and are linked from the pull request.
 - **Fallback:** If Slack delivery fails, the task reports the problem in ChatGPT.
 
 The [manual Slack delivery test](https://example.slack.com/archives/C0EXAMPLE01/p1791738615563109) was sent and read back on October 11, 2026. This verifies that message, not future scheduled delivery or the full automatic repair process.
@@ -89,7 +89,7 @@ The current GitHub collection and copies imported into ChatGPT/Claude are separa
 
 ## Current coverage and limits
 
-The initial 31 existing checks covered 22 audit-plugin/Execute cases and 9 Acuity export cases. The 9 Acuity export cases were retired on 2026-10-13 with the `addtoacuity` skill (see `archive/README.md`), so 22 remain; `baseline-report.json` predates that retirement. The maintenance tests cover freshness, missing owners or skills, missing README files, result interpretation, skipped or deleted tests, safe version preparation, and failure-alert decisions. See `baseline-report.json` for the latest local result and source revision. [The first cloud run](https://github.com/RachaelQuisel/Skills/actions/runs/38143233364) succeeded. The current run history is the source for later checks.
+The initial 31 existing checks covered 22 audit-plugin/Execute cases and 9 Acuity export cases. The 9 Acuity export cases were retired on 2026-10-13 with the `addtoacuity` skill (see `archive/README.md`), so 22 remain; `baseline-report.json` predates that retirement. The maintenance tests cover freshness, missing owners or skills, missing README files, result interpretation, skipped or deleted tests, safe version preparation, and failure-alert decisions. See `baseline-report.json` for the latest local result and source revision. The first cloud run succeeded in the original repository. The current run history is the source for later checks.
 
 Other skills' existing tests are not yet wired into this runner. No claim is made that all historical fixes have regression coverage, all registered skills work, or that there is paid support. Expanding behavioral coverage and mapping supported environments remain explicit maintenance work.
 

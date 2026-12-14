@@ -6,8 +6,8 @@
   "author": {
     "name": "Rachael Quisel"
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/automation-briefing",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/automation-briefing",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "MIT",
   "keywords": [
     "automation",
@@ -21,7 +21,7 @@
     "Fillout"
   ],
   "icon": "./icon.png",
-  "documentationUrl": "https://github.com/RachaelQuisel/Skills/blob/main/plugins/automation-briefing/README.md",
-  "supportUrl": "https://github.com/RachaelQuisel/Skills/issues",
-  "privacyPolicyUrl": "https://github.com/RachaelQuisel/Skills/blob/main/plugins/automation-briefing/PRIVACY.md"
+  "documentationUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/automation-briefing/README.md",
+  "supportUrl": "https://github.com/RachaelQuisel/skills-library/issues",
+  "privacyPolicyUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/automation-briefing/PRIVACY.md"
 }

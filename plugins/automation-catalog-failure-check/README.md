@@ -26,12 +26,17 @@ A scheduled check uses its saved settings. It reports missing settings rather th
 
 ## Installation and review
 
-Version: 0.2.0, a private review version. The package is in a draft pull request. It has not been submitted to Anthropic or tested through a Claude installation. See the repository's [marketplace review notes](../../deployments/automation-catalog/marketplace-review.md).
+The source is public. Review the [license](LICENSE) before installing. See the [original review notes](../../deployments/automation-catalog/marketplace-review.md) for the checks performed at that time.
 
-The repository-level marketplace lists this plugin and Update Automation Catalog. The checker can inspect an existing compatible catalog report without installing the updater.
+```sh
+claude plugin marketplace add RachaelQuisel/skills-library
+claude plugin install automation-catalog-failure-check@rachael-quisel-skills
+```
+
+The marketplace lists this plugin and Automation Metadata Maker. The checker can inspect an existing compatible catalog report without installing the updater.
 
 ## Maintenance
 
-Owner: Rachael Quisel. Report problems at https://github.com/RachaelQuisel/Skills/issues. Include the version, expected result, actual result and sanitized evidence. Keep private client details and credentials out of public issues.
+Owner: Rachael Quisel. Report problems at https://github.com/RachaelQuisel/skills-library/issues. Include the version, expected result, actual result and sanitized evidence. Keep private client details and credentials out of public issues.
 
 Review changes before adopting an update. Keep the previous commit for rollback. Reverting the plugin does not remove alerts already sent.

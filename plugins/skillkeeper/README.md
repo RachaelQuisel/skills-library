@@ -50,7 +50,7 @@ Use the plugin when someone asks to maintain, audit, test, version, release, rol
 
 The plugin does not approve or install updates on its own. It does not treat a recent file edit as compatibility evidence. A passing fixture test does not prove that a live integration works. Missing telemetry does not prove success. The responsible owner decides whether to adopt or roll back a release.
 
-The current reference implementation is in the repository's [maintenance folder](https://github.com/RachaelQuisel/Skills/tree/main/maintenance). It is separate from the installed plugin. Its workflow covers registered suites, not every live use of every skill.
+The current reference implementation is in the repository's [maintenance folder](https://github.com/RachaelQuisel/skills-library/tree/main/maintenance). It is separate from the installed plugin. Its workflow covers registered suites, not every live use of every skill.
 
 For this repository's configured routine, see [where to see updates](../../maintenance/README.md#where-to-see-updates) and the [notification and repair policy](../../maintenance/notification-policy.json). The existing task sends short updates to La Maison Slack #automations, prepares fixes for review, and stops after three unsuccessful repair attempts. Rachael still approves merging. These are this repository's settings, not behavior enabled by installing the plugin.
 
@@ -58,10 +58,10 @@ Installing Skillkeeper does not start scheduled checks or failure alerts. Those 
 
 ## Installation
 
-This repository is private. Install only from an account that already has access.
+The source is public. Review the [license](LICENSE) before installing.
 
 ```text
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install skillkeeper@rachael-quisel-skills
 claude plugin details skillkeeper
 ```
@@ -74,4 +74,4 @@ See [PRIVACY.md](PRIVACY.md). This package contains instructions and documentati
 
 ## Package status
 
-Version 1.0.1. The package is private and proprietary. Anthropic directory submission and official Claude installation testing remain unverified. See the [validation record](docs/validation.md).
+The package is publicly viewable and remains proprietary. Anthropic directory submission and official Claude installation testing remain unverified. See the [validation record](docs/validation.md).

@@ -60,10 +60,10 @@ See [the shipped assertion kinds and what is out of scope](skills/independent-ch
 
 ## Installation
 
-This repository is private. Install only from an account that already has access.
+The source is public. Review the [license](LICENSE) before installing.
 
 ```text
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install independent-check@rachael-quisel-skills
 claude plugin details independent-check
 ```
@@ -91,4 +91,4 @@ See [PRIVACY.md](PRIVACY.md). This package contains instructions and executable 
 
 ## Package status
 
-Version 1.0.0. Private and proprietary. The shipped rehearsal has been run against both fixtures and produces the expected exit codes (0 for good, 2 for bad). Local validation only; no directory submission has been made.
+The package is publicly viewable and remains proprietary. The shipped rehearsal has been run against both fixtures and produces the expected exit codes (0 for good, 2 for bad). Local validation only; no directory submission has been made.

@@ -19,11 +19,11 @@ The Claude CLI is unavailable in the build environment. Run the official validat
 ```text
 claude plugin validate plugins/automation-briefing --strict
 claude plugin validate . --strict
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install automation-briefing@rachael-quisel-skills
 claude plugin details automation-briefing
 ```
 
 Invoke the briefing with a draft-only request first. Then verify delivery and archive readback against disposable, explicitly authorized test destinations. Repeat the same dated run and verify that it returns the existing links without another message or report. Exercise a send timeout and an inaccessible DM history; uncertain delivery must not trigger an automatic resend.
 
-Scheduling is supplied separately by the host. This package does not prove unattended Claude execution, install a scheduler, or replace an existing one. Actual connected-tool behavior and Anthropic directory submission remain untested. The containing repository is private; directory distribution requires a separate publication decision and review.
+Scheduling is supplied separately by the host. This package does not prove unattended Claude execution, install a scheduler, or replace an existing one. Actual connected-tool behavior and Anthropic directory submission remain untested. The source repository is public. Directory distribution requires a separate decision and review.

@@ -6,8 +6,8 @@
   "author": {
     "name": "Rachael Quisel"
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/feat/automation-catalog-plugin/plugins/automation-catalog-failure-check",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/automation-catalog-failure-check",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "UNLICENSED",
   "keywords": [
     "automation",
@@ -17,7 +17,7 @@
     "monitoring"
   ],
   "icon": "./icon.png",
-  "documentationUrl": "https://github.com/RachaelQuisel/Skills/blob/feat/automation-catalog-plugin/plugins/automation-catalog-failure-check/README.md",
-  "supportUrl": "https://github.com/RachaelQuisel/Skills/issues",
-  "privacyPolicyUrl": "https://github.com/RachaelQuisel/Skills/blob/feat/automation-catalog-plugin/plugins/automation-catalog-failure-check/PRIVACY.md"
+  "documentationUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/automation-catalog-failure-check/README.md",
+  "supportUrl": "https://github.com/RachaelQuisel/skills-library/issues",
+  "privacyPolicyUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/automation-catalog-failure-check/PRIVACY.md"
 }

@@ -7,7 +7,7 @@ Each skill lives in its own folder and contains a `SKILL.md` plus optional `refe
 ## Where things live
 
 - This repo is the one public home for every skill. Each skill has one folder at the top level.
-- Each plugin has its own repo. `.claude-plugin/marketplace.json` installs each of those plugins from its repo.
+- The [plugin marketplace](.claude-plugin/marketplace.json) points to public repositories and to packages in [plugins](plugins/). Each package keeps its own license.
 - A skill that ships inside a plugin is edited here. The same change is then copied to the plugin's repo. No script makes that copy yet.
 - Ten plugins still have a folder in `plugins/`. Eight of them have no repo of their own yet: `automation-briefing`, `automation-catalog`, `automation-catalog-failure-check`, `client-docs`, `find-fix-mistakes`, `independent-check`, `skillkeeper` and `zite-prompt`. The other two, `github-portfolio-builder` and `github-portfolio-review`, have repos with a different layout.
 - Client names, people's names, email addresses, phone numbers and workspace IDs in this repo are dummy data.
@@ -15,10 +15,10 @@ Each skill lives in its own folder and contains a `SKILL.md` plus optional `refe
 
 ## Skillkeeper plugin
 
-[Skillkeeper](plugins/skillkeeper/README.md) packages the maintained-skills routine as a private Claude Code plugin. It inventories skill ownership and versions, preserves sanitized regression cases, separates offline checks from live compatibility evidence, prepares controlled updates and rollbacks, and explains failures without guessing their cause.
+[Skillkeeper](plugins/skillkeeper/README.md) packages the maintained-skills routine as a Claude Code plugin. It inventories skill ownership and versions, preserves sanitized regression cases, separates offline checks from live compatibility evidence, prepares controlled updates and rollbacks, and explains failures without guessing their cause.
 
 ```text
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install skillkeeper@rachael-quisel-skills
 ```
 
@@ -29,6 +29,7 @@ The plugin is instruction-only. The repository workflow and ChatGPT alert task r
 [Zite Prompt](plugins/zite-prompt/README.md) creates lean, paste-ready prompts using verified facts and known IDs. It includes examples for interface builds, prompt shortening, and missing decisions.
 
 ```text
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install zite-prompt@rachael-quisel-skills
 ```
 
@@ -172,7 +173,7 @@ Read [how the maintenance routine works](maintenance/Skills-HowItWorks-2026-10-1
 | [Automation Metadata Maker](plugins/automation-catalog/README.md) | Find accessible automations and update their guides, categories, tags and approved Slack messages. |
 | [Automation Catalog Failure Check](plugins/automation-catalog-failure-check/README.md) | Check for missing catalog reports and send known failures or blockers to an approved channel. |
 
-Both have matching Soft Index icons and plain-English instructions. The repository marketplace lists both packages. They are private review versions, not approved Anthropic directory listings. See the [marketplace review](deployments/automation-catalog/marketplace-review.md) for validation results and remaining Claude checks.
+Both have matching Soft Index icons and plain-English instructions. The repository marketplace lists both packages. Their source is public. Check the license in each folder before use. GitHub availability does not imply Anthropic directory approval. See the [marketplace review](deployments/automation-catalog/marketplace-review.md) for validation results and remaining Claude checks.
 
 The [configured cloud routines](deployments/automation-catalog/README.md) run on Mondays at 5 AM and 6 AM Pacific. Generic plugin installation does not create these schedules. Package tests run separately from the top-level maintained-skills collection.
 

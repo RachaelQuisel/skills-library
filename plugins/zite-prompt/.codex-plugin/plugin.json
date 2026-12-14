@@ -21,8 +21,8 @@
     "interfaces",
     "airtable"
   ],
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/zite-prompt",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/zite-prompt",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "UNLICENSED",
   "skills": "./skills"
 }

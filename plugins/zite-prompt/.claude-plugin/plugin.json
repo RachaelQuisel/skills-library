@@ -6,8 +6,8 @@
   "author": {
     "name": "Rachael Quisel"
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/zite-prompt",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/zite-prompt",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "UNLICENSED",
   "keywords": [
     "zite",
@@ -16,7 +16,7 @@
     "interfaces",
     "airtable"
   ],
-  "documentationUrl": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/zite-prompt#readme",
-  "supportUrl": "https://github.com/RachaelQuisel/Skills/issues",
-  "privacyPolicyUrl": "https://github.com/RachaelQuisel/Skills/blob/main/plugins/zite-prompt/PRIVACY.md"
+  "documentationUrl": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/zite-prompt#readme",
+  "supportUrl": "https://github.com/RachaelQuisel/skills-library/issues",
+  "privacyPolicyUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/zite-prompt/PRIVACY.md"
 }

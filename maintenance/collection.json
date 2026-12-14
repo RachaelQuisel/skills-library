@@ -2,7 +2,7 @@
   "schema_version": 1,
   "baseline_commit": "a8fcd2160b4e52ab595cd193d96cd91fd22a9eaf",
   "owner": "RachaelQuisel",
-  "support_url": "https://github.com/RachaelQuisel/Skills/issues/new?template=skill-maintenance.yml",
+  "support_url": "https://github.com/RachaelQuisel/skills-library/issues/new",
   "freshness_days": 7,
   "update_policy": "manual-opt-in",
   "skills": [

@@ -26,10 +26,10 @@ Ask for an automation brief or run it through an existing cloud schedule. The pl
 
 ## Install
 
-This repository is a private Claude Code marketplace. You need repository access.
+The Claude Code marketplace is public on GitHub.
 
 ```text
-claude plugin marketplace add RachaelQuisel/Skills
+claude plugin marketplace add RachaelQuisel/skills-library
 claude plugin install automation-briefing@rachael-quisel-skills
 claude plugin details automation-briefing
 ```
@@ -46,4 +46,4 @@ See the [privacy notice](PRIVACY.md) for details about the information it reads,
 
 ## Release status
 
-Version 1.0.1 includes plain-English instructions based on Voice Align. It is a private package. It has not been approved for Anthropic's directory. Local package checks do not prove that installation or a live run works. See the [validation record](docs/validation.md).
+The public package includes plain-English instructions based on Voice Align. It has not been approved for Anthropic's directory. Local package checks do not prove that installation or a live run works. See the [validation record](docs/validation.md).

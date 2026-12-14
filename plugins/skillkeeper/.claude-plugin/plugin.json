@@ -6,8 +6,8 @@
   "author": {
     "name": "Rachael Quisel"
   },
-  "homepage": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/skillkeeper",
-  "repository": "https://github.com/RachaelQuisel/Skills",
+  "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/skillkeeper",
+  "repository": "https://github.com/RachaelQuisel/skills-library",
   "license": "UNLICENSED",
   "keywords": [
     "agent-skills",
@@ -18,7 +18,7 @@
     "audit"
   ],
   "icon": "./icon.png",
-  "documentationUrl": "https://github.com/RachaelQuisel/Skills/tree/main/plugins/skillkeeper#readme",
-  "supportUrl": "https://github.com/RachaelQuisel/Skills/issues/new?template=skill-maintenance.yml",
-  "privacyPolicyUrl": "https://github.com/RachaelQuisel/Skills/blob/main/plugins/skillkeeper/PRIVACY.md"
+  "documentationUrl": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/skillkeeper#readme",
+  "supportUrl": "https://github.com/RachaelQuisel/skills-library/issues/new",
+  "privacyPolicyUrl": "https://github.com/RachaelQuisel/skills-library/blob/main/plugins/skillkeeper/PRIVACY.md"
 }
