@@ -38,11 +38,11 @@ claude plugin install zite-prompt@rachael-quisel-skills
 
 | Skill | Purpose |
 |-------|---------|
-| **write-a-prd** | Create a PRD through user interview + codebase exploration, filed as a GitHub issue |
-| **prd-to-plan** | Turn a PRD into a phased implementation plan using tracer-bullet vertical slices |
-| **prd-to-issues** | Break a PRD into independently-grabbable GitHub issues |
+| **[write-a-prd](write-a-prd/SKILL.md)** | Turn project research and an interview into a product requirements document on GitHub. |
+| **[prd-to-plan](prd-to-plan/SKILL.md)** | Break a product requirements document into phases that each deliver a working result. |
+| **[prd-to-issues](prd-to-issues/SKILL.md)** | Turn requirements into GitHub issues that people can work on independently. |
 | **grill-me** | Stress-test a plan or design by interviewing relentlessly |
-| **request-refactor-plan** | Plan a refactor with tiny commits, filed as a GitHub issue |
+| **[request-refactor-plan](request-refactor-plan/SKILL.md)** | Plan small steps to improve existing code. |
 | **ubiquitous-language** | Extract a DDD-style glossary from conversation, saved to UBIQUITOUS_LANGUAGE.md |
 | **business-case** | Discovery call transcript to XRAY-branded business case (.docx) |
 | **business-requirements** | Elicit and capture business requirements (Vision & Scope) |
@@ -54,12 +54,12 @@ claude plugin install zite-prompt@rachael-quisel-skills
 | **explore-first** | Understand codebase and requirements before implementing |
 | **create-plan** | Produce a markdown execution plan with status tracking |
 | **zite-prompt** | Create compact, implementation-focused prompts for Zite while keeping research and decision-making outside Zite |
-| **execute** | Implement the plan step by step |
+| **[execute](execute/SKILL.md)** | Follow a plan and track each completed step. |
 | **workflow-orchestration** | Plan-first, verification, lessons, subagents for non-trivial tasks |
 | **review** | Code review checklist and output format |
 | **create-issue** | Fast capture of bugs/features mid-development |
 | **triage-issue** | Investigate a bug, find root cause, file a GitHub issue with TDD fix plan |
-| **qa** | Interactive QA session — report bugs conversationally, agent files GitHub issues |
+| **[qa](qa/SKILL.md)** | Turn reported bugs into GitHub issues. |
 | **explain-code** | Explain code with visual diagrams and analogies |
 | **peer-review** | Cross-model review (Codex/Gemini reviews Claude's work) |
 | **research** | Research using subagents (APIs, data, debugging, comparisons) |
@@ -73,7 +73,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 | **vibe-safe-auth** | Secure authentication patterns (login, sessions, CSRF) |
 | **vibe-safe-errors** | Secure error handling (no info leaks) |
 | **vibe-safe-upload** | Secure file upload handling (MIME validation, size limits) |
-| **git-guardrails-claude-code** | Block dangerous git commands via Claude Code hooks |
+| **[git-guardrails-claude-code](git-guardrails-claude-code/SKILL.md)** | Block risky Git commands in Claude Code. |
 
 ### Client & Operations (XRAY)
 
@@ -83,11 +83,13 @@ claude plugin install zite-prompt@rachael-quisel-skills
 | **kpi-report** | Generate KPI reference doc from discovery transcript |
 | **post-to-huddle** | Post updates to client Slack huddle channels |
 | **humanizing** | Rewrite text in Rachael's voice |
-| **insidery** | Rewrite text in XRAY engineering team voice |
+| **[dissonance-radar](dissonance-radar/SKILL.md)** | Review conversations for changes and missed questions |
+| **[write-soap-report](write-soap-report/SKILL.md)** | Turn session notes into a SOAP report |
+| **[insidery](xray-team-voice-shifter-local/SKILL.md)** | Rewrite an internal message in the XRAY engineering team’s voice. |
 | **internal-comms** | Internal comms (status reports, newsletters, FAQs) |
 | **xray-brand** | Apply XRAY 2026 brand identity to any output |
-| **xray-tasks** | Interact with the XRAY Task Inbox |
-| **task-check** | List active tasks from tasks.xray.tech |
+| **[create-task](create-task/SKILL.md)** | Add work to the XRAY Task Inbox. Replaces xray-tasks. |
+| **[fetch-tasks](fetch-tasks/SKILL.md)** | List tasks from the XRAY task hub. |
 | **new-account** | Log signups/subscriptions to Airtable |
 | **omni-prompt** | Generate Airtable Omni AI prompts for interfaces |
 
