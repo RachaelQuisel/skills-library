@@ -85,10 +85,10 @@ claude plugin install zite-prompt@rachael-quisel-skills
 | **humanizing** | Rewrite text in Rachael's voice |
 | **[dissonance-radar](dissonance-radar/SKILL.md)** | Review conversations for changes and missed questions |
 | **[write-soap-report](write-soap-report/SKILL.md)** | Turn session notes into a SOAP report |
-| **[insidery](xray-team-voice-shifter-local/SKILL.md)** | Rewrite an internal message in the XRAY engineering team’s voice. |
+| **[xray-team-voice-shifter-local](xray-team-voice-shifter-local/SKILL.md)** | Rewrite an internal message in the XRAY engineering team’s voice. |
 | **internal-comms** | Internal comms (status reports, newsletters, FAQs) |
 | **xray-brand** | Apply XRAY 2026 brand identity to any output |
-| **[create-task](create-task/SKILL.md)** | Add work to the XRAY Task Inbox. Replaces xray-tasks. |
+| **[create-task](create-task/SKILL.md)** | Add work to the XRAY Task Inbox. |
 | **[fetch-tasks](fetch-tasks/SKILL.md)** | List tasks from the XRAY task hub. |
 | **new-account** | Log signups/subscriptions to Airtable |
 | **omni-prompt** | Generate Airtable Omni AI prompts for interfaces |
