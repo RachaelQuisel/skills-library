@@ -273,30 +273,23 @@
       "guide": "applicant-csv-to-airtable-sync/README.md"
     },
     {
-      "path": "audit-airtable-automations-report/SKILL.md",
-      "version": "1.0.0",
-      "sha256": "d3166a9c6c8d3e0e3d31791aba05ef1677056b8c70481bc95522808fb19c076e",
-      "source": "audit-airtable-automations-report/SKILL.md",
-      "guide": "audit-airtable-automations-report/README.md"
-    },
-    {
       "path": "audit-airtable-automations/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "85960ba21f5777bfdaf5e8eecc542eba7767a5ddf0de64da11fa3264c02d7032",
+      "version": "1.1.0",
+      "sha256": "ada070be9d284d7baa89c149c261d840779336231f318b162f0a5785d687e917",
       "source": "audit-airtable-automations/SKILL.md",
       "guide": "audit-airtable-automations/README.md"
     },
     {
       "path": "audit-airtable-interfaces/SKILL.md",
-      "version": "1.0.0",
-      "sha256": "8cefb6f08e1ce7d53b4cc2c71e85b78378f8bafe3287a1e92088b662ef9b3772",
+      "version": "1.0.1",
+      "sha256": "bb51ac7805b923a9673bb1fe1eda596301c40dffdc69fda23b4372387b144154",
       "source": "audit-airtable-interfaces/SKILL.md",
       "guide": "audit-airtable-interfaces/README.md"
     },
     {
       "path": "audit-airtable-schema/SKILL.md",
-      "version": "1.0.0",
-      "sha256": "3b1d80257302274f4c273c1d0a34da61fa94132b412d53a052bca25e0dcaa50c",
+      "version": "1.0.1",
+      "sha256": "38a7d04ce74df99bc0c7f2a13c0af03de2ec801fc4a90c6727a7ee5fb2f6b007",
       "source": "audit-airtable-schema/SKILL.md",
       "guide": "audit-airtable-schema/README.md"
     },

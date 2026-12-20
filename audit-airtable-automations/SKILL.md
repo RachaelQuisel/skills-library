@@ -1,20 +1,24 @@
 ---
 name: audit-airtable-automations
-version: 1.0.1
+version: 1.1.0
 description: >
-  Build an inventory of every automation that touches a given Airtable base — Airtable-native
-  automations AND external automations (Zapier, Apps Script, Make, n8n, webhooks, custom
-  scripts) — and produce an Omni prompt that creates an `Automation Inventory` table in
-  the base, populated with one record per automation. Works on any Airtable base. Use
-  whenever the user asks to inventory, index, document, audit, list, map, or catalog the
-  automations in a base, even if they don't say "audit" — phrases like "what triggers X",
-  "what fires when Y happens", "automations review", or "map the automation cascade" all
-  belong here. Requires the Airtable MCP and Chrome DevTools MCP (with Airtable open and
-  authenticated in the browser).
+  Audit the automations that touch an Airtable base and produce one of two outputs. Inventory
+  table: an Omni prompt that creates an `Automation Inventory` table with one record per
+  automation, Airtable-native AND external (Zapier, Apps Script, Make, n8n, webhooks, custom
+  scripts). Written audit report (formerly the audit-airtable-automations-report skill): a
+  markdown document of trigger conditions, field writes, email recipients and the automation
+  cascade map. Works on any Airtable base. Use whenever the user asks to inventory, index,
+  document, audit, review, list, map, catalog, or understand the automations in a base, even if
+  they don't say "audit" — phrases like "what triggers X", "what fires when Y happens",
+  "automations review", "map the automation cascade", "what automations send emails to
+  partners?", or "document all automations before we do cleanup" all belong here. Requires the
+  Airtable MCP and Chrome DevTools MCP (with Airtable open and authenticated in the browser).
 compatibility:
   tools:
     - mcp__airtable-pat__list_tables
     - mcp__airtable-pat__describe_table
+    - mcp__airtable__list_tables
+    - mcp__airtable__describe_table
     - mcp__chrome-devtools__list_pages
     - mcp__chrome-devtools__navigate_page
     - mcp__chrome-devtools__list_network_requests
@@ -24,7 +28,7 @@ tags:
   - skill
 ---
 
-# Airtable Automation Inventory
+# Airtable Automations Audit
 
 ## Purpose in plain English
 
@@ -39,7 +43,24 @@ For a client-facing explanation, use ordinary words and the requested format. Ex
 Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
 
 
-This skill produces an **Omni prompt** at `airtable_audit/omni_prompt.md` that, when
+## Choose the output
+
+This skill makes two outputs from a scan of the automations in one base. Choose the output before starting.
+
+| The user asks for | Output | Where the steps are |
+|---|---|---|
+| An inventory, index, list, or catalog of the automations, an `Automation Inventory` table, or a record of the external automations (Zapier, Apps Script, Make, n8n, webhooks, custom scripts) | An Omni prompt at `airtable_audit/omni_prompt.md` that creates and fills the `Automation Inventory` table | This file, from "Inventory table" through "Output files" |
+| A written document or report, trigger conditions in full, email recipients, the automation cascade map, or a record of the automations before a cleanup | A markdown audit report at `airtable_audit/automations_audit.md` | `references/written-report.md` |
+
+If the request does not say which output is needed, ask one question: an inventory table in the base, a written audit report, or both.
+
+For both outputs, run one output from start to finish, then run the other. Each output saves its own `airtable_audit/raw_automations.json`, and the two files hold different data.
+
+---
+
+## Inventory table
+
+For the inventory table, this skill produces an **Omni prompt** at `airtable_audit/omni_prompt.md` that, when
 pasted into Airtable Omni inside the target base, creates an `Automation Inventory`
 table and populates it with one record per automation. It covers Airtable-native
 automations (discovered by scanning Airtable's internal API) AND external automations
@@ -453,7 +474,19 @@ Create the `airtable_audit/` directory if it doesn't exist.
 
 ---
 
+## Written audit report
+
+This output was the separate `audit-airtable-automations-report` skill until version 1.1.0.
+
+Read `references/written-report.md` in full before starting, then follow its phases in order. The written report is a markdown document at `airtable_audit/automations_audit.md`. It has a header and status banner, a summary table, a section for the automations that send email (recipients and subjects decoded into readable text), a cascade map that shows which automations could fire which others, and a breakdown of each automation with a link back to Airtable.
+
+The scripts for the written report are in `scripts/report/`. `scripts/fetch_automations.js` is the scan for the inventory table. `scripts/parse_and_write.py` is an older version of the report writer. The written report uses `scripts/report/parse_and_write.py`.
+
+---
+
 ## References
 
 - `scripts/fetch_automations.js` — fetches workflow list + per-workflow detail via v0.3 API
 - `references/external_inventory_template.md` — empty inventory scaffold for external automations
+- `references/written-report.md` — every step for the written audit report
+- `scripts/report/` — scripts for the written audit report: `normalize_workflows.py`, `parse_and_write.py`, `check_tables.py`, `fetch_view_filters.js`, `fetch_schema.js`, `fetch_automations.js`

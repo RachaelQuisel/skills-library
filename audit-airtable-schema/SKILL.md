@@ -1,6 +1,6 @@
 ---
 name: audit-airtable-schema
-version: 1.0.0
+version: 1.0.1
 description: >
   Audit the complete schema of an Airtable base — every table, every field — and map the
   dependencies and logic spread across the system. Use this skill whenever the user asks
@@ -179,7 +179,7 @@ consultant hold a TB test?". An audit built from the public API alone renders th
 redundant fields and misses the defect entirely.
 
 The internal `readForWorkflows` schema **does** expose them, at
-`columns[].typeOptions.filters`. If you ran `audit-airtable-automations-report` you already have that
+`columns[].typeOptions.filters`. If you ran the written audit report in `audit-airtable-automations` you already have that
 capture. Merge it in:
 
 ```bash

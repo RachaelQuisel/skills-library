@@ -187,17 +187,6 @@
       "suites": []
     },
     {
-      "id": "audit-airtable-automations-report",
-      "path": "audit-airtable-automations-report",
-      "readme_path": "audit-airtable-automations-report/README.md",
-      "baseline_tree_sha": "a4cf5f8d43611ba84baa1c53b3fd997ff930a0c4",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
       "id": "audit-airtable-interfaces",
       "path": "audit-airtable-interfaces",
       "readme_path": "audit-airtable-interfaces/README.md",
