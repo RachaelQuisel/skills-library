@@ -967,8 +967,8 @@
     },
     {
       "path": "rachael-work-voice/SKILL.md",
-      "version": "1.0.4",
-      "sha256": "babeff164db4d95acc50c2f02b2c59bcbf0ca41a6889ddcc17364be2812b6184",
+      "version": "1.1.0",
+      "sha256": "fcdad8ab59db6f4cbdba3c26d47d68b67e3b69b4aa8ed41c763019f2256ed164",
       "source": "rachael-work-voice/SKILL.md",
       "guide": "rachael-work-voice/README.md"
     },
@@ -1307,13 +1307,6 @@
       "sha256": "f95e5d829ec0077ca28b24a7819ba46d7dcfb6018f0088a8854f87ea674fd9e8",
       "source": "gem-miner/SKILL.md",
       "guide": "gem-miner/README.md"
-    },
-    {
-      "path": "work-voice/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "b4f761b228c7984335ff3c224dd7af770703182113abdc5fbf2d765336e65e04",
-      "source": "work-voice/SKILL.md",
-      "guide": "work-voice/README.md"
     },
     {
       "path": "get-unstuck/SKILL.md",

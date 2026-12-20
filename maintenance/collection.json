@@ -2047,16 +2047,6 @@
       "suites": []
     },
     {
-      "id": "work-voice",
-      "path": "work-voice",
-      "baseline_tree_sha": "25eb96c0d4c2c650ea991c4587967728dd817c79",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
       "id": "workflow-diagram",
       "path": "workflow-diagram",
       "baseline_tree_sha": "eb18bfe57ec81998f2c9a8fb51b3aef3aeb39ba8",

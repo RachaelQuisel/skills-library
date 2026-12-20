@@ -9,6 +9,7 @@ Each one's `SKILL.md` is renamed `SKILL.archived.md` so no installer or inventor
 | `pdf-builder` | 2026-11-13 | Removed from the repo by auto-sync on 2026-06-26; copy kept from the claude.ai account |
 | `sprint-summary` | 2026-11-13 | Removed from the repo on 2026-04-07; copy kept from the claude.ai account |
 | `todays-focus` | 2026-11-13 | Removed from the repo on 2026-04-07; copy kept from the claude.ai account |
+| `work-voice` | 2026-12-20 | Merged into `rachael-work-voice` 1.1.0, which took its inputs, steps, required decisions, output, and scope rules |
 
 Files inside each archived skill still use their pre-archive paths (for example links to `SKILL.md`); they work again once the skill is restored.
 
