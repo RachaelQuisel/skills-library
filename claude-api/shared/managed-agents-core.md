@@ -249,7 +249,7 @@ Pass `model` as an object to set the effort level: `{"id": "claude-opus-5", "eff
 
 > Warning: **Effort is agent configuration only.** An `effort` set inside a per-session `model` override is **not applied** - the session runs at the agent's effort. To change effort you must update the agent (or point the session at a different agent). This is the one field where the override form silently does nothing rather than erroring.
 
-The same object form carries `speed` for fast mode: `{"id": "claude-opus-5", "speed": "fast"}`.
+For fast mode, pass `speed: "fast"` inside the model object with an ID listed for Managed Agents in [Anthropic's current availability table](https://platform.claude.com/docs/en/build-with-claude/fast-mode#availability).
 
 ### Pinning inference geography (`inference_geo`)
 

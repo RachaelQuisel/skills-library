@@ -1224,10 +1224,10 @@
     {
       "package": "rachael-github-skills",
       "skill": "claude-api",
-      "repository": "RachaelQuisel/Skills",
+      "repository": "RachaelQuisel/skills-library",
       "source_path": "claude-api/SKILL.md",
       "export_path": "skills/claude-api/SKILL.md",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "available_in_plugin": "rachael-github-skills",
       "export": true,
       "resource_files": [

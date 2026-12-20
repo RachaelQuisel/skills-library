@@ -316,16 +316,9 @@ new MessageParam {
 
 ---
 
-## Fast Mode (Beta)
+## Fast Mode
 
-```csharp
-var response = await client.Beta.Messages.Create(new MessageCreateParams {
-    Model = "claude-opus-5", MaxTokens = 4096,
-    Speed = Speed.Fast,
-    Betas = ["fast-mode-2026-02-01"],
-    Messages = [...],
-});
-```
+Choose a supported model and provider in [Anthropic's fast-mode availability table](https://platform.claude.com/docs/en/build-with-claude/fast-mode#availability), then use the [current C# example](https://platform.claude.com/docs/en/build-with-claude/fast-mode#basic-usage). Use a beta endpoint or header only when the docs require it for the configuration you chose.
 
 ## Models API
 
