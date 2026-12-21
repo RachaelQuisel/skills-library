@@ -805,13 +805,6 @@
       "guide": "plain-english-project-communication/README.md"
     },
     {
-      "path": "plugin-namer/SKILL.md",
-      "version": "1.0.0",
-      "sha256": "c56e9fd1dc3ef95611cf7e47b4b275b18cc60fb98a00152bf16c60cc7bc9bc2e",
-      "source": "plugin-namer/SKILL.md",
-      "guide": "plugin-namer/README.md"
-    },
-    {
       "path": "plugins/automation-briefing/skills/automation-briefing/SKILL.md",
       "version": "1.0.5",
       "sha256": "42e5f346dfa0d065434b7790e88113c39e9d0bad6c987cda6cfaa6669c585e95",
