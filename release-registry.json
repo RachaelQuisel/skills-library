@@ -274,8 +274,8 @@
     },
     {
       "path": "audit-airtable-automations/SKILL.md",
-      "version": "1.1.0",
-      "sha256": "ada070be9d284d7baa89c149c261d840779336231f318b162f0a5785d687e917",
+      "version": "1.1.1",
+      "sha256": "9d1532115f4dea50e7e69a1c5c4546ee5a2adbe0aef913b6f7845743f3c23c15",
       "source": "audit-airtable-automations/SKILL.md",
       "guide": "audit-airtable-automations/README.md"
     },

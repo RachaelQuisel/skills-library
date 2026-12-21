@@ -1,6 +1,6 @@
 # Written audit report of Airtable automations
 
-This file holds every step for the written audit report in the `audit-airtable-automations` skill. These steps were the separate `audit-airtable-automations-report` skill until version 1.1.0.
+This file holds the steps for the written audit report in the `audit-airtable-automations` skill. These steps were the separate `audit-airtable-automations-report` skill until version 1.1.0.
 
 The scripts for this report are in `scripts/report/`: `normalize_workflows.py`, `parse_and_write.py`, `check_tables.py`, `fetch_view_filters.js`, `fetch_schema.js`, and `fetch_automations.js`. `scripts/parse_and_write.py`, one folder up, is an older version of the writer with no cascade map, choices map, or form map. Use `scripts/report/parse_and_write.py` for this report.
 

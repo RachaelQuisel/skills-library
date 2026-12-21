@@ -1,6 +1,6 @@
 ---
 name: audit-airtable-automations
-version: 1.1.0
+version: 1.1.1
 description: >
   Audit the automations that touch an Airtable base and produce one of two outputs. Inventory
   table: an Omni prompt that creates an `Automation Inventory` table with one record per
@@ -50,7 +50,7 @@ This skill makes two outputs from a scan of the automations in one base. Choose 
 | The user asks for | Output | Where the steps are |
 |---|---|---|
 | An inventory, index, list, or catalog of the automations, an `Automation Inventory` table, or a record of the external automations (Zapier, Apps Script, Make, n8n, webhooks, custom scripts) | An Omni prompt at `airtable_audit/omni_prompt.md` that creates and fills the `Automation Inventory` table | This file, from "Inventory table" through "Output files" |
-| A written document or report, trigger conditions in full, email recipients, the automation cascade map, or a record of the automations before a cleanup | A markdown audit report at `airtable_audit/automations_audit.md` | `references/written-report.md` |
+| A written document or report, trigger conditions in full, email recipients, the automation cascade map, or a record of the automations before the automations are changed or removed | A markdown audit report at `airtable_audit/automations_audit.md` | `references/written-report.md` |
 
 If the request does not say which output is needed, ask one question: an inventory table in the base, a written audit report, or both.
 
@@ -478,7 +478,7 @@ Create the `airtable_audit/` directory if it doesn't exist.
 
 This output was the separate `audit-airtable-automations-report` skill until version 1.1.0.
 
-Read `references/written-report.md` in full before starting, then follow its phases in order. The written report is a markdown document at `airtable_audit/automations_audit.md`. It has a header and status banner, a summary table, a section for the automations that send email (recipients and subjects decoded into readable text), a cascade map that shows which automations could fire which others, and a breakdown of each automation with a link back to Airtable.
+Read `references/written-report.md` in full before starting, then follow the phases in that file in order. The written report is a markdown document at `airtable_audit/automations_audit.md`. The document has a header and status banner, a summary table, a section for the automations that send email (recipients and subjects decoded into readable text), a cascade map that shows which automations could fire which others, and a breakdown of each automation with a link back to Airtable.
 
 The scripts for the written report are in `scripts/report/`. `scripts/fetch_automations.js` is the scan for the inventory table. `scripts/parse_and_write.py` is an older version of the report writer. The written report uses `scripts/report/parse_and_write.py`.
 
@@ -488,5 +488,5 @@ The scripts for the written report are in `scripts/report/`. `scripts/fetch_auto
 
 - `scripts/fetch_automations.js` — fetches workflow list + per-workflow detail via v0.3 API
 - `references/external_inventory_template.md` — empty inventory scaffold for external automations
-- `references/written-report.md` — every step for the written audit report
+- `references/written-report.md` — the steps for the written audit report
 - `scripts/report/` — scripts for the written audit report: `normalize_workflows.py`, `parse_and_write.py`, `check_tables.py`, `fetch_view_filters.js`, `fetch_schema.js`, `fetch_automations.js`
