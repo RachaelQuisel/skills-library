@@ -1,0 +1,124 @@
+{
+  "Skill:browse": {
+    "verdict": "mine",
+    "basis": "6467169f7eb44b5b",
+    "evidence": "Rachael's fork commit [`4cbf6cd`](https://github.com/RachaelQuisel/gstack/commit/4cbf6cd) (October 23, 2026) changed code in the skill folder. `browse/src/server.ts` passes `Bash,Read,Glob,Grep,Write` to `--allowedTools`, and `browse/test/sidebar-security.test.ts` has a new test named `server allowedTools includes Write`. The test is in no version of the maker's file. The maker had the same `--allowedTools` line for one day ([`cdd6f78`](https://github.com/garrytan/gstack/commit/cdd6f78), March 29, 2026) and dropped the line the next day ([`a1a9336`](https://github.com/garrytan/gstack/commit/a1a9336)), before the fork point."
+  },
+  "Skill:agent-activity-log": {
+    "verdict": "mine",
+    "basis": "e586718a18dcbee1",
+    "evidence": "The copy's frontmatter says `local_fork: rachael-quisel`, `forked: 2026-08-10`, and `upstream_version: '1.0.0'`. 109 lines of the copy's SKILL.md are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`295ab93`](https://github.com/airtable/skills/commit/295ab93) (June 9, 2026), with a similarity of 0.28 on a scale of 0 to 1. The copy also holds a notes file, `TODO-airtable-best-practices-gaps.md`, that the maker's folder does not have."
+  },
+  "Skill:airtable-cli": {
+    "verdict": "mine",
+    "basis": "00bfeb4735a1ddb1",
+    "evidence": "The copy's troubleshooting table has one row that is in no maker version. The row starts with `403 INVALID_PERMISSIONS_OR_MODEL_NOT_FOUND` and tells the reader to query by table ID. The private history of the folder shows that the row arrived on June 22, 2026, four weeks after the copy was made. Public commit [`6ad4db9`](https://github.com/RachaelQuisel/skills-library/commit/6ad4db9) (November 26, 2026) also replaced five example IDs with placeholder IDs. Apart from those six lines, the copy equals the maker's file at [`1a8db58`](https://github.com/airtable/skills/commit/1a8db58) (May 18, 2026)."
+  },
+  "Skill:airtable-omni-refiner": {
+    "verdict": "mine",
+    "basis": "28fd05f9d39e3146",
+    "evidence": "The copy calls itself an adaptation. SKILL.md says the skill is \"Based on\" Noam Say / Airmakers' original skill, and the copy keeps the maker's README as `UPSTREAM-README.md` \"for attribution and provenance\". SKILL.md is a short new file with a similarity of 0.02 on a scale of 0 to 1 to the maker's SKILL.md at [`3f41bd8`](https://github.com/noamsay/airtable-omni-refiner/commit/3f41bd8) (April 15, 2026). The copy adds six files that the maker's repo does not have (`agents/openai.yaml` and five files in `reference/`) and changes both example `.jsx` files."
+  },
+  "Skill:airtable-skill": {
+    "verdict": "mine",
+    "basis": "2f3f3e51e51cafec",
+    "evidence": "The copy's SKILL.md has a paragraph that starts with `**Rachael note:**` and tells the reader to pick this skill only for webhooks. The description was rewritten to say \"Use ONLY when the user explicitly asks for the pyairtable Python CLI path or webhook management\". Four scripts and `privacy.md` are shorter rewrites of the maker's files, and 298 lines of those five files are in no maker version. The nearest maker version is [`fa45cf8`](https://github.com/garyj/airtable-skill/commit/fa45cf8) (January 30, 2026), where the skill is named `airtable`."
+  },
+  "Skill:claude-api": {
+    "verdict": "mine",
+    "basis": "f84b8bc7e6a5dfb8",
+    "evidence": "Public commit [`6ad4db9`](https://github.com/RachaelQuisel/skills-library/commit/6ad4db9) (November 26, 2026) rewrote the model guidance in SKILL.md and in five `shared/` files. 71 lines of those six files are in no maker version. One example is the heading `## Selected Active Models (cached)` with the sentence \"The Opus and Sonnet 5.5 entries were verified on 2026-11-24.\" The 64 other files equal the maker's files at [`5304866`](https://github.com/anthropics/skills/commit/5304866) (September 1, 2026)."
+  },
+  "Skill:grill-me": {
+    "verdict": "mine",
+    "basis": "2152bbe4ebfd99b4",
+    "evidence": "The copy's body is a rewrite. The body has the sections `## How to run`, `## Branches to walk`, and `## When to stop`, and 20 of its lines are in no version of a SKILL.md in the maker's repo. The description was rewritten too. The private history of the folder shows that the copy equaled the maker's file at [`98fecc7`](https://github.com/mattpocock/skills/commit/98fecc7) (March 26, 2026) when the folder was added on April 7, 2026, and that the rewrite arrived on June 7, 2026."
+  },
+  "Skill:prd-to-issues": {
+    "verdict": "mine",
+    "basis": "0a279ff7ae08e3be",
+    "evidence": "The copy has a section named `## What \"tracer bullet\" / \"vertical slice\" means` that is in no version of a SKILL.md in the maker's repo. The private history of the folder shows that the section arrived on June 7, 2026, two months after the copy was made. The description also gained the trigger `or mentions \"PRD to issues\"`. The other differences are shorter wordings of sentences in the maker's file at [`d1beb4f`](https://github.com/mattpocock/skills/commit/d1beb4f) (March 13, 2026)."
+  },
+  "Skill:prd-to-plan": {
+    "verdict": "mine",
+    "basis": "80b1580b79ce0a8d",
+    "evidence": "The copy has a section named `## What \"tracer bullet\" / \"vertical slice\" means` that is in no version of a SKILL.md in the maker's repo. The private history of the folder shows that the section arrived on June 7, 2026, two months after the copy was made. The other differences are shorter wordings of sentences in the maker's file at [`4dd409d`](https://github.com/mattpocock/skills/commit/4dd409d) (March 2, 2026)."
+  },
+  "Skill:mcp-builder": {
+    "verdict": "mine",
+    "basis": "bc0b861b16a8a4c9",
+    "evidence": "Public commit [`c1163ec`](https://github.com/RachaelQuisel/skills-library/commit/c1163ec) (December 12, 2026) changed code in `scripts/evaluation.py`. Three lines that set or show the default model went from `claude-3-7-sonnet-20250219` and `claude-3-5-sonnet-20241022` to `claude-sonnet-5-5`. SKILL.md and the 8 other files equal the maker's files at [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). This row holds the smallest edit that counts under the rule. The edit counts because the edit is in a script."
+  },
+  "Skill:finishing-a-development-branch": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "afa767c54f2375b3",
+    "evidence": "The copy differs from each maker version in real steps. Nine lines are in no branch and no pull request of the maker's repo, for example `**For Options 1 and 4 only:**` and the command `git worktree list --porcelain | grep -F \"$(git rev-parse --show-toplevel)\"`. The copy also lacks the maker's closing `## Integration` section. The nearest maker version is [`141953a`](https://github.com/obra/superpowers/commit/141953a) (October 17, 2025). These differences were already in the copy on the day the folder was first saved in the private repo (May 10, 2026), so the history cannot show who wrote them."
+  },
+  "Skill:subagent-driven-development": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "260a6cb4d9ece98d",
+    "evidence": "The copy equals the maker's file at [`77f98c5`](https://github.com/obra/superpowers/commit/77f98c5) (April 6, 2026) without the closing `## Integration` section (14 lines). The copy adds no line, and the three other files are identical. The section was already missing on the day the folder was first saved in the private repo (May 10, 2026), so the history cannot show who removed the section. No version in the maker's repo, pull request branches included, equals the copy."
+  },
+  "Skill:using-git-worktrees": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "ed3aeeeb3e2f802d",
+    "evidence": "The copy equals the maker's file at [`c037dcb`](https://github.com/obra/superpowers/commit/c037dcb) (December 23, 2025) without the closing `## Integration` section (10 lines). The copy adds no line. The section was already missing on the day the folder was first saved in the private repo (May 10, 2026), so the history cannot show who removed the section. No version in the maker's repo, pull request branches included, equals the copy."
+  },
+  "Skill:qa": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "511bf51bf4e58626",
+    "evidence": "The copy is a shorter wording of the maker's file and adds no new step. 25 lines are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`6a87ed0`](https://github.com/mattpocock/skills/commit/6a87ed0) (March 25, 2026), with a similarity of 0.62 on a scale of 0 to 1. The shorter wording was already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions. The history cannot show whether the shortening was a deliberate edit."
+  },
+  "Skill:request-refactor-plan": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "770f1397bceca99c",
+    "evidence": "The copy differs from the maker's file at [`985d8fc`](https://github.com/mattpocock/skills/commit/985d8fc) (February 3, 2026) in 12 lines. The opening sentence and the `Further Notes` part of the template are gone, the step that files the issue names `gh issue create`, and the description gained the trigger `or mentions \"refactor plan\"`. These differences were already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions. The batch commit also added the first heading."
+  },
+  "Skill:triage-issue": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "79e232ad15140e76",
+    "evidence": "The copy is a shorter wording of the maker's file and adds no new step. Nine lines are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`d1beb4f`](https://github.com/mattpocock/skills/commit/d1beb4f) (March 13, 2026), with a similarity of 0.80 on a scale of 0 to 1. The shorter wording was already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions."
+  },
+  "Skill:ubiquitous-language": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "4439cb62bffa7cfe",
+    "evidence": "The copy is a shorter version of the maker's file: an example table and an example dialogue are gone. Six lines are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`eebfb3c`](https://github.com/mattpocock/skills/commit/eebfb3c) (March 26, 2026), with a similarity of 0.76 on a scale of 0 to 1. The shorter version was already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions."
+  },
+  "Skill:write-a-prd": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "93b7544500ab02dc",
+    "evidence": "The copy differs from the maker's file at [`d1beb4f`](https://github.com/mattpocock/skills/commit/d1beb4f) (March 13, 2026) in 12 lines. The opening sentence moved, the user-story example is gone, the step that files the issue names `gh issue create`, and the description gained the trigger `or says \"PRD\"`. These differences were already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions. The batch commit also added the first heading."
+  },
+  "Skill:airtable-filters": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "30b81cc53238c7cd",
+    "evidence": "The copy differs from the maker's file at [`91a1fc9`](https://github.com/airtable/skills/commit/91a1fc9) (April 22, 2026) in two example lines. Public commit [`6ad4db9`](https://github.com/RachaelQuisel/skills-library/commit/6ad4db9) (November 26, 2026) replaced two example field IDs with the placeholder IDs `fldExample0000008` and `fldExample0000009`. The instructions did not change."
+  },
+  "Skill:skill-creator": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "60a194dfdbdec560",
+    "evidence": "SKILL.md and 16 other files equal the maker's files at [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). Public commit [`c1163ec`](https://github.com/RachaelQuisel/skills-library/commit/c1163ec) (December 12, 2026) changed one example value in `references/schemas.md` to `claude-sonnet-5-5`. The copy also holds one extra file that is not part of the maker's skill, and SKILL.md does not mention the extra file. Neither difference changes a step or a script."
+  },
+  "Skill:internal-comms": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "ef327323482db54a",
+    "evidence": "SKILL.md and the five other maker files equal the maker's files at [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). The batch commit also added the first heading. The copy holds one extra example file, which the private history shows arrived on August 5, 2026. SKILL.md does not mention the extra file, so the instructions did not change."
+  },
+  "Skill:thermo-nuclear-code-quality-review": {
+    "verdict": "recommended (needs Rachael's call)",
+    "basis": "86d6d88d946c7f23",
+    "evidence": "The copy's text equals the maker's file at [`3347cba`](https://github.com/cursor/plugins/commit/3347cba) (May 21, 2026). The one difference is in the frontmatter: the maker's line `disable-model-invocation: true` is gone from the copy. The private history shows a commit on October 26, 2026 that removed only that line. Without the line, Claude can start the skill without a typed command. The rule does not say whether a frontmatter setting counts."
+  },
+  "Skill:continuous-learning-v2": {
+    "verdict": "recommended",
+    "basis": "cb34a3e918448ed3",
+    "evidence": "Renamed only. The folder and the `name:` line changed from `continuous-learning-v2` to `session-instincts-learner-local`, and one path in `agents/observer.md` follows the new folder name. SKILL.md has the same text, apart from whitespace, as the maker's file at [`ee7dded`](https://github.com/affaan-m/ECC/commit/ee7dded) (July 20, 2026), and 10 other files are identical.",
+    "renamed_or_reworded_only": "folder and name"
+  },
+  "Skill:notebooklm": {
+    "verdict": "recommended",
+    "basis": "b4cbc7efaae57709",
+    "evidence": "Renamed only. The folder and the `name:` line changed from `notebooklm` to `notebooklm-api-wrapper-local`. The copy's one extra line is the version stamp `<!-- notebooklm-py v0.7.3 -->`, which the maker's own installer writes (`src/notebooklm/_app/skill.py`). The rest equals the maker's SKILL.md at [`7aa7d4e`](https://github.com/teng-lin/notebooklm-py/commit/7aa7d4e) (June 3, 2026), which is also the file in the maker's v0.7.3 release.",
+    "renamed_or_reworded_only": "folder and name"
+  }
+}
