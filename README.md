@@ -70,10 +70,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 
 | Skill | Purpose |
 |-------|---------|
-| **vibe-safe** | Secure API development (RAILGUARD, validation, auth, errors) |
-| **vibe-safe-auth** | Secure authentication patterns (login, sessions, CSRF) |
-| **vibe-safe-errors** | Secure error handling (no info leaks) |
-| **vibe-safe-upload** | Secure file upload handling (MIME validation, size limits) |
+| **[vibe-safe](vibe-safe/SKILL.md)** | Apply security checks to APIs and endpoints, sign-in, error handling, and file uploads. |
 | **[git-guardrails-claude-code](git-guardrails-claude-code/SKILL.md)** | Block risky Git commands in Claude Code. |
 
 ### Client & Operations (XRAY)
