@@ -209,6 +209,7 @@ python3 docs/copied-skills-audit-2026-12-20/compare_copies.py \
 - The script writes one diff for each differing copy to the `diffs` folder inside `--work`.
 - The script stops with an error when a row has no decision, or when the evidence behind a recorded decision has changed. Such a row shows as "undecided" in `results.json`. Read the diff for that row. Then update the `verdict`, the `evidence`, and the `basis` of that row in `decisions.json`. The script prints the new `basis` value.
 - The script prints a note when the page and this audit disagree about which credits are marked as edited.
+- One run at a time writes to this folder. A second run that starts during the first one stops with a message.
 
 ## Files in this folder
 

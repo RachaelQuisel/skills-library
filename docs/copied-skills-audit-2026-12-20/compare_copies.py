@@ -40,6 +40,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -65,15 +66,13 @@ LOCAL_ONLY = dict(ENV, GIT_NO_LAZY_FETCH='1')
 NETWORK_TIMEOUT = 900  # seconds for one clone or one download
 
 
-def run(command, timeout=None, **options):
-    try:
-        return subprocess.run(command, capture_output=True, timeout=timeout, **options)
-    except subprocess.TimeoutExpired:
-        raise SystemExit(f'Stopped after {timeout} seconds without an answer: {" ".join(command[:6])}')
-
-
 def git(repo, *args, env=LOCAL_ONLY, data=None, check=True, text=True, timeout=None):
-    done = run(['git', '-C', str(repo), *args], timeout, input=data, env=env, text=text)
+    """Run one git command in a clone. The arguments go to git as a list, so no shell reads them."""
+    try:
+        done = subprocess.run(['git', '-C', str(repo), *args], capture_output=True, input=data, env=env, text=text,
+                              timeout=timeout)
+    except subprocess.TimeoutExpired:
+        raise SystemExit(f'Stopped after {timeout} seconds without an answer: git {" ".join(args[:4])} in {repo}')
     if check and done.returncode:
         raise SystemExit(f'git {" ".join(args[:4])} failed in {repo}: {done.stderr.strip()[:400]}')
     return done.stdout
@@ -228,8 +227,11 @@ def clone(work, repo, kind, extra=()):
     guard(work)
     path = work / clone_name(kind, repo)
     print(f'cloning {repo} into {path.name}', file=sys.stderr)
-    done = run(['git', 'clone', '--quiet', *extra, f'https://github.com/{repo}', str(path)], NETWORK_TIMEOUT,
-               text=True, env=ENV)
+    try:
+        done = subprocess.run(['git', 'clone', '--quiet', *extra, f'https://github.com/{repo}', str(path)],
+                              capture_output=True, text=True, env=ENV, timeout=NETWORK_TIMEOUT)
+    except subprocess.TimeoutExpired:
+        raise SystemExit(f'Stopped after {NETWORK_TIMEOUT} seconds without an answer: clone of {repo}')
     if done.returncode:
         raise SystemExit(f'clone of {repo} failed: {done.stderr.strip()[:400]}')
     return path
@@ -469,8 +471,11 @@ def in_no_version(copy_text, maker_line_sets):
     return sum(1 for line in copy_text.split('\n') if line.strip() and line.strip() not in known)
 
 
-def audit_copy(copy_folder, maker_skills, names):
+def audit_copy(root, relative_folder, maker_skills, names):
     maker = maker_skills.repo
+    copy_folder = Path(root) / relative_folder
+    if Path(root).resolve() not in copy_folder.resolve().parents:
+        raise SystemExit(f'Stop: {copy_folder} leads outside {root}')
     copy_files, copy_modes = read_copy(copy_folder)
     mine = Skill(copy_files['SKILL.md'].decode('utf-8'))
     base = {'had_batch_block': mine.had_batch, 'batch_added_title': mine.batch_title,
@@ -698,23 +703,42 @@ def summary(rows, counts):
     ])
 
 
-def write_whole(path, text):
-    """Replace a file in one step, so that a stopped run does not leave half a file."""
-    part = path.with_name(path.name + '.part')
-    part.write_text(text)
-    os.replace(part, path)
+def one_run_at_a_time():
+    """Hold a lock while this run reads and writes the report files. Returns the open lock file."""
+    try:
+        import fcntl
+    except ImportError:  # no file locks on this system
+        return None
+    lock = open(Path(tempfile.gettempdir()) / ('copied-skills-audit-' + hashlib.sha256(str(HERE).encode()).hexdigest()[:12]), 'w')
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        raise SystemExit('Stop: another run of this script is writing to the same folder. Wait for that run to end.')
+    return lock
 
 
-def write_readme(rows, counts):
+def write_reports(reports):
+    """Write each new file beside the old one first, then swap them in, so a stopped run leaves whole files."""
+    staged = []
+    for path, text in reports.items():
+        part = path.with_name(path.name + '.part')
+        part.write_text(text)
+        staged.append((part, path))
+    for part, path in staged:
+        os.replace(part, path)
+
+
+def readme_text(rows, counts):
+    """The README with its two generated parts filled in, or None when there is no README."""
     readme = HERE / 'README.md'
     if not readme.exists():
-        return
+        return None
     text = readme.read_text()
     for name, body in (('summary', summary(rows, counts)), ('results-table', results_table(rows))):
         start, end = f'<!-- {name}:start -->', f'<!-- {name}:end -->'
         if start in text and end in text:
             text = text[:text.index(start) + len(start)] + '\n' + body + '\n' + text[text.index(end):]
-    write_whole(readme, text)
+    return text
 
 
 # ---------- main ----------
@@ -748,6 +772,7 @@ def main():
     parser.add_argument('--no-clone', action='store_true', help='stop when a clone is missing')
     parser.add_argument('--refresh', action='store_true', help='fetch new commits into the clones that already exist')
     args = parser.parse_args()
+    lock = one_run_at_a_time()  # kept open until the script ends
     work = Path(args.work).expanduser()
     work.mkdir(parents=True, exist_ok=True)
     diff_folder = work / 'diffs'
@@ -788,7 +813,7 @@ def main():
                 if maker_name not in repos:
                     repos[maker_name] = Repo(maker_clone(work, maker_name, not args.no_clone, args.refresh))
                 maker_skills[maker_name] = MakerSkills(repos[maker_name], LARGE.get(maker_name, ['SKILL.md', ':(glob)**/SKILL.md']))
-            comparison, diff_text = audit_copy(base / Path(path).parent, maker_skills[maker_name],
+            comparison, diff_text = audit_copy(base, Path(path).parent, maker_skills[maker_name],
                                                {name, Path(path).parent.name})
             clear = copy_is_clear(comparison)
         row['comparison'] = comparison
@@ -821,13 +846,15 @@ def main():
     counts = {}
     for row in rows:
         counts[row['verdict']] = counts.get(row['verdict'], 0) + 1
-    write_whole(HERE / 'results.json',
-                json.dumps({'credits': len(rows), 'counts': counts, 'rows': rows}, indent=2, ensure_ascii=False) + '\n')
+    reports = {HERE / 'results.json': json.dumps({'credits': len(rows), 'counts': counts, 'rows': rows}, indent=2,
+                                                 ensure_ascii=False) + '\n'}
     print(json.dumps(counts, sort_keys=True))
+    readme = None if counts.get('undecided') else readme_text(rows, counts)
     if counts.get('undecided'):
         print('README.md was left as it was, because at least one row has no current decision.')
-    else:
-        write_readme(rows, counts)
+    elif readme is not None:
+        reports[HERE / 'README.md'] = readme
+    write_reports(reports)
     for row in rows:
         if row['verdict'] == 'undecided':
             print(f'undecided: {row["id"]} (basis {row["basis"]})')
