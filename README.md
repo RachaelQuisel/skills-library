@@ -119,7 +119,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 | **skill-creator** | Create and package new skills |
 | **token-check** | Estimate token usage of a skill |
 | **context-awareness** | Monitor context window, create session handoff documents |
-| **gem-miner** | Mine conversations for gems (daily) |
+| **[transcript-quotes-miner-local](transcript-quotes-miner-local/SKILL.md)** | Mine conversations for gems, daily or from messages you supply (replaces gem-miner) |
 | **mcp-troubleshooting** | Diagnose MCP server auth failures |
 
 ## Audit log pilot

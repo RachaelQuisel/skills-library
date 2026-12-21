@@ -1107,8 +1107,8 @@
     },
     {
       "path": "transcript-quotes-miner-local/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "71586e8f2439443879325195b0bab38827c47545fa1f2dca5004f32256bbe77f",
+      "version": "1.1.0",
+      "sha256": "a4aff2c5bff72ad78383a504d57bb30b696b751ee918bbdbc69d5721d4a29df0",
       "source": "transcript-quotes-miner-local/SKILL.md",
       "guide": "transcript-quotes-miner-local/README.md"
     },
@@ -1300,13 +1300,6 @@
       "sha256": "04cd97f041f0fd3e97f0d10e5680bc42a7368bd261d17613118cd531464b0429",
       "source": "binti-airtable-date-reconciliation/SKILL.md",
       "guide": "binti-airtable-date-reconciliation/README.md"
-    },
-    {
-      "path": "gem-miner/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "f95e5d829ec0077ca28b24a7819ba46d7dcfb6018f0088a8854f87ea674fd9e8",
-      "source": "gem-miner/SKILL.md",
-      "guide": "gem-miner/README.md"
     },
     {
       "path": "work-voice/SKILL.md",

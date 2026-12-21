@@ -15,3 +15,7 @@ Select this skill and describe your request. The assistant uses the information 
 The [working instructions](SKILL.md) describe the skill's steps, required tools, and limits.
 
 The [technical guide and examples](TECHNICAL-GUIDE.md) retain the earlier detailed documentation.
+
+## Earlier name
+
+This skill replaced the `gem-miner` skill in December 2026. Ask for `transcript-quotes-miner-local` where you asked for `gem-miner` before. The earlier `gem-miner` files are kept in the `archive/gem-miner` folder of the public skills-library repository.
