@@ -27,8 +27,10 @@ Output: results.json and the two generated parts of README.md in this folder,
 and one diff per differing copy in the "diffs" folder inside --work.
 
 Uses only Python's standard library and git. Clones are read from the --work
-folder, and a missing clone is made there. Nothing else is written outside
---work and the folder this script is in.
+folder, and a missing clone is made there. Add --refresh to fetch new commits
+into the clones from an earlier run. Nothing else is written outside --work
+and the folder this script is in. Use a --work folder that only you can write
+to, because git reads the settings of each clone there.
 """
 import argparse
 import difflib
@@ -60,10 +62,18 @@ LARGE = {
 VERDICTS = ('mine', 'recommended', "recommended (needs Rachael's call)")
 ENV = dict(os.environ, GIT_LFS_SKIP_SMUDGE='1', GIT_TERMINAL_PROMPT='0')
 LOCAL_ONLY = dict(ENV, GIT_NO_LAZY_FETCH='1')
+NETWORK_TIMEOUT = 900  # seconds for one clone or one download
 
 
-def git(repo, *args, env=LOCAL_ONLY, data=None, check=True, text=True):
-    done = subprocess.run(['git', '-C', str(repo), *args], capture_output=True, input=data, env=env, text=text)
+def run(command, timeout=None, **options):
+    try:
+        return subprocess.run(command, capture_output=True, timeout=timeout, **options)
+    except subprocess.TimeoutExpired:
+        raise SystemExit(f'Stopped after {timeout} seconds without an answer: {" ".join(command[:6])}')
+
+
+def git(repo, *args, env=LOCAL_ONLY, data=None, check=True, text=True, timeout=None):
+    done = run(['git', '-C', str(repo), *args], timeout, input=data, env=env, text=text)
     if check and done.returncode:
         raise SystemExit(f'git {" ".join(args[:4])} failed in {repo}: {done.stderr.strip()[:400]}')
     return done.stdout
@@ -193,10 +203,17 @@ def clone_name(kind, repo):
     return f'{kind}-{repo.replace("/", "_")}'
 
 
-def find_clone(work, repo, kinds):
+def find_clone(work, repo, kinds, refresh=False):
+    """A clone from an earlier run. The clone is used only when its origin is the expected GitHub repo."""
     for kind in kinds:
         path = work / clone_name(kind, repo)
         if (path / '.git').exists():
+            origin = git(path, 'config', '--get', 'remote.origin.url', check=False).strip()
+            if origin.rstrip('/').removesuffix('.git') != f'https://github.com/{repo}':
+                raise SystemExit(f'Stop: {path} is not a clone of https://github.com/{repo}. Remove the folder and run again.')
+            if refresh:
+                print(f'refreshing {path.name}', file=sys.stderr)
+                git(path, 'fetch', '--quiet', '--tags', 'origin', env=ENV, timeout=NETWORK_TIMEOUT)
             return path
     return None
 
@@ -211,8 +228,8 @@ def clone(work, repo, kind, extra=()):
     guard(work)
     path = work / clone_name(kind, repo)
     print(f'cloning {repo} into {path.name}', file=sys.stderr)
-    done = subprocess.run(['git', 'clone', '--quiet', *extra, f'https://github.com/{repo}', str(path)],
-                          capture_output=True, text=True, env=ENV)
+    done = run(['git', 'clone', '--quiet', *extra, f'https://github.com/{repo}', str(path)], NETWORK_TIMEOUT,
+               text=True, env=ENV)
     if done.returncode:
         raise SystemExit(f'clone of {repo} failed: {done.stderr.strip()[:400]}')
     return path
@@ -244,12 +261,12 @@ def fetch_missing(repo_path, blob_ids):
     print(f'downloading {len(want)} file versions into {repo_path.name}', file=sys.stderr)
     git(repo_path, '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', 'origin', '--quiet', '--no-tags',
         '--no-write-fetch-head', '--recurse-submodules=no', '--filter=blob:none', '--stdin',
-        env=ENV, data='\n'.join(want) + '\n')
+        env=ENV, data='\n'.join(want) + '\n', timeout=NETWORK_TIMEOUT)
 
 
-def maker_clone(work, repo, allow_clone):
+def maker_clone(work, repo, allow_clone, refresh=False):
     if repo in LARGE:
-        path = find_clone(work, repo, ('up', 'full'))
+        path = find_clone(work, repo, ('up', 'full'), refresh)
         if not path:
             if not allow_clone:
                 raise SystemExit(f'missing clone of {repo} in {work}')
@@ -257,7 +274,7 @@ def maker_clone(work, repo, allow_clone):
         if git(path, 'config', '--get', 'remote.origin.partialclonefilter', check=False).strip():
             fetch_missing(path, [new for _, new, _ in raw_records(path, LARGE[repo])])
         return path
-    path = find_clone(work, repo, ('full',))
+    path = find_clone(work, repo, ('full',), refresh)
     if not path:
         if not allow_clone:
             raise SystemExit(f'missing clone of {repo} in {work}')
@@ -313,13 +330,14 @@ class Repo:
         return self._dates.get(commit) or git(self.path, 'log', '-1', '--format=%cs', commit).strip()
 
     def tree(self, commit, folder):
+        """Each file under a folder at a commit, with its git file mode."""
         out = git(self.path, 'ls-tree', '-r', '-z', commit, '--', folder + '/' if folder else '.')
         files = {}
         for entry in out.split('\0'):
             if entry:
                 meta, path = entry.split('\t', 1)
                 if meta.split()[1] == 'blob':
-                    files[path[len(folder) + 1:] if folder else path] = meta.split()[2]
+                    files[path[len(folder) + 1:] if folder else path] = meta.split()[0]
         return files
 
     def commits_touching(self, pathspecs):
@@ -334,13 +352,20 @@ class Repo:
 # ---------- copies ----------
 
 def read_copy(folder):
-    files = {}
+    """Each file of the copy with its git file mode. A symlink is read as git stores one: as the text of its target."""
+    files, modes = {}, {}
     for root, dirs, names in os.walk(folder):
-        dirs[:] = sorted(d for d in dirs if d != '.git')
-        for name in sorted(names):
+        links = [d for d in dirs if (Path(root) / d).is_symlink()]
+        dirs[:] = sorted(d for d in dirs if d != '.git' and d not in links)
+        for name in sorted(names + links):
             path = Path(root) / name
-            files[path.relative_to(folder).as_posix()] = path.read_bytes()
-    return files
+            relative = path.relative_to(folder).as_posix()
+            if path.is_symlink():
+                files[relative], modes[relative] = os.readlink(path).encode(), '120000'
+            else:
+                files[relative] = path.read_bytes()
+                modes[relative] = '100755' if path.stat().st_mode & 0o111 else '100644'
+    return files, modes
 
 
 def maker_name_of(name):
@@ -361,20 +386,27 @@ def compare_files(copy_files, maker, commit, folder):
             result['identical'] += 1
         else:
             mine, theirs = decode(data), decode(maker.blob(oid))
-            if mine is not None and theirs is not None and no_whitespace(mine) == no_whitespace(theirs):
+            # Indentation can change what a script does, so only line endings, trailing spaces, and blank lines pass.
+            if mine is not None and theirs is not None and same_text(mine) == same_text(theirs):
                 result['whitespace_only'].append(name)
             else:
                 result['different'].append(name)
     return result
 
 
-def only_in_maker(copy_files, maker, commit, folder):
-    """Files in the maker's folder that the copy does not have. Not counted as an edit; listed for the record."""
-    maker_files = maker.tree(commit, folder)
-    if not folder and len(maker_files) > 60:
-        return None  # a SKILL.md at the top of a large repo sits beside files that are not part of the skill
+def folder_extras(copy_files, copy_modes, maker, commit, folder):
+    """Two things that are listed for the record and not counted as an edit.
+
+    Returns the files in the maker's folder that the copy does not have, and the files whose mode differs
+    (for example a script that is not marked executable in the copy).
+    """
+    maker_modes = maker.tree(commit, folder)
+    modes = sorted(name for name in copy_files if name not in GUIDE_FILES
+                   and maker_modes.get(maker_name_of(name), copy_modes[name]) != copy_modes[name])
+    if not folder and len(maker_modes) > 60:
+        return None, modes  # a SKILL.md at the top of a large repo sits beside files that are not part of the skill
     have = {maker_name_of(name) for name in copy_files}
-    return sorted(name for name in maker_files if name not in have)
+    return sorted(name for name in maker_modes if name not in have), modes
 
 
 def score(skill_md, files):
@@ -439,7 +471,7 @@ def in_no_version(copy_text, maker_line_sets):
 
 def audit_copy(copy_folder, maker_skills, names):
     maker = maker_skills.repo
-    copy_files = read_copy(copy_folder)
+    copy_files, copy_modes = read_copy(copy_folder)
     mine = Skill(copy_files['SKILL.md'].decode('utf-8'))
     base = {'had_batch_block': mine.had_batch, 'batch_added_title': mine.batch_title,
             'maker_skill_versions_compared': len(maker_skills.skills)}
@@ -462,11 +494,11 @@ def audit_copy(copy_folder, maker_skills, names):
     def tie_break(candidate):  # fewest files that only the maker has, then the earliest commit
         key = candidate[2:4]
         if key not in extras:
-            extras[key] = only_in_maker(copy_files, maker, candidate[2], candidate[3])
-        return (len(extras[key] or []), candidate[1])
+            extras[key] = folder_extras(copy_files, copy_modes, maker, candidate[2], candidate[3])
+        return (len(extras[key][0] or []), candidate[1])
 
     _, date, commit, folder, oid, skill_md, files = min((c for c in candidates if c[0] == low), key=tie_break)
-    files['only_in_maker'] = extras[(commit, folder)]
+    files['only_in_maker'], files['mode_differs'] = extras[(commit, folder)]
     prefix = folder + '/' if folder else ''
     other = maker_skills.skills[oid]
     comparison = dict(base, maker_commit=commit[:7], maker_commit_date=date, maker_path=prefix + 'SKILL.md',
@@ -564,7 +596,7 @@ def fork_is_clear(comparison):
 
 def copy_is_clear(comparison):
     skill_md, files = comparison.get('skill_md'), comparison.get('files')
-    return bool(skill_md) and skill_md['body'] != 'different' and skill_md['name_same'] and skill_md['description_same'] \
+    return bool(skill_md) and skill_md['body'] == 'same' and skill_md['name_same'] and skill_md['description_same'] \
         and not skill_md['other_frontmatter_differs'] and not files['different'] and not files['only_in_copy']
 
 
@@ -599,19 +631,42 @@ def clear_evidence(row):
         parts.append(f'{len(files["whitespace_only"])} other files differ in whitespace.')
     if comparison['batch_added_title']:
         parts.append('The batch commit also added the first heading, because the maker\'s file has no heading.')
+    if files.get('only_in_maker'):
+        count = len(files['only_in_maker'])
+        parts.append(f'The copy lacks {count} {"file" if count == 1 else "files"} that the maker\'s folder has, '
+                     'which does not count as an edit.')
+    if files.get('mode_differs'):
+        count = len(files['mode_differs'])
+        parts.append(f'{count} {"file has" if count == 1 else "files have"} another file mode than the maker\'s, '
+                     'which does not count as an edit.')
     return ' '.join(parts)
+
+
+def code(text):
+    """Text from a credit as inline code. A backtick would end the code span, so it is dropped."""
+    return '`' + text.replace('`', '').replace('\n', ' ') + '`'
+
+
+def plain(text):
+    """Text from a credit with the characters that Markdown reads as markup escaped."""
+    return re.sub(r'([\\`*_\[\]()<>#!|])', r'\\\1', text.replace('\n', ' '))
+
+
+def github_url(url):
+    return url if re.fullmatch(r'https://github\.com/[\w.-]+/[\w.-]+(?:/[\w./%-]*)?', url) else None
 
 
 def copy_link(row):
     repo, path = row['source'].split(':', 1)
     folder = path[:-len('SKILL.md')].rstrip('/').rsplit('/', 1)[-1]
     if not folder:
-        label = f'`{repo.split("/")[1]}` (the `SKILL.md` at the top of the repo)'
+        label = f'{code(repo.split("/")[1])} (the `SKILL.md` at the top of the repo)'
     elif folder == row['skill'].split(':')[-1]:
-        label = f'`{row["skill"]}`'
+        label = code(row['skill'])
     else:
-        label = f'`{row["skill"]}` (folder `{folder}`)'
-    return f'[{label}](https://github.com/{repo}/blob/main/{path})'
+        label = f'{code(row["skill"])} (folder {code(folder)})'
+    url = github_url(f'https://github.com/{repo}/blob/main/{path}')
+    return f'[{label}]({url})' if url else label
 
 
 def cell(text):
@@ -622,14 +677,15 @@ def results_table(rows):
     lines = ['| Skill | Maker | Result | Evidence |', '|---|---|---|---|']
     order = {VERDICTS[0]: 0, VERDICTS[2]: 1, VERDICTS[1]: 2}
     for row in sorted(rows, key=lambda r: (order.get(r['verdict'], 3), r['skill'].lower())):
-        maker = f'[{row["maker"]["name"]}]({row["maker"]["url"]})'
-        lines.append(f'| {cell(copy_link(row))} | {cell(maker)} | {row["verdict"]} | {cell(row["evidence"])} |')
+        url, name = github_url(row['maker']['url']), plain(row['maker']['name'])
+        maker = f'[{name}]({url})' if url else name
+        lines.append(f'| {cell(copy_link(row))} | {maker} | {row["verdict"]} | {cell(row["evidence"])} |')
     return '\n'.join(lines)
 
 
 def summary(rows, counts):
     def names(test):
-        return ', '.join(f'`{r["skill"]}`' for r in rows if test(r)) or 'no skill'
+        return ', '.join(code(r['skill']) for r in rows if test(r)) or 'no skill'
 
     return '\n'.join([
         f'- Credits checked: {len(rows)}',
@@ -642,6 +698,13 @@ def summary(rows, counts):
     ])
 
 
+def write_whole(path, text):
+    """Replace a file in one step, so that a stopped run does not leave half a file."""
+    part = path.with_name(path.name + '.part')
+    part.write_text(text)
+    os.replace(part, path)
+
+
 def write_readme(rows, counts):
     readme = HERE / 'README.md'
     if not readme.exists():
@@ -651,7 +714,7 @@ def write_readme(rows, counts):
         start, end = f'<!-- {name}:start -->', f'<!-- {name}:end -->'
         if start in text and end in text:
             text = text[:text.index(start) + len(start)] + '\n' + body + '\n' + text[text.index(end):]
-    readme.write_text(text)
+    write_whole(readme, text)
 
 
 # ---------- main ----------
@@ -663,7 +726,14 @@ def load_credits(path):
         if not found:
             raise SystemExit('no recommended-skill-credits block in ' + path)
         text = found.group(1)
-    return json.loads(text)
+    credits = json.loads(text)
+    for credit in credits:  # the path is joined to a folder on disk, so the path has to stay inside its repo
+        repo, _, inside = str(credit.get('sourceId')).partition(':')
+        parts = inside.split('/')
+        if (not re.fullmatch(r'[\w.-]+/[\w.-]+', repo) or parts[-1] != 'SKILL.md'
+                or any(part in ('', '.', '..') or '\\' in part for part in parts)):
+            raise SystemExit(f'Stop: credit {credit.get("id")!r} needs a sourceId written as owner/repo:path/SKILL.md')
+    return credits
 
 
 def maker_repo(credit):
@@ -676,6 +746,7 @@ def main():
     parser.add_argument('--work', required=True, help='folder that holds the clones and receives the diffs')
     parser.add_argument('--library', default=str(HERE.parents[1]), help='checkout of RachaelQuisel/skills-library')
     parser.add_argument('--no-clone', action='store_true', help='stop when a clone is missing')
+    parser.add_argument('--refresh', action='store_true', help='fetch new commits into the clones that already exist')
     args = parser.parse_args()
     work = Path(args.work).expanduser()
     work.mkdir(parents=True, exist_ok=True)
@@ -687,7 +758,7 @@ def main():
 
     def repo(name, kinds, extra=()):
         if name not in repos:
-            path = find_clone(work, name, kinds)
+            path = find_clone(work, name, kinds, args.refresh)
             if not path and args.no_clone:
                 raise SystemExit(f'missing clone of {name} in {work}')
             repos[name] = Repo(path or clone(work, name, kinds[0], extra))
@@ -715,13 +786,13 @@ def main():
             base = Path(args.library) if source_repo == LIBRARY else repo(source_repo, ('fork',)).path
             if maker_name not in maker_skills:
                 if maker_name not in repos:
-                    repos[maker_name] = Repo(maker_clone(work, maker_name, not args.no_clone))
+                    repos[maker_name] = Repo(maker_clone(work, maker_name, not args.no_clone, args.refresh))
                 maker_skills[maker_name] = MakerSkills(repos[maker_name], LARGE.get(maker_name, ['SKILL.md', ':(glob)**/SKILL.md']))
             comparison, diff_text = audit_copy(base / Path(path).parent, maker_skills[maker_name],
                                                {name, Path(path).parent.name})
             clear = copy_is_clear(comparison)
         row['comparison'] = comparison
-        diff_file = diff_folder / (name.replace(':', '-').replace('/', '-') + '.diff')
+        diff_file = diff_folder / ((re.sub(r'[^A-Za-z0-9._-]+', '-', name).strip('.-') or 'skill') + '.diff')
         if diff_text:
             diff_file.write_text(diff_text)
         elif diff_file.exists():
@@ -729,14 +800,15 @@ def main():
         # A short fingerprint of the evidence. A recorded decision holds the fingerprint that the decision was made on.
         row['basis'] = hashlib.sha256(json.dumps(comparison, sort_keys=True).encode() + diff_text.encode()).hexdigest()[:16]
         decision = decisions.get(credit['id'])
-        if decision:
+        if decision and decision.get('basis') == row['basis'] and decision.get('verdict') in VERDICTS:
             row.update(verdict=decision['verdict'], decided_by='decisions.json', evidence=decision['evidence'])
             if decision.get('renamed_or_reworded_only'):
                 row['renamed_or_reworded_only'] = decision['renamed_or_reworded_only']
-            if decision['verdict'] not in VERDICTS:
-                stale.append(f'{credit["id"]}: unknown verdict {decision["verdict"]!r}')
-            if decision.get('basis') != row['basis']:
-                stale.append(f'{credit["id"]}: recorded basis {decision.get("basis")}, computed {row["basis"]}')
+        elif decision:  # a decision made on other evidence is not shown as the current result
+            stale.append(f'{credit["id"]}: recorded verdict {decision.get("verdict")!r} on basis {decision.get("basis")}, '
+                         f'computed basis {row["basis"]}')
+            row.update(verdict='undecided', decided_by='decisions.json, out of date', recorded_verdict=decision.get('verdict'),
+                       evidence='The evidence changed after the decision was recorded. Read the diff again.')
         elif clear:
             row.update(verdict='recommended', decided_by='comparison', evidence=clear_evidence(row))
         else:
@@ -749,10 +821,13 @@ def main():
     counts = {}
     for row in rows:
         counts[row['verdict']] = counts.get(row['verdict'], 0) + 1
-    (HERE / 'results.json').write_text(
-        json.dumps({'credits': len(rows), 'counts': counts, 'rows': rows}, indent=2, ensure_ascii=False) + '\n')
-    write_readme(rows, counts)
+    write_whole(HERE / 'results.json',
+                json.dumps({'credits': len(rows), 'counts': counts, 'rows': rows}, indent=2, ensure_ascii=False) + '\n')
     print(json.dumps(counts, sort_keys=True))
+    if counts.get('undecided'):
+        print('README.md was left as it was, because at least one row has no current decision.')
+    else:
+        write_readme(rows, counts)
     for row in rows:
         if row['verdict'] == 'undecided':
             print(f'undecided: {row["id"]} (basis {row["basis"]})')
@@ -763,9 +838,10 @@ def main():
     edited_on_page = {credit['id'] for credit in credits if credit.get('edited') is True}
     differs = [row['id'] for row in rows if (row['verdict'] == 'mine') != (row['id'] in edited_on_page)]
     if differs:
-        print(f'Note: the page and this audit disagree on {len(differs)} credits: ' + ', '.join(differs))
+        print(f'Note: the page and this audit disagree on {len(differs)} {"credit" if len(differs) == 1 else "credits"}: '
+              + ', '.join(differs))
     if stale:
-        print('The evidence changed for these recorded decisions. Read the diff again and update decisions.json:')
+        print('These recorded decisions are out of date. Read the diff again and update decisions.json:')
         for line in stale:
             print('  ' + line)
     if stale or counts.get('undecided'):
