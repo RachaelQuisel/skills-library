@@ -1443,8 +1443,8 @@
     },
     {
       "path": "voice-align/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "1ca8f6a6e063c5b8785030960a1fe9a882565482b9cda7004e03bdce2fd2f42e",
+      "version": "1.1.0",
+      "sha256": "7c2c05dcf04b83817a224e8549d7f8bea7905c19123e04cd3a99966a9838f1b9",
       "source": "voice-align/SKILL.md",
       "guide": "voice-align/README.md"
     },
