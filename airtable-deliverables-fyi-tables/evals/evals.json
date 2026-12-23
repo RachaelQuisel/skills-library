@@ -1,0 +1,17 @@
+{
+  "skill_name": "airtable-deliverables-fyi-tables",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "set up the deliverables and FYI tables in my example property base appXXXXXXXXXXXXXX. topics are the cleaner app, the inspector app and supplies. this is my own property so dont say XRAY anywhere",
+      "expected_output": "Both tables created from the template with --provider Rachael, check_schema.py ok on both, no XRAY text, no XRAY-system writes, README/design/rubric/diff/post-run written to a Example Property folder outside XRAY client folders.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "add these to the example property deliverables and FYI tables: the cleaner sign-up app (https://example.zite.so/), and the two training videos I made in november, the cleaner walkthrough and the inspector walkthrough. I sent the app to the cleaners today",
+      "expected_output": "1 Deliverables row (Type App, Status Shared, Date Delivered today, link as given) and 2 FYI rows (Format Training Video, Status Draft), files left for Rachael to attach, every row read back.",
+      "files": []
+    }
+  ]
+}
