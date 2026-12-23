@@ -1317,8 +1317,8 @@
     },
     {
       "path": "todays-focus/SKILL.md",
-      "version": "2.1.0",
-      "sha256": "9d49c4bc932cf8d74aa8fb4be52e9c679723c654b23a13195a2e46d39c49ff55",
+      "version": "2.2.0",
+      "sha256": "cb2bd55afc620c1791582948f6edfdc28c326dfe01c4aa93cedb5d9a4b5070ea",
       "source": "todays-focus/SKILL.md",
       "guide": "todays-focus/README.md"
     },
