@@ -2260,7 +2260,7 @@
       "id": "zite-prompt:zite-prompt",
       "path": "plugins/zite-prompt/skills/zite-prompt",
       "readme_path": "plugins/zite-prompt/README.md",
-      "baseline_tree_sha": "86f35c5035e898429b059ded0a13ffaef14fcebc",
+      "baseline_tree_sha": "b961fd45a314c7dec9193c8827fc364ed67c101e",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
