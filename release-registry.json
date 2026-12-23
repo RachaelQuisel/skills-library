@@ -1317,8 +1317,8 @@
     },
     {
       "path": "todays-focus/SKILL.md",
-      "version": "2.1.0",
-      "sha256": "9d49c4bc932cf8d74aa8fb4be52e9c679723c654b23a13195a2e46d39c49ff55",
+      "version": "2.2.0",
+      "sha256": "cb2bd55afc620c1791582948f6edfdc28c326dfe01c4aa93cedb5d9a4b5070ea",
       "source": "todays-focus/SKILL.md",
       "guide": "todays-focus/README.md"
     },
@@ -1471,8 +1471,8 @@
     },
     {
       "path": "what-now/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "73de3cd3b41506d70e2dd970f708a036f267ff524a76dc5d50f42a675b6513a1",
+      "version": "1.1.0",
+      "sha256": "7c05555b9b80b11ce0f0b17698cde0731eccfa1699035e6fb4b98df2ce2c50c7",
       "source": "what-now/SKILL.md",
       "guide": "what-now/README.md"
     },
