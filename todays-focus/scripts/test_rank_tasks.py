@@ -26,6 +26,7 @@ def test_urgency_by_due_date():
 def test_higher_priority_wins_when_dates_match():
     out = r.rank([task(title="B", priority="P2"), task(title="A", priority="P1", url="https://example.com/t/2")], TODAY, 480)
     assert [t["title"] for t in out["ranked"]] == ["A", "B"]
+    assert [t["points"]["priority"] for t in out["ranked"]] == [80, 60]
 
 
 def test_blocked_is_listed_apart_and_finished_is_dropped():
