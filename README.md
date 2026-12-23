@@ -94,6 +94,22 @@ claude plugin install zite-prompt@rachael-quisel-skills
 | **new-account** | Log signups/subscriptions to Airtable |
 | **omni-prompt** | Generate Airtable Omni AI prompts for interfaces |
 
+### Everyday Work
+
+| Skill | Purpose |
+|-------|---------|
+| **[user-framing-charity](user-framing-charity/SKILL.md)** | Look again before you tell a person that their description is wrong. |
+| **[full-table-before-bulk-dedupe](full-table-before-bulk-dedupe/SKILL.md)** | Read a whole Airtable table before you add records and skip duplicates. |
+| **[draft-in-better-format](draft-in-better-format/SKILL.md)** | Use the format that suits Slack, email or Markdown in the first draft. |
+| **[count-by-iterating](count-by-iterating/SKILL.md)** | Count the items in a list before you state a number. |
+| **[check-the-real-outcome](check-the-real-outcome/SKILL.md)** | Compare an automation's records with their source before you say that it works. |
+| **[what-now](what-now/SKILL.md)** | Recommend the one skill to run next. |
+| **[todays-focus](todays-focus/SKILL.md)** | Plan the day from tasks, Linear issues and calendar events. |
+| **[task-check](task-check/SKILL.md)** | List active tasks from the XRAY Task Inbox. |
+| **[rubric](rubric/SKILL.md)** | Grade a draft against criteria written for the task, then improve it. |
+| **[execute-and-reconcile-pain-points](execute-and-reconcile-pain-points/SKILL.md)** | Complete approved work and update the records of the problems it addresses. |
+| **[airtable-deliverables-fyi-tables](airtable-deliverables-fyi-tables/SKILL.md)** | Build Deliverables and FYI tables in a client's Airtable base. |
+
 ### Documents & Output
 
 | Skill | Purpose |

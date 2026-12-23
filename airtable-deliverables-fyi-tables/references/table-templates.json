@@ -1,0 +1,293 @@
+{
+  "template_version": "1.0.0",
+  "built_from": "A live client base on 2026-12-02. The Deliverables and FYI designs came from tables already in use in other client bases.",
+  "placeholders": {
+    "{{CLIENT}}": "The client's name as their team says it, for example Example Client.",
+    "{{TOPICS}}": "FYI Topic options: the client's main tools or processes (app names, tab names, workflow names). 'Other' is always added last by the render script.",
+    "{{PROVIDER}}": "Who delivered the work and wrote the guides. XRAY by default; Rachael for her own bases.",
+    "also_called": "Not a placeholder: other names the same field has in older client tables (such as a documentation library). check_schema.py matches on these; render_template.py leaves them out of the create payloads."
+  },
+  "tables": [
+    {
+      "key": "deliverables",
+      "name": "Deliverables",
+      "description": "What {{PROVIDER}} has delivered to {{CLIENT}}: dashboards, apps, documents and videos, with the file attached or a link to it.",
+      "fields": [
+        {
+          "name": "Name",
+          "type": "singleLineText",
+          "description": "The name of the deliverable, as {{CLIENT}} would call it.",
+          "also_called": [
+            "Document Name"
+          ]
+        },
+        {
+          "name": "Type",
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "name": "Dashboard"
+              },
+              {
+                "name": "App"
+              },
+              {
+                "name": "Training Video"
+              },
+              {
+                "name": "Document"
+              },
+              {
+                "name": "Automation"
+              },
+              {
+                "name": "Other"
+              }
+            ]
+          },
+          "description": "What kind of deliverable this is: Dashboard, App, Training Video, Document, Automation or Other.",
+          "also_called": [
+            "Document Type"
+          ]
+        },
+        {
+          "name": "Status",
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "name": "Draft"
+              },
+              {
+                "name": "Shared"
+              },
+              {
+                "name": "In review"
+              },
+              {
+                "name": "Approved"
+              },
+              {
+                "name": "Superseded"
+              }
+            ]
+          },
+          "description": "Where the deliverable stands: Draft ({{PROVIDER}} is still building it), Shared ({{CLIENT}} has been sent it), In review ({{CLIENT}} is checking it), Approved ({{CLIENT}} has accepted it) or Superseded (a newer version replaced it)."
+        },
+        {
+          "name": "Copy Held",
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "name": "File attached"
+              },
+              {
+                "name": "Link only"
+              }
+            ]
+          },
+          "description": "File attached when a copy is in the File field (a link may also be filled in); Link only when there is no copy in the File field and the Link field is the only way to open it."
+        },
+        {
+          "name": "What It Is",
+          "type": "multilineText",
+          "description": "A plain-English description of what the deliverable does and what it shows."
+        },
+        {
+          "name": "Who It Is For",
+          "type": "singleLineText",
+          "description": "The people at {{CLIENT}} who use this deliverable, by name or by role."
+        },
+        {
+          "name": "File",
+          "type": "multipleAttachments",
+          "description": "The file itself, such as a PDF, a video or an export, when {{PROVIDER}} has a copy to attach."
+        },
+        {
+          "name": "Link",
+          "type": "url",
+          "description": "The web address where the deliverable lives, such as the dashboard or app page.",
+          "also_called": [
+            "Source Link"
+          ]
+        },
+        {
+          "name": "Date Delivered",
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "iso"
+            }
+          },
+          "description": "The date {{PROVIDER}} first shared this deliverable with {{CLIENT}}.",
+          "also_called": [
+            "Document Date"
+          ]
+        },
+        {
+          "name": "Delivered By",
+          "type": "singleLineText",
+          "description": "The person at {{PROVIDER}} who delivered it.",
+          "also_called": [
+            "Author"
+          ]
+        },
+        {
+          "name": "Client To-Do",
+          "type": "multilineText",
+          "description": "Anything {{CLIENT}} needs to do with this deliverable, such as review it or sign in for the first time."
+        },
+        {
+          "name": "Open Questions",
+          "type": "multilineText",
+          "description": "Questions about this deliverable that are still waiting on an answer."
+        },
+        {
+          "name": "Supersedes",
+          "type": "multilineText",
+          "description": "The name of the older deliverable this one replaces, if there is one."
+        },
+        {
+          "name": "Last Checked",
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "iso"
+            }
+          },
+          "description": "The date someone last opened this deliverable and confirmed it still works and shows current information."
+        },
+        {
+          "name": "Notes",
+          "type": "multilineText",
+          "description": "Anything else worth knowing about this deliverable."
+        }
+      ],
+      "fields_added_after_create": [
+        {
+          "name": "Created",
+          "type": "createdTime",
+          "options": {
+            "result": {
+              "type": "dateTime",
+              "options": {
+                "dateFormat": {
+                  "name": "local"
+                },
+                "timeFormat": {
+                  "name": "12hour"
+                },
+                "timeZone": "client"
+              }
+            }
+          },
+          "description": "The date and time this row was added; Airtable fills it in."
+        }
+      ]
+    },
+    {
+      "key": "fyi",
+      "name": "FYI",
+      "description": "Plain-language guides and training for the {{CLIENT}} team: how to use the tools {{PROVIDER}} built, with the video or document attached.",
+      "fields": [
+        {
+          "name": "Title",
+          "type": "singleLineText",
+          "description": "The name of the guide or training, as the {{CLIENT}} team would search for it."
+        },
+        {
+          "name": "Summary",
+          "type": "multilineText",
+          "description": "Two or three sentences on what the guide covers and when to use it."
+        },
+        {
+          "name": "Document Text",
+          "type": "multilineText",
+          "description": "The full text of the guide, so it can be read and searched without opening the attachment."
+        },
+        {
+          "name": "Audience",
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "name": "Staff"
+              },
+              {
+                "name": "Leadership"
+              },
+              {
+                "name": "Both"
+              }
+            ]
+          },
+          "description": "Who the guide is written for: Staff (the people doing the daily work), Leadership, or Both."
+        },
+        {
+          "name": "Topic",
+          "type": "singleSelect",
+          "options": {
+            "choices": "{{TOPICS}}"
+          },
+          "description": "Which {{CLIENT}} tool or process the guide is about."
+        },
+        {
+          "name": "Format",
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "name": "Training Video"
+              },
+              {
+                "name": "How-To Document"
+              },
+              {
+                "name": "Reference"
+              }
+            ]
+          },
+          "description": "What kind of guide this is: a training video, a how-to document, or a reference sheet."
+        },
+        {
+          "name": "Source Link",
+          "type": "url",
+          "description": "The web address of the original video or document, if it lives somewhere outside Airtable."
+        },
+        {
+          "name": "Version / Updated",
+          "type": "date",
+          "options": {
+            "dateFormat": {
+              "name": "us"
+            }
+          },
+          "description": "The date this guide was last updated, so readers know how current it is."
+        },
+        {
+          "name": "Status",
+          "type": "singleSelect",
+          "options": {
+            "choices": [
+              {
+                "name": "Draft"
+              },
+              {
+                "name": "Final"
+              }
+            ]
+          },
+          "description": "Draft while {{PROVIDER}} is still writing the guide; Final once it is ready for the {{CLIENT}} team to use."
+        },
+        {
+          "name": "Attachments",
+          "type": "multipleAttachments",
+          "description": "The video, PDF or other file for this guide."
+        }
+      ],
+      "fields_added_after_create": []
+    }
+  ]
+}

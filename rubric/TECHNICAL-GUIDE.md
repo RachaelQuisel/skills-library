@@ -24,9 +24,9 @@
 
 ### Outputs
 
-- Test results and failure details appear in [GitHub Actions](https://github.com/RachaelQuisel/Skills/actions/workflows/maintained-skills.yml).
+- Test results and failure details stay in Rachael's private working repository.
 - Actionable alerts appear in ChatGPT. They cover recorded check failures, not unrecorded live use.
-- Use the [support form](https://github.com/RachaelQuisel/Skills/issues/new?template=skill-maintenance.yml) to report a live problem.
+- Use [GitHub Issues](https://github.com/RachaelQuisel/skills-library/issues) to report a problem.
 - Follow the [maintenance guide](../maintenance/README.md) to review changes or return to an earlier version.
 
 **Owner:** Rachael Quisel. **Live compatibility:** unverified.
