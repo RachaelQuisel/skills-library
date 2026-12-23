@@ -1,10 +1,10 @@
 ---
-name: mistakes
-version: 1.0.1
-description: Perform an evidence-based self-review of the assistant's (Claude's or Codex's) prior answer, plan, artifact, tool use, or claimed completion. Use when the user invokes `$mistakes` or `/mistakes`, asks "what mistakes did you make?", requests a self-audit or postmortem, challenges an earlier claim, or asks to identify, correct, or prevent errors in prior work.
+name: mistakes-diagnostic
+version: 1.1.0
+description: Perform an evidence-based self-review of the assistant's (Claude's or Codex's) prior answer, plan, artifact, tool use, or claimed completion, and report the findings without changing the work unless the user also asks for fixes. Use when the user invokes `$mistakes-diagnostic` or `/mistakes-diagnostic`, asks "what mistakes did you make?", requests a self-audit or postmortem, challenges an earlier claim, or asks to identify, correct, or prevent errors in prior work.
 ---
 
-# Mistakes
+# Mistakes: diagnostic
 
 ## Purpose in plain English
 

@@ -1,6 +1,6 @@
 ---
 name: airtable-deliverables-fyi-tables
-version: 1.0.1
+version: 1.0.2
 description: "Airtable: deliverables and FYI tables. Builds a Deliverables table (what XRAY delivered to a client: dashboards, apps, documents, videos, with file and link fields) and an FYI table (client education: guides and training videos with attachments) in any client's Airtable base from a saved template, then adds or updates their rows. Use whenever Rachael asks for a deliverables table, an FYI table, a client education or client knowledge table, a place to log what was delivered, or says 'add these to the deliverables table', 'log this dashboard/app/video as a deliverable', 'put the training video in FYI', or pastes a message to a client listing dashboards or tools she shared, even if she does not name the tables. Also use to check whether a base's existing Deliverables or FYI table matches the template."
 ---
 
@@ -46,7 +46,7 @@ Follow these rules. If you have your own Airtable rules, read those too.
 2. **Check scripts that find tables by name.** Automation scripts can call `base.getTable("FYI")`, and a new table with that name would start receiving their reads and writes. Read the script steps of the base's automations (`list_automations`, then `get_automation`) and search them for "FYI" and "Deliverable". Report what you found either way.
 3. **Find the base's change record.** Most client bases have a Change Log or Automation Inventory table. Read its fields and existing select options so the row you add later uses an existing option.
 4. **Pick the FYI topics.** Use the client's main tools or processes as their team names them: the app's tab names, the workflows in the build plan. For example: Order Tracker, Vendor Letters, Intake Window and Due Dates. Ask Rachael only if the base and the client folder give no clear answer.
-5. **Write the documents that come before the first write:** the plain-English README, the design document and the /rubric pass. See `references/docs-checklist.md`.
+5. **Write the documents that come before the first write:** the plain-English README, the design document and the /rubric-iterative pass. See `references/docs-checklist.md`.
 6. **Fill in the template:**
    ```bash
    python3 scripts/render_template.py --client "<Client name>" --topics "<Topic A>, <Topic B>"

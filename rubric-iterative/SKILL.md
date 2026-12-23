@@ -1,10 +1,10 @@
 ---
-name: rubric
-version: 1.0.3
-description: Build a plan or specification, create a task-specific grading rubric, grade the first draft honestly, and revise it before presenting the final result. Use when the user invokes `$rubric`, asks for the rubric workflow, requests an ultrathought self-correction loop, or wants a project-tracking table evaluated and improved.
+name: rubric-iterative
+version: 1.1.0
+description: Build a plan or specification, create a task-specific grading rubric, grade the first draft honestly, and revise it before presenting the final result. Use when the user invokes `$rubric-iterative`, asks for the rubric workflow, requests an ultrathought self-correction loop, or wants a project-tracking table evaluated and improved.
 ---
 
-# Rubric
+# Rubric: iterative
 
 Define what a good result must do. Grade a draft against those criteria, then improve it.
 

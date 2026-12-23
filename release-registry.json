@@ -95,7 +95,7 @@
     {
       "name": "zite-prompt",
       "root": "plugins/zite-prompt",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "manifests": [
         "plugins/zite-prompt/plugin.json",
         "plugins/zite-prompt/.claude-plugin/plugin.json",
@@ -108,14 +108,14 @@
     {
       "name": "find-fix-mistakes",
       "root": "plugins/find-fix-mistakes",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "manifests": [
         "plugins/find-fix-mistakes/plugin.json",
         "plugins/find-fix-mistakes/.claude-plugin/plugin.json",
         "plugins/find-fix-mistakes/.codex-plugin/plugin.json"
       ],
       "skills": [
-        "plugins/find-fix-mistakes/skills/mistakes/SKILL.md",
+        "plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md",
         "plugins/find-fix-mistakes/skills/fixmistakes/SKILL.md"
       ]
     },
@@ -204,8 +204,8 @@
     },
     {
       "path": "airtable-deliverables-fyi-tables/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "9aaddb2b3ca9337a54265922b805f2987d68367997d94ccca64a1dc40bc49ef7",
+      "version": "1.0.2",
+      "sha256": "c05592a619fed92d90e11864993322641d96d7530dcc941bd4bff4fc12111fae",
       "source": "airtable-deliverables-fyi-tables/SKILL.md",
       "guide": "airtable-deliverables-fyi-tables/README.md"
     },
@@ -896,11 +896,11 @@
       "guide": "micro-case-study/README.md"
     },
     {
-      "path": "mistakes/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "5235be37cf6822945530541764504373b8f906ab4bbe6dca420b0622e2e6cf5a",
-      "source": "mistakes/SKILL.md",
-      "guide": "mistakes/README.md"
+      "path": "mistakes-diagnostic/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "7fc143901b844312507a8221a3604532297c91415922fc678e7a7c2f18c38a8d",
+      "source": "mistakes-diagnostic/SKILL.md",
+      "guide": "mistakes-diagnostic/README.md"
     },
     {
       "path": "new-account/SKILL.md",
@@ -1002,16 +1002,16 @@
     },
     {
       "path": "plugins/find-fix-mistakes/skills/fixmistakes/SKILL.md",
-      "version": "1.0.4",
-      "sha256": "e2211ae9ffb8b4109d0103b0e9599e40eb634c0eb4cf4932b566c5580be25dd8",
+      "version": "1.1.0",
+      "sha256": "b45b9a30e1202af449ac8bd9801bbe3a85597469e781ddc4147cb7dd8bbb588c",
       "source": "plugins/find-fix-mistakes/skills/fixmistakes/SKILL.md",
       "guide": "plugins/find-fix-mistakes/README.md"
     },
     {
-      "path": "plugins/find-fix-mistakes/skills/mistakes/SKILL.md",
-      "version": "1.0.4",
-      "sha256": "8bcb7b46e4e1ef69b458a0c081ff51fe2fe48ec446fc80ed303751bf280cb005",
-      "source": "plugins/find-fix-mistakes/skills/mistakes/SKILL.md",
+      "path": "plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "5a24fdb457cc0551ee7c758f4c1e0aaabd5789296966f63f3f3a9f5996e40efd",
+      "source": "plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md",
       "guide": "plugins/find-fix-mistakes/README.md"
     },
     {
@@ -1044,8 +1044,8 @@
     },
     {
       "path": "plugins/zite-prompt/skills/zite-prompt/SKILL.md",
-      "version": "1.3.1",
-      "sha256": "526504b7b4264a9cb8fdb90ae6be5002fcc537986d423469896783111fd4475b",
+      "version": "1.3.2",
+      "sha256": "ecd4b98e21da4595e20cc82953837363d2f56fbec4f25308c15894bb2d784fbb",
       "source": "plugins/zite-prompt/skills/zite-prompt/SKILL.md",
       "guide": "plugins/zite-prompt/skills/zite-prompt/README.md"
     },
@@ -1190,11 +1190,18 @@
       "guide": "review/README.md"
     },
     {
-      "path": "rubric/SKILL.md",
-      "version": "1.0.3",
-      "sha256": "ed8bd4503b44a143b8b64107e070b54f10a41393ee59988084109d92b48d0eb4",
-      "source": "rubric/SKILL.md",
-      "guide": "rubric/README.md"
+      "path": "rubric-evaluative/SKILL.md",
+      "version": "1.0.0",
+      "sha256": "b5fdbb61510affe35a700cd88884f10e14834a387d4b939f6a82263f73530f37",
+      "source": "rubric-evaluative/SKILL.md",
+      "guide": "rubric-evaluative/README.md"
+    },
+    {
+      "path": "rubric-iterative/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "cc696a68ef3efa5e37df423a51fec8d7eb635aef83aa4b2901b5e88c065c5f12",
+      "source": "rubric-iterative/SKILL.md",
+      "guide": "rubric-iterative/README.md"
     },
     {
       "path": "session-instincts-learner-local/SKILL.md",

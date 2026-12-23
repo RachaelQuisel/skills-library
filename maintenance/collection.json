@@ -69,7 +69,7 @@
     {
       "id": "airtable-deliverables-fyi-tables",
       "path": "airtable-deliverables-fyi-tables",
-      "baseline_tree_sha": null,
+      "baseline_tree_sha": "3c98dc8aa792c8d7436b511aa0685d96fdb2a8d7",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1043,7 +1043,7 @@
       "id": "find-fix-mistakes:fixmistakes",
       "path": "plugins/find-fix-mistakes/skills/fixmistakes",
       "readme_path": "plugins/find-fix-mistakes/README.md",
-      "baseline_tree_sha": "0a750cdec8b104076638b0c2b45e5dff12cf09b6",
+      "baseline_tree_sha": "5396fa730dff34c6a11e728277e85233c92a312d",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1051,10 +1051,10 @@
       "suites": []
     },
     {
-      "id": "find-fix-mistakes:mistakes",
-      "path": "plugins/find-fix-mistakes/skills/mistakes",
+      "id": "find-fix-mistakes:mistakes-corrective",
+      "path": "plugins/find-fix-mistakes/skills/mistakes-corrective",
       "readme_path": "plugins/find-fix-mistakes/README.md",
-      "baseline_tree_sha": "02b4ecfb4e65f809c6358e56d345c4463843f7ea",
+      "baseline_tree_sha": "a41dcbc39a1e8aabc36c26401c7d6baf0dae24f1",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1394,9 +1394,9 @@
       "suites": []
     },
     {
-      "id": "mistakes",
-      "path": "mistakes",
-      "baseline_tree_sha": "2b2bda41ba0ef2e51f546bee86cc59f875f4ac26",
+      "id": "mistakes-diagnostic",
+      "path": "mistakes-diagnostic",
+      "baseline_tree_sha": "46f38901c26dcd4572ca9f293c886acb4aef85ab",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1704,9 +1704,19 @@
       "suites": []
     },
     {
-      "id": "rubric",
-      "path": "rubric",
-      "baseline_tree_sha": "901549204a14a706d183ef29db0e9feb42ce0d37",
+      "id": "rubric-evaluative",
+      "path": "rubric-evaluative",
+      "baseline_tree_sha": "10cd687cc79e2256733b71558d3619165fed8862",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "rubric-iterative",
+      "path": "rubric-iterative",
+      "baseline_tree_sha": "5ebb55e12090c77b47c07f4f8cbc7004db3fc20a",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -2250,7 +2260,7 @@
       "id": "zite-prompt:zite-prompt",
       "path": "plugins/zite-prompt/skills/zite-prompt",
       "readme_path": "plugins/zite-prompt/README.md",
-      "baseline_tree_sha": "86f35c5035e898429b059ded0a13ffaef14fcebc",
+      "baseline_tree_sha": "b961fd45a314c7dec9193c8827fc364ed67c101e",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],

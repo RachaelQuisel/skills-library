@@ -15,7 +15,7 @@ For example: `~/Claude-Work/CLIENTS/Example/Documents/deliverables-tables/2026-1
 | 1 | README | Before the first write | Plain English for the client: what the two tables are, what each field means, what they need to do (usually nothing yet). |
 | 2 | Runner | | No script: the change is a few connector calls (the payloads come from `render_template.py`). Say so in the design document's list of the seven. |
 | 3 | Design | Before the first write | Why; the live check for existing tables; the full field list (paste `render_template.py --markdown`); the automation script check; side effects; repeat-run safety; the writes; the Change Log row values; how to undo. |
-| 4 | Rubric | Before the first write | Run the /rubric skill on the design. Save the score and the fixes made. |
+| 4 | Rubric | Before the first write | Run the /rubric-iterative skill on the design. Save the score and the fixes made. |
 | 5 | Diff | After | Table list before and after (save both as JSON in `before/` and `after/`), the new table and field IDs, the select option IDs, and the `check_schema.py` output. |
 | 6 | Change Log row | After | See below. |
 | 7 | Post-run | After | What happened, links to 3, 4, 5 and 6, anything left for Rachael (attachments, views), and open questions. |

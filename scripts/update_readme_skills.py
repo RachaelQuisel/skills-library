@@ -4,9 +4,9 @@ Run these commands from the main folder of this repo:
   python3 scripts/update_readme_skills.py          rewrite the list
   python3 scripts/update_readme_skills.py --check  report problems without changing README.md
 
-README.md holds the one sentence for each skill. The script finds the SKILL.md files,
+README.md holds the description of each skill. Write descriptions with the voice-align skill. The script finds the SKILL.md files,
 corrects the links, removes rows for skills that no longer exist, sorts the rows,
-and updates the count. The script stops when a skill has no sentence.
+and updates the count. The script stops when a skill has no description.
 A plugin copy of a top-level skill is not listed twice. The script prints a note when
 two skills share a folder name but have different SKILL.md files.
 """
@@ -82,12 +82,12 @@ def build(text, skills):
             else:
                 seen.add(name)
                 sections[-1][1][name] = sentence
-                if not re.match(r'[A-Z].* .*\.$', sentence):
-                    problems.append(f'The description of {name} is not a full sentence. '
+                if not re.match(r'"?[A-Z].* .*\."?$', sentence):
+                    problems.append(f'The description of {name} is not written in full sentences. '
                                     'Start with a capital letter and end with a period.')
     for name in sorted(set(skills) - seen):
         problems.append(f'README.md has no description for {name}. Add this row under a heading: '
-                        f'| [`{name}`]({skills[name]}) | Claude does one clear thing. |')
+                        f'| [`{name}`]({skills[name]}) | Two to four sentences in the voice-align style. |')
     top = sum('/' not in p.removesuffix('/SKILL.md') for p in skills.values())
     out = ['', f'This repo has {top} skills in top-level folders and {len(skills) - top} more inside '
            '`plugins`. Select a name to open the skill\'s `SKILL.md` file.', '']
