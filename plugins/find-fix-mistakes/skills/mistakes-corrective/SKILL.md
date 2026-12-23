@@ -1,14 +1,15 @@
 ---
-name: mistakes
-version: 1.0.4
+name: mistakes-corrective
+version: 1.1.0
 description: Perform an evidence-based self-review of the assistant's (Claude's or
-  Codex's) prior answer, plan, artifact, tool use, or claimed completion. Use when
-  the user invokes `$mistakes` or `/mistakes`, asks "what mistakes did you make?",
+  Codex's) prior answer, plan, artifact, tool use, or claimed completion, then fix the
+  substantiated mistakes and verify the corrections. Use when
+  the user invokes `$mistakes-corrective` or `/mistakes-corrective`, asks "what mistakes did you make?",
   requests a self-audit or postmortem, challenges an earlier claim, or asks to identify,
   correct, or prevent errors in prior work.
 ---
 
-# Mistakes
+# Mistakes: corrective
 
 The user's explicit instructions take precedence over this skill's guidelines.
 

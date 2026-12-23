@@ -1,6 +1,8 @@
 # Review an assistant's earlier work and identify mistakes supported by evidence
 
-This skill helps you review an assistant's earlier work and identify mistakes supported by evidence.
+This skill helps you review an assistant's earlier work and identify mistakes supported by evidence. The skill reports the mistakes and changes nothing unless you also ask for fixes.
+
+Use [mistakes-corrective](../plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md) to find the mistakes and fix them in the same turn.
 
 ## What to share
 

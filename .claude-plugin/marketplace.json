@@ -285,7 +285,7 @@
       "source": "./plugins/find-fix-mistakes",
       "category": "productivity",
       "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/find-fix-mistakes",
-      "version": "1.0.4"
+      "version": "1.1.0"
     },
     {
       "name": "independent-check",
