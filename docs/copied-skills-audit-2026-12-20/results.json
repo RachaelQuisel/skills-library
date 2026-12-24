@@ -1,0 +1,3456 @@
+{
+  "credits": 93,
+  "counts": {
+    "recommended": 71,
+    "mine": 10,
+    "recommended (needs Rachael's call)": 12
+  },
+  "rows": [
+    {
+      "id": "Skill:_template",
+      "skill": "_template",
+      "source": "RachaelQuisel/OpenBrain:skills/_template/SKILL.md",
+      "maker": {
+        "name": "Open Brain contributors",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/_template/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": null,
+        "batch_commit_changed_only_the_batch_block": null,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": []
+      },
+      "basis": "54ef592e69940fc9",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "No fork-only commit changed this skill's files. The files are the same as at the fork point [`6c673f0`](https://github.com/NateBJones-Projects/OB1/commit/6c673f0)."
+    },
+    {
+      "id": "Skill:agent-activity-log",
+      "skill": "agent-activity-log",
+      "source": "RachaelQuisel/skills-library:agent-activity-log/SKILL.md",
+      "maker": {
+        "name": "Airtable",
+        "repo": "airtable/skills",
+        "url": "https://github.com/airtable/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 13,
+        "maker_commit": "295ab93",
+        "maker_commit_date": "2026-06-09",
+        "maker_path": "plugins/airtable/skills/agent-activity-log/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": false,
+          "other_frontmatter_differs": [
+            "metadata"
+          ]
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 1,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "agent-activity-log",
+          "maker": "agent-activity-log"
+        },
+        "description": {
+          "copy": "Scaffold and operate an opt-in Agent activity log table that records what the agent did, decided, and got blocked on across a long-running or multi-session Airtable workflow. Use whenever a workflow skill is being set up for an agent-driven motion (recurring triage, multi-step plan, automated monitoring, agentic workflow), or when the user asks for \"agent activity tracking,\" \"audit log of agent decisions,\" \"agent memory,\" \"track what the agent did,\" or similar. Opt-in — disclose before scaffolding.",
+          "maker": "Scaffold and operate an opt-in `Agent activity log` table that records what the agent did, decided, and got blocked on across a long-running or multi-session Airtable workflow. Use whenever a workflow skill (product-ops, sales-ops, marketing-ops, etc.) is being set up for an agent-driven motion (recurring triage, multi-step plan, automated monitoring, agentic workflow), or when the user explicitly asks for \"agent activity tracking,\" \"audit log of agent decisions,\" \"agent memory,\" \"track what the agent did,\" or similar. The pattern is opt-in (front-load the offer, frame as auditability for the user's benefit, not surveillance). Composes into workflow skills the same way `show-airtable-link` does — workflow skills point at this skill rather than re-implementing the schema inline."
+        },
+        "other_frontmatter": {
+          "metadata": {
+            "copy": "upstream_author: airtable upstream_version: '1.0.0' local_fork: rachael-quisel forked: 2026-08-10",
+            "maker": "author: airtable"
+          }
+        },
+        "body_similarity": 0.2824,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 134,
+            "removed": 54,
+            "in_no_maker_version": 109
+          }
+        }
+      },
+      "basis": "d8ecf2fd449b1425",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy's frontmatter says `local_fork: rachael-quisel`, `forked: 2026-08-10`, and `upstream_version: '1.0.0'`. 109 lines of the copy's SKILL.md are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`295ab93`](https://github.com/airtable/skills/commit/295ab93) (June 9, 2026), with a similarity of 0.28 on a scale of 0 to 1. The copy also holds a notes file, `TODO-airtable-best-practices-gaps.md`, that the maker's folder does not have."
+    },
+    {
+      "id": "Skill:airtable-cli",
+      "skill": "airtable-cli",
+      "source": "RachaelQuisel/skills-library:airtable-cli/SKILL.md",
+      "maker": {
+        "name": "Airtable",
+        "repo": "airtable/skills",
+        "url": "https://github.com/airtable/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 13,
+        "maker_commit": "1a8db58",
+        "maker_commit_date": "2026-05-18",
+        "maker_path": "plugins/airtable/skills/airtable-cli/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "airtable-cli",
+          "maker": "airtable-cli"
+        },
+        "body_similarity": 0.9606,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 6,
+            "removed": 5,
+            "in_no_maker_version": 6
+          }
+        }
+      },
+      "basis": "0a617384979569e8",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy's troubleshooting table has one row that is in no maker version. The row starts with `403 INVALID_PERMISSIONS_OR_MODEL_NOT_FOUND` and tells the reader to query by table ID. The private history of the folder shows that the row arrived on June 22, 2026, four weeks after the copy was made. Public commit [`6ad4db9`](https://github.com/RachaelQuisel/skills-library/commit/6ad4db9) (November 26, 2026) also replaced five example IDs with placeholder IDs. Apart from those six lines, the copy equals the maker's file at [`1a8db58`](https://github.com/airtable/skills/commit/1a8db58) (May 18, 2026)."
+    },
+    {
+      "id": "Skill:airtable-filters",
+      "skill": "airtable-filters",
+      "source": "RachaelQuisel/skills-library:airtable-filters/SKILL.md",
+      "maker": {
+        "name": "Airtable",
+        "repo": "airtable/skills",
+        "url": "https://github.com/airtable/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 13,
+        "maker_commit": "91a1fc9",
+        "maker_commit_date": "2026-04-22",
+        "maker_path": "skills/airtable-filters/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "airtable-filters",
+          "maker": "airtable-filters"
+        },
+        "body_similarity": 0.9818,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 2,
+            "removed": 2,
+            "in_no_maker_version": 2
+          }
+        }
+      },
+      "basis": "34a788a97d6c5bca",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy differs from the maker's file at [`91a1fc9`](https://github.com/airtable/skills/commit/91a1fc9) (April 22, 2026) in two example lines. Public commit [`6ad4db9`](https://github.com/RachaelQuisel/skills-library/commit/6ad4db9) (November 26, 2026) replaced two example field IDs with the placeholder IDs `fldExample0000008` and `fldExample0000009`. The instructions did not change."
+    },
+    {
+      "id": "Skill:airtable-omni-refiner",
+      "skill": "airtable-omni-refiner",
+      "source": "RachaelQuisel/skills-library:airtable-omni-refiner/SKILL.md",
+      "maker": {
+        "name": "Noam Say / Airmakers",
+        "repo": "noamsay/airtable-omni-refiner",
+        "url": "https://github.com/noamsay/airtable-omni-refiner"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 2,
+        "maker_commit": "3f41bd8",
+        "maker_commit_date": "2026-04-15",
+        "maker_path": "SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": false,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 1,
+          "whitespace_only": [],
+          "different": [
+            "UPSTREAM-README.md",
+            "examples/README.md",
+            "examples/wedding-seating-after.jsx",
+            "examples/wedding-seating-before.jsx"
+          ],
+          "only_in_copy": 6,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "airtable-omni-refiner",
+          "maker": "airtable-omni-refiner"
+        },
+        "description": {
+          "copy": "Refine, debug, or extend existing Airtable Omni custom-interface source and guide its return to Airtable. Use when generated code or a reproducible interface bug is supplied, including a Studio handoff; use a Studio for initial design and prompting rather than triggering this skill on every mention of Omni.",
+          "maker": "Refine, debug, and extend code generated by Airtable Omni into a production-ready Interface Extension. Use when the user pastes Omni-generated code and wants to add features Omni can't do (drag & drop, circular layouts, optimistic UI, complex interactions), fix bugs, or harden the code with proper SDK patterns. Invoke when user mentions \"Omni\", \"Airtable custom interface\", \"interface extension\", or pastes code containing `initializeBlock`, `useBase`, `useRecords`, or `@airtable/blocks/interface/ui`."
+        },
+        "body_similarity": 0.0194,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 19,
+            "removed": 1448,
+            "in_no_maker_version": 19
+          },
+          "UPSTREAM-README.md": {
+            "added": 10,
+            "removed": 3,
+            "in_no_maker_version": 9
+          },
+          "examples/README.md": {
+            "added": 5,
+            "removed": 35,
+            "in_no_maker_version": 5
+          },
+          "examples/wedding-seating-after.jsx": {
+            "added": 149,
+            "removed": 325,
+            "in_no_maker_version": 129
+          },
+          "examples/wedding-seating-before.jsx": {
+            "added": 3,
+            "removed": 3,
+            "in_no_maker_version": 3
+          }
+        }
+      },
+      "basis": "708a521fe2ac1435",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy calls itself an adaptation. SKILL.md says the skill is \"Based on\" Noam Say / Airmakers' original skill, and the copy keeps the maker's README as `UPSTREAM-README.md` \"for attribution and provenance\". SKILL.md is a short new file with a similarity of 0.02 on a scale of 0 to 1 to the maker's SKILL.md at [`3f41bd8`](https://github.com/noamsay/airtable-omni-refiner/commit/3f41bd8) (April 15, 2026). The copy adds six files that the maker's repo does not have (`agents/openai.yaml` and five files in `reference/`) and changes both example `.jsx` files."
+    },
+    {
+      "id": "Skill:airtable-overview",
+      "skill": "airtable-overview",
+      "source": "RachaelQuisel/skills-library:airtable-overview/SKILL.md",
+      "maker": {
+        "name": "Airtable",
+        "repo": "airtable/skills",
+        "url": "https://github.com/airtable/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 13,
+        "maker_commit": "91a1fc9",
+        "maker_commit_date": "2026-04-22",
+        "maker_path": "skills/airtable-overview/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "airtable-overview",
+          "maker": "airtable-overview"
+        }
+      },
+      "basis": "67015f88fbb15ca8",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/airtable-overview/SKILL.md` at commit [`91a1fc9`](https://github.com/airtable/skills/commit/91a1fc9) (April 22, 2026)."
+    },
+    {
+      "id": "Skill:airtable-skill",
+      "skill": "airtable-skill",
+      "source": "RachaelQuisel/skills-library:airtable-skill/SKILL.md",
+      "maker": {
+        "name": "Gary Jarrel",
+        "repo": "garyj/airtable-skill",
+        "url": "https://github.com/garyj/airtable-skill"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 4,
+        "maker_commit": "fa45cf8",
+        "maker_commit_date": "2026-01-30",
+        "maker_path": "skills/airtable/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": false,
+          "description_same": false,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 1,
+          "whitespace_only": [],
+          "different": [
+            "privacy.md",
+            "scripts/batch.py",
+            "scripts/records.py",
+            "scripts/schema.py",
+            "scripts/webhooks.py"
+          ],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "airtable-skill",
+          "maker": "airtable"
+        },
+        "description": {
+          "copy": "garyj/airtable-skill — Python (pyairtable) CLI scripts for Airtable connection testing, record CRUD, batch operations, schema management, and webhooks. Use ONLY when the user explicitly asks for the pyairtable Python CLI path or webhook management; otherwise prefer airtable-cli or the native mcp__airtable__* tools.",
+          "maker": "Use when the user mentions Airtable, bases, tables, records, spreadsheets, or needs to query/manage structured data. Provides CLI utilities for connection testing, record CRUD, batch operations, schema management, and webhooks."
+        },
+        "body_similarity": 0.4905,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 52,
+            "removed": 235,
+            "in_no_maker_version": 50
+          },
+          "privacy.md": {
+            "added": 5,
+            "removed": 72,
+            "in_no_maker_version": 5
+          },
+          "scripts/batch.py": {
+            "added": 48,
+            "removed": 324,
+            "in_no_maker_version": 36
+          },
+          "scripts/records.py": {
+            "added": 160,
+            "removed": 633,
+            "in_no_maker_version": 110
+          },
+          "scripts/schema.py": {
+            "added": 136,
+            "removed": 479,
+            "in_no_maker_version": 81
+          },
+          "scripts/webhooks.py": {
+            "added": 91,
+            "removed": 346,
+            "in_no_maker_version": 66
+          }
+        }
+      },
+      "basis": "8ae566bffd4713e3",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy's SKILL.md has a paragraph that starts with `**Rachael note:**` and tells the reader to pick this skill only for webhooks. The description was rewritten to say \"Use ONLY when the user explicitly asks for the pyairtable Python CLI path or webhook management\". Four scripts and `privacy.md` are shorter rewrites of the maker's files, and 298 lines of those five files are in no maker version. The nearest maker version is [`fa45cf8`](https://github.com/garyj/airtable-skill/commit/fa45cf8) (January 30, 2026), where the skill is named `airtable`."
+    },
+    {
+      "id": "Skill:algorithmic-art",
+      "skill": "algorithmic-art",
+      "source": "RachaelQuisel/skills-library:algorithmic-art/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": "Create original artwork from patterns and adjustable rules written in code",
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/algorithmic-art/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 3,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "algorithmic-art",
+          "maker": "algorithmic-art"
+        }
+      },
+      "basis": "c2f7cd6f38abd458",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/algorithmic-art/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 3 other files are identical. The batch commit also added the first heading, because the maker's file has no heading."
+    },
+    {
+      "id": "Skill:anthropic",
+      "skill": "anthropic",
+      "source": "RachaelQuisel/OpenBrain:skills/n-agentic-harnesses/variants/anthropic/SKILL.md",
+      "maker": {
+        "name": "Jonathan Edwards",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/n-agentic-harnesses/variants/anthropic/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md"
+        ]
+      },
+      "basis": "36d10a281d8233a1",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:auto-capture",
+      "skill": "auto-capture",
+      "source": "RachaelQuisel/OpenBrain:skills/auto-capture/SKILL.md",
+      "maker": {
+        "name": "Jared Irish",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/auto-capture/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:autodream-brain-sync",
+      "skill": "autodream-brain-sync",
+      "source": "RachaelQuisel/OpenBrain:skills/autodream-brain-sync/SKILL.md",
+      "maker": {
+        "name": "rumbitopi",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/autodream-brain-sync/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:autoplan",
+      "skill": "autoplan",
+      "source": "RachaelQuisel/gstack:autoplan/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:benchmark",
+      "skill": "benchmark",
+      "source": "RachaelQuisel/gstack:benchmark/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:brainstorming",
+      "skill": "brainstorming",
+      "source": "RachaelQuisel/skills-library:brainstorming/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "0f306f0",
+        "maker_commit_date": "2026-03-24",
+        "maker_path": "skills/brainstorming/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 7,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "brainstorming",
+          "maker": "brainstorming"
+        }
+      },
+      "basis": "5d12a0c94460cc4f",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/brainstorming/SKILL.md` at commit [`0f306f0`](https://github.com/obra/superpowers/commit/0f306f0) (March 24, 2026). 7 other files are identical."
+    },
+    {
+      "id": "Skill:brand-guidelines",
+      "skill": "brand-guidelines",
+      "source": "RachaelQuisel/skills-library:brand-guidelines/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/brand-guidelines/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 1,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "brand-guidelines",
+          "maker": "brand-guidelines"
+        }
+      },
+      "basis": "9f8949ee275d956b",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/brand-guidelines/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 1 other file is identical."
+    },
+    {
+      "id": "Skill:browse",
+      "skill": "browse",
+      "source": "RachaelQuisel/gstack:browse/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [
+          {
+            "commit": "4cbf6cd",
+            "date": "2026-10-23",
+            "subject": "fix: add Write tool to headed-mode sidebar agent (#2)",
+            "files": [
+              "src/server.ts",
+              "test/sidebar-security.test.ts"
+            ]
+          }
+        ],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl",
+          "src/server.ts",
+          "test/sidebar-security.test.ts"
+        ]
+      },
+      "basis": "6467169f7eb44b5b",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "Rachael's fork commit [`4cbf6cd`](https://github.com/RachaelQuisel/gstack/commit/4cbf6cd) (October 23, 2026) changed code in the skill folder. `browse/src/server.ts` passes `Bash,Read,Glob,Grep,Write` to `--allowedTools`, and `browse/test/sidebar-security.test.ts` has a new test named `server allowedTools includes Write`. The test is in no version of the maker's file. The maker had the same `--allowedTools` line for one day ([`cdd6f78`](https://github.com/garrytan/gstack/commit/cdd6f78), March 29, 2026) and dropped the line the next day ([`a1a9336`](https://github.com/garrytan/gstack/commit/a1a9336)), before the fork point."
+    },
+    {
+      "id": "Skill:canary",
+      "skill": "canary",
+      "source": "RachaelQuisel/gstack:canary/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:canvas-design",
+      "skill": "canvas-design",
+      "source": "RachaelQuisel/skills-library:canvas-design/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": "Create an original poster, illustration, or other still design that can be saved as an image or document",
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/canvas-design/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 82,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "canvas-design",
+          "maker": "canvas-design"
+        }
+      },
+      "basis": "b184a053e9f2888d",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/canvas-design/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 82 other files are identical. The batch commit also added the first heading, because the maker's file has no heading."
+    },
+    {
+      "id": "Skill:careful",
+      "skill": "careful",
+      "source": "RachaelQuisel/gstack:careful/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:checkpoint",
+      "skill": "checkpoint",
+      "source": "RachaelQuisel/gstack:checkpoint/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:claude-api",
+      "skill": "claude-api",
+      "source": "RachaelQuisel/skills-library:claude-api/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "5304866",
+        "maker_commit_date": "2026-09-01",
+        "maker_path": "skills/claude-api/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 64,
+          "whitespace_only": [],
+          "different": [
+            "shared/live-sources.md",
+            "shared/model-migration.md",
+            "shared/models.md",
+            "shared/prompt-caching.md",
+            "shared/tool-use-concepts.md"
+          ],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "claude-api",
+          "maker": "claude-api"
+        },
+        "body_similarity": 0.9858,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 10,
+            "removed": 6,
+            "in_no_maker_version": 9
+          },
+          "shared/live-sources.md": {
+            "added": 3,
+            "removed": 0,
+            "in_no_maker_version": 3
+          },
+          "shared/model-migration.md": {
+            "added": 43,
+            "removed": 30,
+            "in_no_maker_version": 36
+          },
+          "shared/models.md": {
+            "added": 26,
+            "removed": 23,
+            "in_no_maker_version": 21
+          },
+          "shared/prompt-caching.md": {
+            "added": 2,
+            "removed": 0,
+            "in_no_maker_version": 1
+          },
+          "shared/tool-use-concepts.md": {
+            "added": 1,
+            "removed": 1,
+            "in_no_maker_version": 1
+          }
+        }
+      },
+      "basis": "889bcc6c39a0670e",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "Public commit [`6ad4db9`](https://github.com/RachaelQuisel/skills-library/commit/6ad4db9) (November 26, 2026) rewrote the model guidance in SKILL.md and in five `shared/` files. 71 lines of those six files are in no maker version. One example is the heading `## Selected Active Models (cached)` with the sentence \"The Opus and Sonnet 5.5 entries were verified on 2026-11-24.\" The 64 other files equal the maker's files at [`5304866`](https://github.com/anthropics/skills/commit/5304866) (September 1, 2026)."
+    },
+    {
+      "id": "Skill:claude-code",
+      "skill": "claude-code",
+      "source": "RachaelQuisel/OpenBrain:skills/heavy-file-ingestion/variants/claude-code/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/heavy-file-ingestion/variants/claude-code/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:claude-desktop",
+      "skill": "claude-desktop",
+      "source": "RachaelQuisel/OpenBrain:skills/heavy-file-ingestion/variants/claude-desktop/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/heavy-file-ingestion/variants/claude-desktop/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:claudeception",
+      "skill": "claudeception",
+      "source": "RachaelQuisel/OpenBrain:skills/claudeception/SKILL.md",
+      "maker": {
+        "name": "Jared Irish",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/claudeception/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:competitive-analysis",
+      "skill": "competitive-analysis",
+      "source": "RachaelQuisel/OpenBrain:skills/competitive-analysis/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/competitive-analysis/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:connect-chrome",
+      "skill": "connect-chrome",
+      "source": "RachaelQuisel/gstack:connect-chrome/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:continuous-learning-v2",
+      "skill": "continuous-learning-v2",
+      "source": "RachaelQuisel/skills-library:session-instincts-learner-local/SKILL.md",
+      "maker": {
+        "name": "Affaan Mustafa and ECC contributors",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 67,
+        "maker_commit": "ee7dded",
+        "maker_commit_date": "2026-07-20",
+        "maker_path": "skills/continuous-learning-v2/SKILL.md",
+        "skill_md": {
+          "body": "whitespace only",
+          "name_same": false,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 10,
+          "whitespace_only": [],
+          "different": [
+            "agents/observer.md"
+          ],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": [
+            "scripts/detect-project.sh",
+            "scripts/instinct-cli.py",
+            "scripts/migrate-homunculus.sh"
+          ]
+        },
+        "name": {
+          "copy": "session-instincts-learner-local",
+          "maker": "continuous-learning-v2"
+        },
+        "changed_lines": {
+          "agents/observer.md": {
+            "added": 1,
+            "removed": 1,
+            "in_no_maker_version": 1
+          }
+        }
+      },
+      "basis": "dc850c9e041a0a12",
+      "verdict": "recommended",
+      "decided_by": "decisions.json",
+      "evidence": "Renamed only. The folder and the `name:` line changed from `continuous-learning-v2` to `session-instincts-learner-local`, and one path in `agents/observer.md` follows the new folder name. SKILL.md has the same text, apart from whitespace, as the maker's file at [`ee7dded`](https://github.com/affaan-m/ECC/commit/ee7dded) (July 20, 2026), and the text of 10 other files is identical. Three scripts in `scripts/` are not marked as executable in the copy, which does not count as an edit.",
+      "renamed_or_reworded_only": "folder and name"
+    },
+    {
+      "id": "Skill:cso",
+      "skill": "cso",
+      "source": "RachaelQuisel/gstack:cso/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:deal-memo-drafting",
+      "skill": "deal-memo-drafting",
+      "source": "RachaelQuisel/OpenBrain:skills/deal-memo-drafting/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/deal-memo-drafting/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:design-consultation",
+      "skill": "design-consultation",
+      "source": "RachaelQuisel/gstack:design-consultation/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:design-html",
+      "skill": "design-html",
+      "source": "RachaelQuisel/gstack:design-html/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:design-review",
+      "skill": "design-review",
+      "source": "RachaelQuisel/gstack:design-review/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:design-shotgun",
+      "skill": "design-shotgun",
+      "source": "RachaelQuisel/gstack:design-shotgun/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:dispatching-parallel-agents",
+      "skill": "dispatching-parallel-agents",
+      "source": "RachaelQuisel/skills-library:dispatching-parallel-agents/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "9ccce3b",
+        "maker_commit_date": "2026-03-11",
+        "maker_path": "skills/dispatching-parallel-agents/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "dispatching-parallel-agents",
+          "maker": "dispatching-parallel-agents"
+        }
+      },
+      "basis": "388e86c7f7cccc90",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/dispatching-parallel-agents/SKILL.md` at commit [`9ccce3b`](https://github.com/obra/superpowers/commit/9ccce3b) (March 11, 2026)."
+    },
+    {
+      "id": "Skill:doc-coauthoring",
+      "skill": "doc-coauthoring",
+      "source": "RachaelQuisel/skills-library:doc-coauthoring/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "0075614",
+        "maker_commit_date": "2025-12-04",
+        "maker_path": "skills/doc-coauthoring/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "doc-coauthoring",
+          "maker": "doc-coauthoring"
+        }
+      },
+      "basis": "4d32bd708015d165",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/doc-coauthoring/SKILL.md` at commit [`0075614`](https://github.com/anthropics/skills/commit/0075614) (December 4, 2025)."
+    },
+    {
+      "id": "Skill:document-release",
+      "skill": "document-release",
+      "source": "RachaelQuisel/gstack:document-release/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:financial-model-review",
+      "skill": "financial-model-review",
+      "source": "RachaelQuisel/OpenBrain:skills/financial-model-review/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/financial-model-review/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:finishing-a-development-branch",
+      "skill": "finishing-a-development-branch",
+      "source": "RachaelQuisel/skills-library:finishing-a-development-branch/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "141953a",
+        "maker_commit_date": "2025-10-17",
+        "maker_path": "skills/finishing-a-development-branch/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "finishing-a-development-branch",
+          "maker": "finishing-a-development-branch"
+        },
+        "body_similarity": 0.933,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 12,
+            "removed": 14,
+            "in_no_maker_version": 9
+          }
+        }
+      },
+      "basis": "86d6bda6e445548c",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy differs from each maker version in real steps. Nine lines are in no branch and no pull request of the maker's repo, for example `**For Options 1 and 4 only:**` and the command `git worktree list --porcelain | grep -F \"$(git rev-parse --show-toplevel)\"`. The copy also lacks the maker's closing `## Integration` section. The nearest maker version is [`141953a`](https://github.com/obra/superpowers/commit/141953a) (October 17, 2025). These differences were already in the copy on the day the folder was first saved in the private repo (May 10, 2026), so the history cannot show who wrote them."
+    },
+    {
+      "id": "Skill:freeze",
+      "skill": "freeze",
+      "source": "RachaelQuisel/gstack:freeze/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:frontend-design",
+      "skill": "frontend-design",
+      "source": "RachaelQuisel/skills-library:frontend-design/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "41bbe19",
+        "maker_commit_date": "2026-09-03",
+        "maker_path": "skills/frontend-design/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 1,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "frontend-design",
+          "maker": "frontend-design"
+        }
+      },
+      "basis": "1e2b5135012da9b8",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/frontend-design/SKILL.md` at commit [`41bbe19`](https://github.com/anthropics/skills/commit/41bbe19) (September 3, 2026). 1 other file is identical."
+    },
+    {
+      "id": "Skill:git-guardrails-claude-code",
+      "skill": "git-guardrails-claude-code",
+      "source": "RachaelQuisel/skills-library:git-guardrails-claude-code/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "b81729c",
+        "maker_commit_date": "2026-02-10",
+        "maker_path": "git-guardrails-claude-code/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 1,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "git-guardrails-claude-code",
+          "maker": "git-guardrails-claude-code"
+        }
+      },
+      "basis": "f2de502828de0af0",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `git-guardrails-claude-code/SKILL.md` at commit [`b81729c`](https://github.com/mattpocock/skills/commit/b81729c) (February 10, 2026). 1 other file is identical."
+    },
+    {
+      "id": "Skill:grill-me",
+      "skill": "grill-me",
+      "source": "RachaelQuisel/skills-library:grill-me/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "98fecc7",
+        "maker_commit_date": "2026-03-26",
+        "maker_path": "grill-me/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": false,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "grill-me",
+          "maker": "grill-me"
+        },
+        "description": {
+          "copy": "Stress-test a plan or design through a relentless, branch-by-branch interview until every load-bearing decision is resolved. Use when the user says \"grill me\", \"interview me on this\", \"stress-test this plan\", \"find the holes\", or wants someone to find the gaps before they commit. The point is to surface unanswered questions early so they get answered on a whiteboard, not in production.",
+          "maker": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\"."
+        },
+        "body_similarity": 0.1111,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 29,
+            "removed": 3,
+            "in_no_maker_version": 20
+          }
+        }
+      },
+      "basis": "812431c327dbdf80",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy's body is a rewrite. The body has the sections `## How to run`, `## Branches to walk`, and `## When to stop`, and 20 of its lines are in no version of a SKILL.md in the maker's repo. The description was rewritten too. The private history of the folder shows that the copy equaled the maker's file at [`98fecc7`](https://github.com/mattpocock/skills/commit/98fecc7) (March 26, 2026) when the folder was added on April 7, 2026, and that the rewrite arrived on June 7, 2026."
+    },
+    {
+      "id": "Skill:gstack-upgrade",
+      "skill": "gstack-upgrade",
+      "source": "RachaelQuisel/gstack:gstack-upgrade/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:gstack:qa",
+      "skill": "gstack:qa",
+      "source": "RachaelQuisel/gstack:qa/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:gstack:review",
+      "skill": "gstack:review",
+      "source": "RachaelQuisel/gstack:review/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:gstack:ship",
+      "skill": "gstack:ship",
+      "source": "RachaelQuisel/gstack:ship/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:guard",
+      "skill": "guard",
+      "source": "RachaelQuisel/gstack:guard/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:health",
+      "skill": "health",
+      "source": "RachaelQuisel/gstack:health/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:heavy-file-ingestion",
+      "skill": "heavy-file-ingestion",
+      "source": "RachaelQuisel/OpenBrain:skills/heavy-file-ingestion/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/heavy-file-ingestion/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md",
+          "variants/claude-code/README.md",
+          "variants/claude-code/SKILL.md",
+          "variants/claude-code/TECHNICAL-GUIDE.md",
+          "variants/claude-desktop/README.md",
+          "variants/claude-desktop/SKILL.md",
+          "variants/claude-desktop/TECHNICAL-GUIDE.md",
+          "variants/codex/README.md",
+          "variants/codex/SKILL.md",
+          "variants/codex/TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "fc1c187965ab5d1a",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:internal-comms",
+      "skill": "internal-comms",
+      "source": "RachaelQuisel/skills-library:internal-comms/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": "Prepare internal company communications in the formats the team uses",
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/internal-comms/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 5,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 1,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "internal-comms",
+          "maker": "internal-comms"
+        }
+      },
+      "basis": "4f400e0f48ca70e7",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "SKILL.md and the five other maker files equal the maker's files at [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). The batch commit also added the first heading. The copy holds one extra example file, which the private history shows arrived on August 5, 2026. SKILL.md does not mention the extra file, so the instructions did not change."
+    },
+    {
+      "id": "Skill:investigate",
+      "skill": "investigate",
+      "source": "RachaelQuisel/gstack:investigate/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:land-and-deploy",
+      "skill": "land-and-deploy",
+      "source": "RachaelQuisel/gstack:land-and-deploy/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:learn",
+      "skill": "learn",
+      "source": "RachaelQuisel/gstack:learn/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:mcp-builder",
+      "skill": "mcp-builder",
+      "source": "RachaelQuisel/skills-library:mcp-builder/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/mcp-builder/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 8,
+          "whitespace_only": [],
+          "different": [
+            "scripts/evaluation.py"
+          ],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "mcp-builder",
+          "maker": "mcp-builder"
+        },
+        "changed_lines": {
+          "scripts/evaluation.py": {
+            "added": 3,
+            "removed": 3,
+            "in_no_maker_version": 3
+          }
+        }
+      },
+      "basis": "318446262818f2dd",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "Public commit [`c1163ec`](https://github.com/RachaelQuisel/skills-library/commit/c1163ec) (December 12, 2026) changed code in `scripts/evaluation.py`. Three lines that set or show the default model went from `claude-3-7-sonnet-20250219` and `claude-3-5-sonnet-20241022` to `claude-sonnet-5-5`. SKILL.md and the 8 other files equal the maker's files at [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). This row holds the smallest edit that counts under the rule. The edit counts because the edit is in a script."
+    },
+    {
+      "id": "Skill:meeting-synthesis",
+      "skill": "meeting-synthesis",
+      "source": "RachaelQuisel/OpenBrain:skills/meeting-synthesis/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/meeting-synthesis/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:n-agentic-harnesses",
+      "skill": "n-agentic-harnesses",
+      "source": "RachaelQuisel/OpenBrain:skills/n-agentic-harnesses/SKILL.md",
+      "maker": {
+        "name": "Jonathan Edwards",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/n-agentic-harnesses/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md",
+          "variants/anthropic/README.md",
+          "variants/anthropic/SKILL.md",
+          "variants/codex/README.md",
+          "variants/codex/SKILL.md"
+        ]
+      },
+      "basis": "f7cbc7e3a02ffb2d",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:notebooklm",
+      "skill": "notebooklm",
+      "source": "RachaelQuisel/skills-library:notebooklm-api-wrapper-local/SKILL.md",
+      "maker": {
+        "name": "Teng Lin",
+        "repo": "teng-lin/notebooklm-py",
+        "url": "https://github.com/teng-lin/notebooklm-py/blob/v0.7.3/SKILL.md"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 75,
+        "maker_commit": "7aa7d4e",
+        "maker_commit_date": "2026-06-03",
+        "maker_path": "SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": false,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": null,
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "notebooklm-api-wrapper-local",
+          "maker": "notebooklm"
+        },
+        "body_similarity": 0.9992,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 1,
+            "removed": 0,
+            "in_no_maker_version": 1
+          }
+        }
+      },
+      "basis": "af6413b5c78c1aca",
+      "verdict": "recommended",
+      "decided_by": "decisions.json",
+      "evidence": "Renamed only. The folder and the `name:` line changed from `notebooklm` to `notebooklm-api-wrapper-local`. The copy's one extra line is the version stamp `<!-- notebooklm-py v0.7.3 -->`, which the maker's own installer writes (`src/notebooklm/_app/skill.py`). The rest equals the maker's SKILL.md at [`7aa7d4e`](https://github.com/teng-lin/notebooklm-py/commit/7aa7d4e) (June 3, 2026), which is also the file in the maker's v0.7.3 release.",
+      "renamed_or_reworded_only": "folder and name"
+    },
+    {
+      "id": "Skill:office-hours",
+      "skill": "office-hours",
+      "source": "RachaelQuisel/gstack:office-hours/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:panning-for-gold",
+      "skill": "panning-for-gold",
+      "source": "RachaelQuisel/OpenBrain:skills/panning-for-gold/SKILL.md",
+      "maker": {
+        "name": "Jared Irish",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/panning-for-gold/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:plan-ceo-review",
+      "skill": "plan-ceo-review",
+      "source": "RachaelQuisel/gstack:plan-ceo-review/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:plan-design-review",
+      "skill": "plan-design-review",
+      "source": "RachaelQuisel/gstack:plan-design-review/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:plan-eng-review",
+      "skill": "plan-eng-review",
+      "source": "RachaelQuisel/gstack:plan-eng-review/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:prd-to-issues",
+      "skill": "prd-to-issues",
+      "source": "RachaelQuisel/skills-library:prd-to-issues/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "d1beb4f",
+        "maker_commit_date": "2026-03-13",
+        "maker_path": "prd-to-issues/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": false,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "prd-to-issues",
+          "maker": "prd-to-issues"
+        },
+        "description": {
+          "copy": "Break a PRD into independently-grabbable GitHub issues using tracer-bullet vertical slices. Use when user wants to convert a PRD to issues, create implementation tickets, break down a PRD into work items, or mentions \"PRD to issues\".",
+          "maker": "Break a PRD into independently-grabbable GitHub issues using tracer-bullet vertical slices. Use when user wants to convert a PRD to issues, create implementation tickets, or break down a PRD into work items."
+        },
+        "body_similarity": 0.8434,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 13,
+            "removed": 13,
+            "in_no_maker_version": 9
+          }
+        }
+      },
+      "basis": "642212ddbc1c73c3",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy has a section named `## What \"tracer bullet\" / \"vertical slice\" means` that is in no version of a SKILL.md in the maker's repo. The private history of the folder shows that the section arrived on June 7, 2026, two months after the copy was made. The description also gained the trigger `or mentions \"PRD to issues\"`. The other differences are shorter wordings of sentences in the maker's file at [`d1beb4f`](https://github.com/mattpocock/skills/commit/d1beb4f) (March 13, 2026)."
+    },
+    {
+      "id": "Skill:prd-to-plan",
+      "skill": "prd-to-plan",
+      "source": "RachaelQuisel/skills-library:prd-to-plan/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "4dd409d",
+        "maker_commit_date": "2026-03-02",
+        "maker_path": "prd-to-plan/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "prd-to-plan",
+          "maker": "prd-to-plan"
+        },
+        "body_similarity": 0.867,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 13,
+            "removed": 14,
+            "in_no_maker_version": 9
+          }
+        }
+      },
+      "basis": "232b214359b36443",
+      "verdict": "mine",
+      "decided_by": "decisions.json",
+      "evidence": "The copy has a section named `## What \"tracer bullet\" / \"vertical slice\" means` that is in no version of a SKILL.md in the maker's repo. The private history of the folder shows that the section arrived on June 7, 2026, two months after the copy was made. The other differences are shorter wordings of sentences in the maker's file at [`4dd409d`](https://github.com/mattpocock/skills/commit/4dd409d) (March 2, 2026)."
+    },
+    {
+      "id": "Skill:prototype",
+      "skill": "prototype",
+      "source": "RachaelQuisel/skills-library:prototype/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "ff3ee1d",
+        "maker_commit_date": "2026-05-06",
+        "maker_path": "skills/engineering/prototype/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 2,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "prototype",
+          "maker": "prototype"
+        }
+      },
+      "basis": "37576da95ae2a5c6",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/engineering/prototype/SKILL.md` at commit [`ff3ee1d`](https://github.com/mattpocock/skills/commit/ff3ee1d) (May 6, 2026). 2 other files are identical."
+    },
+    {
+      "id": "Skill:qa",
+      "skill": "qa",
+      "source": "RachaelQuisel/skills-library:qa/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "6a87ed0",
+        "maker_commit_date": "2026-03-25",
+        "maker_path": "qa/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "qa",
+          "maker": "qa"
+        },
+        "body_similarity": 0.6239,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 25,
+            "removed": 57,
+            "in_no_maker_version": 25
+          }
+        }
+      },
+      "basis": "fa1e280c6197ee59",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy is a shorter wording of the maker's file and adds no new step. 25 lines are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`6a87ed0`](https://github.com/mattpocock/skills/commit/6a87ed0) (March 25, 2026), with a similarity of 0.62 on a scale of 0 to 1. The shorter wording was already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions. The history cannot show whether the shortening was a deliberate edit."
+    },
+    {
+      "id": "Skill:qa-only",
+      "skill": "qa-only",
+      "source": "RachaelQuisel/gstack:qa-only/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:receiving-code-review",
+      "skill": "receiving-code-review",
+      "source": "RachaelQuisel/skills-library:receiving-code-review/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "1455ac0",
+        "maker_commit_date": "2025-12-23",
+        "maker_path": "skills/receiving-code-review/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "receiving-code-review",
+          "maker": "receiving-code-review"
+        }
+      },
+      "basis": "0a673ea27be37ecf",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/receiving-code-review/SKILL.md` at commit [`1455ac0`](https://github.com/obra/superpowers/commit/1455ac0) (December 23, 2025)."
+    },
+    {
+      "id": "Skill:request-refactor-plan",
+      "skill": "request-refactor-plan",
+      "source": "RachaelQuisel/skills-library:request-refactor-plan/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": "Develop a detailed plan for improving existing code through small, manageable changes",
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "985d8fc",
+        "maker_commit_date": "2026-02-03",
+        "maker_path": "request-refactor-plan/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": false,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "request-refactor-plan",
+          "maker": "request-refactor-plan"
+        },
+        "description": {
+          "copy": "Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, break a refactor into safe incremental steps, or mentions \"refactor plan\".",
+          "maker": "Use this skill when user wants to create a refactor plan."
+        },
+        "body_similarity": 0.9016,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 4,
+            "removed": 8,
+            "in_no_maker_version": 3
+          }
+        }
+      },
+      "basis": "4679944c51222fdd",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy differs from the maker's file at [`985d8fc`](https://github.com/mattpocock/skills/commit/985d8fc) (February 3, 2026) in 12 lines. The opening sentence and the `Further Notes` part of the template are gone, the step that files the issue names `gh issue create`, and the description gained the trigger `or mentions \"refactor plan\"`. These differences were already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions. The batch commit also added the first heading."
+    },
+    {
+      "id": "Skill:research-synthesis",
+      "skill": "research-synthesis",
+      "source": "RachaelQuisel/OpenBrain:skills/research-synthesis/SKILL.md",
+      "maker": {
+        "name": "Nate B. Jones",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/research-synthesis/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:retro",
+      "skill": "retro",
+      "source": "RachaelQuisel/gstack:retro/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:setup-browser-cookies",
+      "skill": "setup-browser-cookies",
+      "source": "RachaelQuisel/gstack:setup-browser-cookies/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:setup-deploy",
+      "skill": "setup-deploy",
+      "source": "RachaelQuisel/gstack:setup-deploy/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:skill-creator",
+      "skill": "skill-creator",
+      "source": "RachaelQuisel/skills-library:skill-creator/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/skill-creator/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 16,
+          "whitespace_only": [],
+          "different": [
+            "references/schemas.md"
+          ],
+          "only_in_copy": 1,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "skill-creator",
+          "maker": "skill-creator"
+        },
+        "changed_lines": {
+          "references/schemas.md": {
+            "added": 1,
+            "removed": 1,
+            "in_no_maker_version": 1
+          }
+        }
+      },
+      "basis": "93bfa4507d6e7ceb",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "SKILL.md and 16 other files equal the maker's files at [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). Public commit [`c1163ec`](https://github.com/RachaelQuisel/skills-library/commit/c1163ec) (December 12, 2026) changed one example value in `references/schemas.md` to `claude-sonnet-5-5`. The copy also holds one extra file that is not part of the maker's skill, and SKILL.md does not mention the extra file. Neither difference changes a step or a script."
+    },
+    {
+      "id": "Skill:SKILL.md",
+      "skill": "SKILL.md",
+      "source": "RachaelQuisel/gstack:SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "f498589e91c4b599",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:slack-gif-creator",
+      "skill": "slack-gif-creator",
+      "source": "RachaelQuisel/skills-library:slack-gif-creator/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/slack-gif-creator/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 6,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "slack-gif-creator",
+          "maker": "slack-gif-creator"
+        }
+      },
+      "basis": "3fd2e8acb77a806d",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/slack-gif-creator/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 6 other files are identical."
+    },
+    {
+      "id": "Skill:subagent-driven-development",
+      "skill": "subagent-driven-development",
+      "source": "RachaelQuisel/skills-library:subagent-driven-development/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "77f98c5",
+        "maker_commit_date": "2026-04-06",
+        "maker_path": "skills/subagent-driven-development/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 3,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "subagent-driven-development",
+          "maker": "subagent-driven-development"
+        },
+        "body_similarity": 0.9736,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 0,
+            "removed": 14,
+            "in_no_maker_version": 0
+          }
+        }
+      },
+      "basis": "9e3f17cdbdb66ce8",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy equals the maker's file at [`77f98c5`](https://github.com/obra/superpowers/commit/77f98c5) (April 6, 2026) without the closing `## Integration` section (14 lines). The copy adds no line, and the three other files are identical. The section was already missing on the day the folder was first saved in the private repo (May 10, 2026), so the history cannot show who removed the section. No version in the maker's repo, pull request branches included, equals the copy."
+    },
+    {
+      "id": "Skill:supabase",
+      "skill": "supabase",
+      "source": "RachaelQuisel/backcast:.agents/skills/supabase/SKILL.md",
+      "maker": {
+        "name": "Supabase",
+        "repo": "supabase/agent-skills",
+        "url": "https://github.com/supabase/agent-skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 46,
+        "maker_commit": "4bb13d8",
+        "maker_commit_date": "2026-04-30",
+        "maker_path": "skills/supabase/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 2,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "supabase",
+          "maker": "supabase"
+        }
+      },
+      "basis": "d8fb0d973265f7be",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/supabase/SKILL.md` at commit [`4bb13d8`](https://github.com/supabase/agent-skills/commit/4bb13d8) (April 30, 2026). 2 other files are identical."
+    },
+    {
+      "id": "Skill:supabase-postgres-best-practices",
+      "skill": "supabase-postgres-best-practices",
+      "source": "RachaelQuisel/backcast:.agents/skills/supabase-postgres-best-practices/SKILL.md",
+      "maker": {
+        "name": "Supabase",
+        "repo": "supabase/agent-skills",
+        "url": "https://github.com/supabase/agent-skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 46,
+        "maker_commit": "7a646f8",
+        "maker_commit_date": "2026-04-15",
+        "maker_path": "skills/supabase-postgres-best-practices/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 34,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "supabase-postgres-best-practices",
+          "maker": "supabase-postgres-best-practices"
+        }
+      },
+      "basis": "bdbacec7e0f0420a",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/supabase-postgres-best-practices/SKILL.md` at commit [`7a646f8`](https://github.com/supabase/agent-skills/commit/7a646f8) (April 15, 2026). 34 other files are identical."
+    },
+    {
+      "id": "Skill:systematic-debugging",
+      "skill": "systematic-debugging",
+      "source": "RachaelQuisel/skills-library:systematic-debugging/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "030a222",
+        "maker_commit_date": "2025-12-17",
+        "maker_path": "skills/systematic-debugging/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 5,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [
+            "CREATION-LOG.md",
+            "test-academic.md",
+            "test-pressure-1.md",
+            "test-pressure-2.md",
+            "test-pressure-3.md"
+          ],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "systematic-debugging",
+          "maker": "systematic-debugging"
+        }
+      },
+      "basis": "0b7f58e01c5bebd0",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/systematic-debugging/SKILL.md` at commit [`030a222`](https://github.com/obra/superpowers/commit/030a222) (December 17, 2025). 5 other files are identical. The copy lacks 5 files that the maker's folder has, which does not count as an edit."
+    },
+    {
+      "id": "Skill:test-driven-development",
+      "skill": "test-driven-development",
+      "source": "RachaelQuisel/skills-library:test-driven-development/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "030a222",
+        "maker_commit_date": "2025-12-17",
+        "maker_path": "skills/test-driven-development/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 1,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "test-driven-development",
+          "maker": "test-driven-development"
+        }
+      },
+      "basis": "1641631ac58c74ec",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/test-driven-development/SKILL.md` at commit [`030a222`](https://github.com/obra/superpowers/commit/030a222) (December 17, 2025). 1 other file is identical."
+    },
+    {
+      "id": "Skill:theme-factory",
+      "skill": "theme-factory",
+      "source": "RachaelQuisel/skills-library:theme-factory/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/theme-factory/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 12,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "theme-factory",
+          "maker": "theme-factory"
+        }
+      },
+      "basis": "f80a7dfcf8149fd7",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/theme-factory/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 12 other files are identical."
+    },
+    {
+      "id": "Skill:thermo-nuclear-code-quality-review",
+      "skill": "thermo-nuclear-code-quality-review",
+      "source": "RachaelQuisel/skills-library:thermo-nuclear-code-quality-review/SKILL.md",
+      "maker": {
+        "name": "Cursor",
+        "repo": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins/blob/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 5,
+        "maker_commit": "3347cba",
+        "maker_commit_date": "2026-05-21",
+        "maker_path": "cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": [
+            "disable-model-invocation"
+          ]
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "thermo-nuclear-code-quality-review",
+          "maker": "thermo-nuclear-code-quality-review"
+        },
+        "other_frontmatter": {
+          "disable-model-invocation": {
+            "copy": null,
+            "maker": "true"
+          }
+        }
+      },
+      "basis": "dc63568664312a1f",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy's text equals the maker's file at [`3347cba`](https://github.com/cursor/plugins/commit/3347cba) (May 21, 2026). The one difference is in the frontmatter: the maker's line `disable-model-invocation: true` is gone from the copy. The private history shows a commit on October 26, 2026 that removed only that line. Without the line, Claude can start the skill without a typed command. The rule does not say whether a frontmatter setting counts."
+    },
+    {
+      "id": "Skill:triage-issue",
+      "skill": "triage-issue",
+      "source": "RachaelQuisel/skills-library:triage-issue/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "d1beb4f",
+        "maker_commit_date": "2026-03-13",
+        "maker_path": "triage-issue/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "triage-issue",
+          "maker": "triage-issue"
+        },
+        "body_similarity": 0.8023,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 9,
+            "removed": 26,
+            "in_no_maker_version": 9
+          }
+        }
+      },
+      "basis": "7eab2a5456147fd7",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy is a shorter wording of the maker's file and adds no new step. Nine lines are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`d1beb4f`](https://github.com/mattpocock/skills/commit/d1beb4f) (March 13, 2026), with a similarity of 0.80 on a scale of 0 to 1. The shorter wording was already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions."
+    },
+    {
+      "id": "Skill:ubiquitous-language",
+      "skill": "ubiquitous-language",
+      "source": "RachaelQuisel/skills-library:ubiquitous-language/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "eebfb3c",
+        "maker_commit_date": "2026-03-26",
+        "maker_path": "ubiquitous-language/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "ubiquitous-language",
+          "maker": "ubiquitous-language"
+        },
+        "body_similarity": 0.76,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 6,
+            "removed": 30,
+            "in_no_maker_version": 6
+          }
+        }
+      },
+      "basis": "7e7eb94f7390be2d",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy is a shorter version of the maker's file: an example table and an example dialogue are gone. Six lines are in no version of a SKILL.md in the maker's repo. The nearest maker version is [`eebfb3c`](https://github.com/mattpocock/skills/commit/eebfb3c) (March 26, 2026), with a similarity of 0.76 on a scale of 0 to 1. The shorter version was already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions."
+    },
+    {
+      "id": "Skill:unfreeze",
+      "skill": "unfreeze",
+      "source": "RachaelQuisel/gstack:unfreeze/SKILL.md",
+      "maker": {
+        "name": "Garry Tan",
+        "repo": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "846269e",
+        "fork_only_commits": 18,
+        "batch_commit": "d3b05d9",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ]
+      },
+      "basis": "84e279dd398065aa",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`d3b05d9`](https://github.com/RachaelQuisel/gstack/commit/d3b05d9) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:using-git-worktrees",
+      "skill": "using-git-worktrees",
+      "source": "RachaelQuisel/skills-library:using-git-worktrees/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "c037dcb",
+        "maker_commit_date": "2025-12-23",
+        "maker_path": "skills/using-git-worktrees/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "using-git-worktrees",
+          "maker": "using-git-worktrees"
+        },
+        "body_similarity": 0.9758,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 0,
+            "removed": 10,
+            "in_no_maker_version": 0
+          }
+        }
+      },
+      "basis": "d310400740ef30ca",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy equals the maker's file at [`c037dcb`](https://github.com/obra/superpowers/commit/c037dcb) (December 23, 2025) without the closing `## Integration` section (10 lines). The copy adds no line. The section was already missing on the day the folder was first saved in the private repo (May 10, 2026), so the history cannot show who removed the section. No version in the maker's repo, pull request branches included, equals the copy."
+    },
+    {
+      "id": "Skill:verification-before-completion",
+      "skill": "verification-before-completion",
+      "source": "RachaelQuisel/skills-library:verification-before-completion/SKILL.md",
+      "maker": {
+        "name": "Jesse Vincent and Superpowers contributors",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 622,
+        "maker_commit": "48410c7",
+        "maker_commit_date": "2025-10-17",
+        "maker_path": "skills/verification-before-completion/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "verification-before-completion",
+          "maker": "verification-before-completion"
+        }
+      },
+      "basis": "ecec743e7bda0f6c",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/verification-before-completion/SKILL.md` at commit [`48410c7`](https://github.com/obra/superpowers/commit/48410c7) (October 17, 2025)."
+    },
+    {
+      "id": "Skill:web-artifacts-builder",
+      "skill": "web-artifacts-builder",
+      "source": "RachaelQuisel/skills-library:web-artifacts-builder/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/web-artifacts-builder/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 4,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "web-artifacts-builder",
+          "maker": "web-artifacts-builder"
+        }
+      },
+      "basis": "11d27cd8d14a291b",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/web-artifacts-builder/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 4 other files are identical."
+    },
+    {
+      "id": "Skill:webapp-testing",
+      "skill": "webapp-testing",
+      "source": "RachaelQuisel/skills-library:webapp-testing/SKILL.md",
+      "maker": {
+        "name": "Anthropic",
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": null,
+        "maker_skill_versions_compared": 83,
+        "maker_commit": "b9e19e6",
+        "maker_commit_date": "2026-04-20",
+        "maker_path": "skills/webapp-testing/SKILL.md",
+        "skill_md": {
+          "body": "same",
+          "name_same": true,
+          "description_same": true,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 5,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "webapp-testing",
+          "maker": "webapp-testing"
+        }
+      },
+      "basis": "41450fc383682dd8",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "Same text as the maker's `skills/webapp-testing/SKILL.md` at commit [`b9e19e6`](https://github.com/anthropics/skills/commit/b9e19e6) (April 20, 2026). 5 other files are identical."
+    },
+    {
+      "id": "Skill:weekly-signal-diff",
+      "skill": "weekly-signal-diff",
+      "source": "RachaelQuisel/OpenBrain:skills/weekly-signal-diff/SKILL.md",
+      "maker": {
+        "name": "Jonathan Edwards",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/weekly-signal-diff/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:work-operating-model",
+      "skill": "work-operating-model",
+      "source": "RachaelQuisel/OpenBrain:skills/work-operating-model/SKILL.md",
+      "maker": {
+        "name": "Jonathan Edwards",
+        "repo": "NateBJones-Projects/OB1",
+        "url": "https://github.com/NateBJones-Projects/OB1/blob/main/skills/work-operating-model/SKILL.md"
+      },
+      "kind": "fork",
+      "comparison": {
+        "fork_point": "6c673f0",
+        "fork_only_commits": 1,
+        "batch_commit": "cb521ab",
+        "batch_commit_changed_only_the_batch_block": true,
+        "other_fork_commits": [],
+        "files_changed_since_fork_point": [
+          "README.md",
+          "SKILL.md",
+          "TECHNICAL-GUIDE.md"
+        ]
+      },
+      "basis": "a5976ed0f4b34fae",
+      "verdict": "recommended",
+      "decided_by": "comparison",
+      "evidence": "In the fork, the batch commit [`cb521ab`](https://github.com/RachaelQuisel/OpenBrain/commit/cb521ab) is the one fork-only commit that changed this skill's files. The batch commit added the batch block and changed no other text."
+    },
+    {
+      "id": "Skill:write-a-prd",
+      "skill": "write-a-prd",
+      "source": "RachaelQuisel/skills-library:write-a-prd/SKILL.md",
+      "maker": {
+        "name": "Matt Pocock",
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "kind": "copy",
+      "comparison": {
+        "had_batch_block": true,
+        "batch_added_title": "Develop a product requirements document through questions and project research, then record it as a GitHub issue",
+        "maker_skill_versions_compared": 621,
+        "maker_commit": "d1beb4f",
+        "maker_commit_date": "2026-03-13",
+        "maker_path": "write-a-prd/SKILL.md",
+        "skill_md": {
+          "body": "different",
+          "name_same": true,
+          "description_same": false,
+          "other_frontmatter_differs": []
+        },
+        "files": {
+          "identical": 0,
+          "whitespace_only": [],
+          "different": [],
+          "only_in_copy": 0,
+          "only_in_maker": [],
+          "mode_differs": []
+        },
+        "name": {
+          "copy": "write-a-prd",
+          "maker": "write-a-prd"
+        },
+        "description": {
+          "copy": "Create a PRD through user interview, codebase exploration, and module design, then submit as a GitHub issue. Use when user wants to write a PRD, create a product requirements document, plan a new feature, or says \"PRD\".",
+          "maker": "Create a PRD through user interview, codebase exploration, and module design, then submit as a GitHub issue. Use when user wants to write a PRD, create a product requirements document, or plan a new feature."
+        },
+        "body_similarity": 0.9104,
+        "changed_lines": {
+          "SKILL.md": {
+            "added": 4,
+            "removed": 8,
+            "in_no_maker_version": 3
+          }
+        }
+      },
+      "basis": "253599cc4b9fa1f3",
+      "verdict": "recommended (needs Rachael's call)",
+      "decided_by": "decisions.json",
+      "evidence": "The copy differs from the maker's file at [`d1beb4f`](https://github.com/mattpocock/skills/commit/d1beb4f) (March 13, 2026) in 12 lines. The opening sentence moved, the user-story example is gone, the step that files the issue names `gh issue create`, and the description gained the trigger `or says \"PRD\"`. These differences were already in the copy on the day the folder was added (April 7, 2026), and no later commit changed the instructions. The batch commit also added the first heading."
+    }
+  ]
+}

@@ -1,17 +1,12 @@
-# Complete approved work and update the system that tracks the business problems it addresses
+# Execute and Reconcile Pain Points
 
-This skill helps you complete approved work and update the system that tracks the business problems it addresses.
+Use this skill when you finish approved work and need to update the records of the problems it addresses. A pain point is a documented problem that someone needs resolved.
 
-## What to share
+- **Trigger:** Approved work also needs an update in the system that tracks the problem.
+- **Inputs:** The approved scope, the problem records and the requirements for calling each problem resolved. You also say which fields the assistant may change.
+- **What happens:** The assistant saves the current records, completes the work and gathers evidence. It then makes the authorized updates and checks them.
+- **Outputs:** The updated records, the evidence for each status and a list of unfinished requirements.
 
-Describe the result you need and share the relevant files, notes, or examples you want this skill to use.
+The assistant keeps the original problem description and earlier progress notes.
 
-## How to start
-
-Select this skill and describe your request. The assistant uses the information and tools available in that conversation.
-
-## Detailed guidance
-
-The [working instructions](SKILL.md) describe the skill's steps, required tools, and limits.
-
-The [technical guide and examples](TECHNICAL-GUIDE.md) retain the earlier detailed documentation.
+[SKILL.md](SKILL.md) has the full steps. The [technical guide](TECHNICAL-GUIDE.md) has the commands and an example.
