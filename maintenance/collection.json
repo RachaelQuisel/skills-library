@@ -1494,16 +1494,6 @@
       "suites": []
     },
     {
-      "id": "plugin-namer",
-      "path": "plugin-namer",
-      "baseline_tree_sha": "a61c7d0b0b3cf0a5f99606f505ccdf1a1e310ccc",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
       "id": "post-plugin-reel",
       "path": "post-plugin-reel",
       "baseline_tree_sha": "b9ed09b2ea3dd8e466883999b64ba7a41f96015d",
