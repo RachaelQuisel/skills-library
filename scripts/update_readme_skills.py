@@ -9,8 +9,10 @@ corrects the links, removes rows for skills that no longer exist, sorts the rows
 and updates the count. The script stops when a skill has no description.
 A plugin copy of a top-level skill is not listed twice. The script prints a note when
 two skills share a folder name but have different SKILL.md files.
+The script also stops when the plugin list differs from .claude-plugin/marketplace.json.
 """
 import argparse
+import json
 import os
 from pathlib import Path
 import re
@@ -98,6 +100,17 @@ def build(text, skills):
     return before + START + '\n'.join(out) + '\n' + END + after, problems, removed
 
 
+def plugin_problems(text, root):
+    """Compare the plugin rows in README.md with the plugins people can install."""
+    names = {p['name'] for p in json.loads(read(root / '.claude-plugin/marketplace.json'))['plugins']}
+    listing = text.partition('<!-- plugin-list:start -->')[2].partition('<!-- plugin-list:end -->')[0]
+    rows = set(re.findall(r'(?m)^\| \[`([^`]+)`\]', listing))
+    return ([f'The plugin list in README.md has no row for {n}. Add a row between the plugin-list lines.'
+             for n in sorted(names - rows)] +
+            [f'The plugin list in README.md has a row for {n}, but marketplace.json does not list {n}. '
+             'Delete the row.' for n in sorted(rows - names)])
+
+
 def main():
     parser = argparse.ArgumentParser(description='Rebuild the skill list in README.md.')
     parser.add_argument('--check', action='store_true', help='report problems without changing README.md')
@@ -106,6 +119,7 @@ def main():
     old = read(readme)
     skills, notes = find_skills(ROOT)
     new, problems, removed = build(old, skills)
+    problems += plugin_problems(old, ROOT)
     for note in notes:
         print('Note: ' + note)
     if problems:
