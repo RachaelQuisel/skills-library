@@ -1122,16 +1122,6 @@
       "suites": []
     },
     {
-      "id": "gem-miner",
-      "path": "gem-miner",
-      "baseline_tree_sha": "c4843edf34c18272abb3e282b5dcbc3273235a68",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
       "id": "generate-financial-dummy-data",
       "path": "generate-financial-dummy-data",
       "baseline_tree_sha": "be32b7ca9f66e80e09b271174e6ed83634467233",

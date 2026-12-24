@@ -721,13 +721,6 @@
       "guide": "full-table-before-bulk-dedupe/README.md"
     },
     {
-      "path": "gem-miner/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "f95e5d829ec0077ca28b24a7819ba46d7dcfb6018f0088a8854f87ea674fd9e8",
-      "source": "gem-miner/SKILL.md",
-      "guide": "gem-miner/README.md"
-    },
-    {
       "path": "generate-financial-dummy-data/SKILL.md",
       "version": "1.1.4",
       "sha256": "b81fc420d351aef9360d5ce72d1eec5d9b675fc9ea70df8a8cdf93269e6c4e62",
@@ -1338,8 +1331,8 @@
     },
     {
       "path": "transcript-quotes-miner-local/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "71586e8f2439443879325195b0bab38827c47545fa1f2dca5004f32256bbe77f",
+      "version": "1.1.0",
+      "sha256": "a4aff2c5bff72ad78383a504d57bb30b696b751ee918bbdbc69d5721d4a29df0",
       "source": "transcript-quotes-miner-local/SKILL.md",
       "guide": "transcript-quotes-miner-local/README.md"
     },
