@@ -1,5 +1,9 @@
 # vibe-safe
 
+## Attribution
+
+The RAILGUARD protocol named in this skill is the R.A.I.L.G.U.A.R.D. framework from BrightOnLABS. The framework is in the [railguard-framework repository](https://github.com/brighton-labs/railguard-framework) under the MIT License. A [Cloud Security Alliance article](https://cloudsecurityalliance.org/blog/2025/05/06/secure-vibe-coding-level-up-with-cursor-rules-and-the-r-a-i-l-g-u-a-r-d-framework) from May 2025 describes the framework. Three section names in this skill follow three parts of the framework: Risk-First Thinking follows Risk First, Non-Negotiable Constraints follows Attached Constraints, and the Secure Defaults sections follow Local Defaults.
+
 <!-- skill-maintenance:start -->
 ## Maintenance
 

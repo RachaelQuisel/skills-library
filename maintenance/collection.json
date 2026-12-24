@@ -2067,36 +2067,6 @@
       "suites": []
     },
     {
-      "id": "vibe-safe-auth",
-      "path": "vibe-safe-auth",
-      "baseline_tree_sha": "dfca603679c5913489f9409805ffaae045cdb91c",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
-      "id": "vibe-safe-errors",
-      "path": "vibe-safe-errors",
-      "baseline_tree_sha": "6be78f2ea49f1645de0fd291932834db317b4cf7",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
-      "id": "vibe-safe-upload",
-      "path": "vibe-safe-upload",
-      "baseline_tree_sha": "8be0aabad76aa528ef990bc6801e29f4f716f54a",
-      "maintainer": "RachaelQuisel",
-      "compatibility_status": "unverified",
-      "supported_environments": [],
-      "last_behavior_verified_at": null,
-      "suites": []
-    },
-    {
       "id": "voice-align",
       "path": "voice-align",
       "baseline_tree_sha": "40b345bb137f9dcf9d1d34f412e97cc7f7de82d1",

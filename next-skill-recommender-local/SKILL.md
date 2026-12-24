@@ -1,6 +1,6 @@
 ---
 name: next-skill-recommender-local
-version: 1.0.1
+version: 1.0.2
 description: >
   Recommend which Claude Code skill to run next based on current work context.
   Reads the Skill Use Cases table from Airtable, matches against what the user
@@ -110,7 +110,7 @@ These are the highest-value trigger points:
 | About to ship code | /review, /peer-review, /simplify |
 | Starting a new project | /tech-docs-bootstrap, /explore-first, /write-a-prd |
 | New client engagement | /business-requirements, /ubiquitous-language, /kpi-report |
-| Building an API/endpoint | /vibe-safe, /vibe-safe-auth, /vibe-safe-errors, /vibe-safe-upload |
+| Building an API/endpoint | /vibe-safe |
 | End of work session | /post-to-huddle, /transcript-quotes-miner-local |
 | Transcript mentioned | /micro-case-study or /kpi-report |
 | Writing an email | /humanizing |

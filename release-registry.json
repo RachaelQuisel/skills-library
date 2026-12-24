@@ -911,8 +911,8 @@
     },
     {
       "path": "next-skill-recommender-local/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "57aef8d3e2a8bb40c7ac8fe31900cc8ecef410c9e2c40e77711ea5549c4660d9",
+      "version": "1.0.2",
+      "sha256": "e617c552ebc148d833d33d9765488b025928daa71f403c846e7138d562e5dee9",
       "source": "next-skill-recommender-local/SKILL.md",
       "guide": "next-skill-recommender-local/README.md"
     },
@@ -1421,30 +1421,9 @@
       "guide": "verification-before-completion/README.md"
     },
     {
-      "path": "vibe-safe-auth/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "896ec1dfa8e6f1da70d11f7563059990f881d4a1ee2f6e92606a71a4ca490afe",
-      "source": "vibe-safe-auth/SKILL.md",
-      "guide": "vibe-safe-auth/README.md"
-    },
-    {
-      "path": "vibe-safe-errors/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "10d1b8d90fabff37cf758f415b499c6ab135d3bbe446eca8ba325e418e0221fe",
-      "source": "vibe-safe-errors/SKILL.md",
-      "guide": "vibe-safe-errors/README.md"
-    },
-    {
-      "path": "vibe-safe-upload/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "42e70660641f7f7cd607fc45214dff7de409e3f16d71063dafa2ab7110b62c24",
-      "source": "vibe-safe-upload/SKILL.md",
-      "guide": "vibe-safe-upload/README.md"
-    },
-    {
       "path": "vibe-safe/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "cf12358778dbad51ca3203c9d117fd0f620573ba41c21cc4c9a09d231b094be8",
+      "version": "1.1.0",
+      "sha256": "a6628d7557cfc0588223b51ca687a06e5722a3a70aa8826375437342a35a20eb",
       "source": "vibe-safe/SKILL.md",
       "guide": "vibe-safe/README.md"
     },
