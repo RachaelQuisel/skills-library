@@ -1,8 +1,8 @@
 ---
 name: audit-airtable-interfaces
 description: >
-  Audit an Airtable base's Interfaces (Interface Designer apps): every interface, page, data element and button, and which clicks, forms and edits fire automations. Use when the user asks to document, audit, review or map Airtable interfaces, find which buttons trigger which automations, or trace a UI action into a workflow. Run after audit-airtable-schema and audit-airtable-automations-report.
-version: 1.0.0
+  Audit an Airtable base's Interfaces (Interface Designer apps): every interface, page, data element and button, and which clicks, forms and edits fire automations. Use when the user asks to document, audit, review or map Airtable interfaces, find which buttons trigger which automations, or trace a UI action into a workflow. Run after audit-airtable-schema and the written audit report from audit-airtable-automations.
+version: 1.0.1
 ---
 # Airtable Interfaces Audit
 
@@ -28,7 +28,7 @@ This is the third audit in the set. Run it **after** the schema and automations 
 the cross-reference is available:
 
 1. `audit-airtable-schema` → tables and fields
-2. `audit-airtable-automations-report` → workflows + cascade map (produces `automations_normalized.json`)
+2. `audit-airtable-automations`, written audit report → workflows + cascade map (produces `automations_normalized.json`)
 3. `audit-airtable-interfaces` → **this** — the human/UI entry points into all of it
 
 ---
