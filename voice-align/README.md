@@ -2,6 +2,8 @@
 
 This skill helps you revise writing for clarity, concision, and plain English.
 
+Use this skill for short descriptions of skills, tools, and automations too. The working instructions include 12 finished examples.
+
 ## What to share
 
 Share the draft, identify its reader, and explain the purpose and tone you want.
