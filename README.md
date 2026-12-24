@@ -84,7 +84,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 ## Skills in this repo
 
 <!-- skill-list:start -->
-This repo has 188 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
+This repo has 187 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
 
 ### Planning and requirements
 
@@ -323,7 +323,6 @@ This repo has 188 skills in top-level folders and 10 more inside `plugins`. Sele
 | [`load`](load/SKILL.md) | After you clear a long conversation, the agent forgets who Rachael is and how she likes to work. This skill has the agent reread five files covering her background, voice, rules, open work, and tips for working with Claude. You'll get a short confirmation with her active clients and the next item to ship. The files live on Rachael's computer, so the skill only works there. |
 | [`mistakes-diagnostic`](mistakes-diagnostic/SKILL.md) | An agent can say a job is finished when a step is missing or a number is wrong. This skill has the agent reread the request, the files, and the results, then explain each mistake with evidence and a correction. Nothing gets changed unless you also ask for fixes, so pick this skill when you only want to know what went wrong. |
 | [`next-skill-recommender-local`](next-skill-recommender-local/SKILL.md) | A skill you built months ago can't help if you forget the skill exists. This skill looks at what you're working on, checks the Skill Use Cases table in Airtable, and suggests one to three skills with a reason for each. Try this skill right after a client call or before you ship code. The agent needs access to that Airtable base. |
-| [`plugin-namer`](plugin-namer/SKILL.md) | A clever plugin name doesn't help when someone scrolling the marketplace can't tell what the plugin does. This skill comes up with three to five searchable names for a Claude plugin, recommends one, and explains the choice. You also get a tagline, a description, feature bullets, and a short "How it works" section for the listing. |
 | [`project-instructions-writer`](project-instructions-writer/SKILL.md) | Threads in a Claude Project tend to guess when the project instructions don't say what to do about missing information. This skill asks about your work, files, and approval rules, then writes instructions you can paste into the project settings. You can also bring existing instructions that aren't working. This skill is for the newer Projects with a coordinator and threads, not regular chat Projects. |
 | [`publish-a-plugin`](publish-a-plugin/SKILL.md) | Your plugin can pass the basic checks and still get flagged by the security scan for Anthropic's plugin directory. This skill checks the package, explains what each finding means, and makes the fixes you ask for. The agent can also submit the plugin with your permission, but passing these checks doesn't guarantee approval. |
 | [`session-instincts-learner-local`](session-instincts-learner-local/SKILL.md) | You correct the agent on Monday, and the same mistake comes back in a new Claude Code session on Tuesday. This skill records your sessions on your computer and turns repeated corrections and habits into small rules, kept separate for each project. The background step that finds the patterns is off by default, so turn on that setting first. |
