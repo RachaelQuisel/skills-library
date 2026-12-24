@@ -84,7 +84,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 ## Skills in this repo
 
 <!-- skill-list:start -->
-This repo has 188 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
+This repo has 187 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
 
 ### Planning and requirements
 
@@ -302,7 +302,6 @@ This repo has 188 skills in top-level folders and 10 more inside `plugins`. Sele
 |---|---|
 | [`app-content`](app-content/SKILL.md) | New videos pile up in a Notion database with no category or review date. This skill reads each video's title and description, picks one category, and adds a tag and today's date. Unclear videos get marked "Needs Review" for Rachael. The agent saves changes to Notion without asking first, so spot-check a few videos after each run. |
 | [`cited-research-assistant`](cited-research-assistant/SKILL.md) | Agents can cite a real article that doesn't support the claim beside the citation. This skill has the agent compare each claim with text from the source, then cite the claim or say the claim can't be verified. A final check looks for missing citations and added claims, but you should still read the sources. The citation check runs in Claude Code, not in Chat. |
-| [`gem-miner`](gem-miner/SKILL.md) | You say something funny in a long chat with an agent, and a week later you can't find the line. This skill searches the messages you share for funny, sweet, or strange things you said and returns a short list of exact quotes. Private client details stay out of the picks, and the agent won't post the quotes for you. |
 | [`health-record-assistant`](health-record-assistant/SKILL.md) | Your test results, medications, and doctors' notes can be spread across several patient portals. This skill gives you a link to sign in and share your records, then helps the agent answer questions using the notes and results. The connection runs through an outside website, health-skillz.exe.xyz, and saves the records as files on the computer running the agent. |
 | [`instructions`](instructions/SKILL.md) | Airbnb hosts write a lot of guest messages, and one made-up check-in time or amenity can cause a real problem. This skill helps the agent improve listing copy, draft guest messages and review replies, and suggest hosting improvements using details the host confirmed. The skill has no connection to an Airbnb account, so you send the messages yourself. |
 | [`new-account`](new-account/SKILL.md) | Free trials turn into paid plans when nobody writes down the end date. This skill logs personal signups, subscriptions, and recurring donations in Airtable, and it adds a calendar reminder a week before a free trial ends. Share a bank or credit card statement and the agent will find recurring charges and flag the unclear ones. A statement scan also deletes empty records from the table. |
