@@ -1,6 +1,6 @@
 {
   "name": "find-fix-mistakes",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "description": "Find and fix mistakes in the assistant’s work, then check the corrections.",
   "author": {
     "name": "Rachael Quisel"

@@ -1,7 +1,7 @@
 ---
 name: fixmistakes
-version: 1.0.4
-description: Repair substantiated mistakes from the assistant's latest self-review and verify the corrections. Use after the mistakes skill hands off an audit, when the user invokes /fixmistakes, @fixmistakes, or $fixmistakes, or asks to fix mistakes identified in prior work. Respect an explicit audit-only request and the original task's authorization boundaries.
+version: 1.1.0
+description: Repair substantiated mistakes from the assistant's latest self-review and verify the corrections. Use after the mistakes-corrective skill hands off an audit, when the user invokes /fixmistakes, @fixmistakes, or $fixmistakes, or asks to fix mistakes identified in prior work. Respect an explicit audit-only request and the original task's authorization boundaries.
 ---
 
 # Fix Mistakes
@@ -12,7 +12,7 @@ Turn an evidence-based audit into completed corrections. Fix what is demonstrabl
 
 ## Use the audit and existing authorization
 
-Read the latest mistakes report and the underlying request, decisions, artifacts, and tool results. Carry forward each finding's identity, evidence, correction, and original task scope. If there is no audit, reconstruct a focused finding from the supplied evidence; do not call mistakes recursively.
+Read the latest mistakes report and the underlying request, decisions, artifacts, and tool results. Carry forward each finding's identity, evidence, correction, and original task scope. If there is no audit, reconstruct a focused finding from the supplied evidence; do not call mistakes-corrective recursively.
 
 Check the current state before changing anything. Classify a finding as already corrected when fresh evidence proves it. Treat uncertainty, accurately disclosed limitations, and preferences as such; do not invent repairs for them.
 
@@ -31,4 +31,4 @@ This workflow authorizes routine corrections within the user's original task and
 
 Report each finding as **fixed and verified**, **already corrected**, or **blocked**. Include what changed and the evidence needed to assess it. For a blocker, give the exact missing capability or authorization and one next step. Describe process improvements as prevention, not as a retroactive correction of past events.
 
-Finish with the corrected deliverable or answer, affected links, and any material verification limits. Do not end with another promise to fix findings that are already authorized and feasible. Do not invoke mistakes again automatically; avoid review-repair loops.
+Finish with the corrected deliverable or answer, affected links, and any material verification limits. Do not end with another promise to fix findings that are already authorized and feasible. Do not invoke mistakes-corrective again automatically; avoid review-repair loops.

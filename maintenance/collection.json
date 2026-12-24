@@ -67,6 +67,16 @@
       "suites": []
     },
     {
+      "id": "airtable-deliverables-fyi-tables",
+      "path": "airtable-deliverables-fyi-tables",
+      "baseline_tree_sha": "3c98dc8aa792c8d7436b511aa0685d96fdb2a8d7",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
       "id": "airtable-experience-lab",
       "path": "airtable-experience-lab",
       "baseline_tree_sha": "3f52f2198654a65571733ab8040959a06fe7d721",
@@ -398,6 +408,16 @@
       "id": "canvas-design",
       "path": "canvas-design",
       "baseline_tree_sha": "634e7c21ebbe7ef0ea22e79c0fb8f48d6af16a27",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "check-the-real-outcome",
+      "path": "check-the-real-outcome",
+      "baseline_tree_sha": null,
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -807,6 +827,16 @@
       "suites": []
     },
     {
+      "id": "count-by-iterating",
+      "path": "count-by-iterating",
+      "baseline_tree_sha": null,
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
       "id": "course-completion-certificate",
       "path": "course-completion-certificate",
       "baseline_tree_sha": "2c000dde9e9fb32c6d3facbbb9e5f46b752462d6",
@@ -890,6 +920,16 @@
       "id": "doc-coauthoring",
       "path": "doc-coauthoring",
       "baseline_tree_sha": "4c873f51daafc043ae255d3ad70d604cf59f7edd",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "draft-in-better-format",
+      "path": "draft-in-better-format",
+      "baseline_tree_sha": null,
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -992,7 +1032,7 @@
       "id": "find-fix-mistakes:fixmistakes",
       "path": "plugins/find-fix-mistakes/skills/fixmistakes",
       "readme_path": "plugins/find-fix-mistakes/README.md",
-      "baseline_tree_sha": "0a750cdec8b104076638b0c2b45e5dff12cf09b6",
+      "baseline_tree_sha": "5396fa730dff34c6a11e728277e85233c92a312d",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1000,10 +1040,10 @@
       "suites": []
     },
     {
-      "id": "find-fix-mistakes:mistakes",
-      "path": "plugins/find-fix-mistakes/skills/mistakes",
+      "id": "find-fix-mistakes:mistakes-corrective",
+      "path": "plugins/find-fix-mistakes/skills/mistakes-corrective",
       "readme_path": "plugins/find-fix-mistakes/README.md",
-      "baseline_tree_sha": "02b4ecfb4e65f809c6358e56d345c4463843f7ea",
+      "baseline_tree_sha": "a41dcbc39a1e8aabc36c26401c7d6baf0dae24f1",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1054,6 +1094,16 @@
       "id": "frontend-design",
       "path": "frontend-design",
       "baseline_tree_sha": "502e5e8568a12214de4158eb6beb93490d3f22fa",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "full-table-before-bulk-dedupe",
+      "path": "full-table-before-bulk-dedupe",
+      "baseline_tree_sha": null,
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1333,9 +1383,9 @@
       "suites": []
     },
     {
-      "id": "mistakes",
-      "path": "mistakes",
-      "baseline_tree_sha": "2b2bda41ba0ef2e51f546bee86cc59f875f4ac26",
+      "id": "mistakes-diagnostic",
+      "path": "mistakes-diagnostic",
+      "baseline_tree_sha": "46f38901c26dcd4572ca9f293c886acb4aef85ab",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1643,9 +1693,19 @@
       "suites": []
     },
     {
-      "id": "rubric",
-      "path": "rubric",
-      "baseline_tree_sha": "901549204a14a706d183ef29db0e9feb42ce0d37",
+      "id": "rubric-evaluative",
+      "path": "rubric-evaluative",
+      "baseline_tree_sha": "10cd687cc79e2256733b71558d3619165fed8862",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "rubric-iterative",
+      "path": "rubric-iterative",
+      "baseline_tree_sha": "5ebb55e12090c77b47c07f4f8cbc7004db3fc20a",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1776,6 +1836,16 @@
       "suites": []
     },
     {
+      "id": "task-check",
+      "path": "task-check",
+      "baseline_tree_sha": null,
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
       "id": "task-hygiene",
       "path": "task-hygiene",
       "baseline_tree_sha": "cae3fad4fa08b8f578ed477d9dce5e97abc1e0d0",
@@ -1819,6 +1889,16 @@
       "id": "thermo-nuclear-code-quality-review",
       "path": "thermo-nuclear-code-quality-review",
       "baseline_tree_sha": "d9c8935dd560b3b6f5941247d04a1843f8c7cc35",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "todays-focus",
+      "path": "todays-focus",
+      "baseline_tree_sha": null,
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -1936,6 +2016,16 @@
       "suites": []
     },
     {
+      "id": "user-framing-charity",
+      "path": "user-framing-charity",
+      "baseline_tree_sha": null,
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
       "id": "using-git-worktrees",
       "path": "using-git-worktrees",
       "baseline_tree_sha": "498fa0b0e2a9b6e8bd3ec11dffd1e2229cd70130",
@@ -2029,6 +2119,16 @@
       "id": "week-in-rewind",
       "path": "week-in-rewind",
       "baseline_tree_sha": "4446fda4ad78258204af11846813ee5b7d03f27d",
+      "maintainer": "RachaelQuisel",
+      "compatibility_status": "unverified",
+      "supported_environments": [],
+      "last_behavior_verified_at": null,
+      "suites": []
+    },
+    {
+      "id": "what-now",
+      "path": "what-now",
+      "baseline_tree_sha": null,
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],
@@ -2149,7 +2249,7 @@
       "id": "zite-prompt:zite-prompt",
       "path": "plugins/zite-prompt/skills/zite-prompt",
       "readme_path": "plugins/zite-prompt/README.md",
-      "baseline_tree_sha": "86f35c5035e898429b059ded0a13ffaef14fcebc",
+      "baseline_tree_sha": "b961fd45a314c7dec9193c8827fc364ed67c101e",
       "maintainer": "RachaelQuisel",
       "compatibility_status": "unverified",
       "supported_environments": [],

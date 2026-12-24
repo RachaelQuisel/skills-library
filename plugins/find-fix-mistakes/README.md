@@ -11,10 +11,10 @@ claude plugin install find-fix-mistakes@rachael-quisel-skills
 
 ## Included skills
 
-- **Mistakes** reviews the request, evidence, actions, and claimed results. It hands substantiated findings to the bundled Fix Mistakes skill in the same turn.
+- **Mistakes: corrective** (`mistakes-corrective`) reviews the request, evidence, actions, and claimed results. It hands substantiated findings to the bundled Fix Mistakes skill in the same turn.
 - **Fix Mistakes** corrects authorized errors, verifies the saved result, and reports each finding as fixed and verified, already corrected, or blocked.
 
-Invoke Mistakes to run the complete workflow. Ask for an audit only when you want findings without changes. Invoke Fix Mistakes directly when an audit already exists. Hosts expose their own skill or plugin pickers; typing a slash command alone does not establish that a plugin is installed.
+Invoke `mistakes-corrective` to run the complete workflow. Ask for an audit only when you want findings without changes. Invoke Fix Mistakes directly when an audit already exists. Hosts expose their own skill or plugin pickers; typing a slash command alone does not establish that a plugin is installed.
 
 Explicit user instructions take precedence. Repairs stay within the original task and existing authorization. The two skills preserve unrelated work, distinguish uncertainty from error, and avoid recursive review-repair loops.
 
@@ -31,7 +31,7 @@ Official packaging instructions: https://developers.openai.com/plugins/build/plu
 
 ## Source and releases
 
-Version: **1.0.4**. This folder is the canonical source for the complete plugin: both skills, their interface files, all three manifests, the icon, and the privacy guide. [Open the source on GitHub](https://github.com/RachaelQuisel/skills-library/tree/main/plugins/find-fix-mistakes). The package is available in the public repository.
+Version: **1.1.0**. This folder is the canonical source for the complete plugin: both skills, their interface files, all three manifests, the icon, and the privacy guide. [Open the source on GitHub](https://github.com/RachaelQuisel/skills-library/tree/main/plugins/find-fix-mistakes). The package is available in the public repository.
 
 Edit this source first. Keep the package and both skill versions together in the repository's `release-registry.json`, run the release and maintenance checks, and update the existing built plugin from this folder. Compare the saved archive with the source before marking the release synchronized. Update the existing catalog entry rather than adding a duplicate.
 
