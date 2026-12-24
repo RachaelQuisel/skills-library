@@ -2,7 +2,7 @@
   "interface": {
     "displayName": "Find & Fix Mistakes",
     "shortDescription": "Find and fix mistakes",
-    "longDescription": "Review the assistant\u2019s work against your request and the evidence. Mistakes passes confirmed errors to Fix Mistakes. Fix Mistakes makes corrections within your original request and permissions. It then checks each correction. You can ask for a review without changes. Correct work stays intact.",
+    "longDescription": "Review the assistant’s work against your request and the evidence. Mistakes passes confirmed errors to Fix Mistakes. Fix Mistakes makes corrections within your original request and permissions. It then checks each correction. You can ask for a review without changes. Correct work stays intact.",
     "developerName": "Rachael Quisel",
     "category": "Productivity",
     "capabilities": [
@@ -20,8 +20,8 @@
     "logo": "./assets/find-fix-mistakes.png"
   },
   "name": "find-fix-mistakes",
-  "version": "1.0.4",
-  "description": "Find and fix mistakes in the assistant\u2019s work, then check the corrections.",
+  "version": "1.1.0",
+  "description": "Find and fix mistakes in the assistant’s work, then check the corrections.",
   "author": {
     "name": "Rachael Quisel"
   },

@@ -95,7 +95,7 @@
     {
       "name": "zite-prompt",
       "root": "plugins/zite-prompt",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "manifests": [
         "plugins/zite-prompt/plugin.json",
         "plugins/zite-prompt/.claude-plugin/plugin.json",
@@ -108,14 +108,14 @@
     {
       "name": "find-fix-mistakes",
       "root": "plugins/find-fix-mistakes",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "manifests": [
         "plugins/find-fix-mistakes/plugin.json",
         "plugins/find-fix-mistakes/.claude-plugin/plugin.json",
         "plugins/find-fix-mistakes/.codex-plugin/plugin.json"
       ],
       "skills": [
-        "plugins/find-fix-mistakes/skills/mistakes/SKILL.md",
+        "plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md",
         "plugins/find-fix-mistakes/skills/fixmistakes/SKILL.md"
       ]
     },
@@ -201,6 +201,13 @@
       "sha256": "9e08a6ffc9035961ce8111e0f7d0c3e0fe43c7e11bd912a1ade6951bb4ee47d0",
       "source": "airtable-cli/SKILL.md",
       "guide": "airtable-cli/README.md"
+    },
+    {
+      "path": "airtable-deliverables-fyi-tables/SKILL.md",
+      "version": "1.0.2",
+      "sha256": "c05592a619fed92d90e11864993322641d96d7530dcc941bd4bff4fc12111fae",
+      "source": "airtable-deliverables-fyi-tables/SKILL.md",
+      "guide": "airtable-deliverables-fyi-tables/README.md"
     },
     {
       "path": "airtable-experience-lab/SKILL.md",
@@ -385,6 +392,13 @@
       "guide": "canvas-design/README.md"
     },
     {
+      "path": "check-the-real-outcome/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "1d200c30c2f0a4cc16ab0ea88cb996a00a79cdaf29b7ca7f519e0cb7d6e8d54e",
+      "source": "check-the-real-outcome/SKILL.md",
+      "guide": "check-the-real-outcome/README.md"
+    },
+    {
       "path": "claude-api/SKILL.md",
       "version": "1.0.2",
       "sha256": "2a8f4d4498c76fc34cc74abc1b778f947fb60d9dce1b311ac5685997c13632b1",
@@ -462,6 +476,13 @@
       "guide": "context-awareness/README.md"
     },
     {
+      "path": "count-by-iterating/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "0aa3b54c982731b232701515fbf7f99fcad6c7fc4ee5269f9b29fbf4bdfb57a6",
+      "source": "count-by-iterating/SKILL.md",
+      "guide": "count-by-iterating/README.md"
+    },
+    {
       "path": "course-completion-certificate/SKILL.md",
       "version": "1.0.1",
       "sha256": "0ec51696465e87c2691ec5f698e095839b816c2f59a4c133fb6fc4d1c74f697e",
@@ -532,9 +553,16 @@
       "guide": "docx/README.md"
     },
     {
-      "path": "execute-and-reconcile-pain-points/SKILL.md",
+      "path": "draft-in-better-format/SKILL.md",
       "version": "1.0.1",
-      "sha256": "6a40eca4920af9a547558cb8344500f74b3046192d89a2a52933ca449295cadf",
+      "sha256": "7f2adf1368ce39856e53e3d5eec97f4ecca5c80cd83b7b4f3638e3e7c530539e",
+      "source": "draft-in-better-format/SKILL.md",
+      "guide": "draft-in-better-format/README.md"
+    },
+    {
+      "path": "execute-and-reconcile-pain-points/SKILL.md",
+      "version": "1.0.2",
+      "sha256": "48378df8cd02711f35e1c7d5a5282645c34650dd6c30391de91f234b281a5e6c",
       "source": "execute-and-reconcile-pain-points/SKILL.md",
       "guide": "execute-and-reconcile-pain-points/README.md"
     },
@@ -614,6 +642,13 @@
       "sha256": "1e508c6b51a60100580b146f0cdae1f63a35593904c64a04560376c186bc978a",
       "source": "frontend-design/SKILL.md",
       "guide": "frontend-design/README.md"
+    },
+    {
+      "path": "full-table-before-bulk-dedupe/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "2cab19f7a4dab66e0b3e88c0f7a6f73fe284c9a1247008f1cbca5d8ab4963d53",
+      "source": "full-table-before-bulk-dedupe/SKILL.md",
+      "guide": "full-table-before-bulk-dedupe/README.md"
     },
     {
       "path": "git-guardrails-claude-code/SKILL.md",
@@ -742,11 +777,11 @@
       "guide": "micro-case-study/README.md"
     },
     {
-      "path": "mistakes/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "5235be37cf6822945530541764504373b8f906ab4bbe6dca420b0622e2e6cf5a",
-      "source": "mistakes/SKILL.md",
-      "guide": "mistakes/README.md"
+      "path": "mistakes-diagnostic/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "7fc143901b844312507a8221a3604532297c91415922fc678e7a7c2f18c38a8d",
+      "source": "mistakes-diagnostic/SKILL.md",
+      "guide": "mistakes-diagnostic/README.md"
     },
     {
       "path": "new-account/SKILL.md",
@@ -834,16 +869,16 @@
     },
     {
       "path": "plugins/find-fix-mistakes/skills/fixmistakes/SKILL.md",
-      "version": "1.0.4",
-      "sha256": "e2211ae9ffb8b4109d0103b0e9599e40eb634c0eb4cf4932b566c5580be25dd8",
+      "version": "1.1.0",
+      "sha256": "b45b9a30e1202af449ac8bd9801bbe3a85597469e781ddc4147cb7dd8bbb588c",
       "source": "plugins/find-fix-mistakes/skills/fixmistakes/SKILL.md",
       "guide": "plugins/find-fix-mistakes/README.md"
     },
     {
-      "path": "plugins/find-fix-mistakes/skills/mistakes/SKILL.md",
-      "version": "1.0.4",
-      "sha256": "8bcb7b46e4e1ef69b458a0c081ff51fe2fe48ec446fc80ed303751bf280cb005",
-      "source": "plugins/find-fix-mistakes/skills/mistakes/SKILL.md",
+      "path": "plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "5a24fdb457cc0551ee7c758f4c1e0aaabd5789296966f63f3f3a9f5996e40efd",
+      "source": "plugins/find-fix-mistakes/skills/mistakes-corrective/SKILL.md",
       "guide": "plugins/find-fix-mistakes/README.md"
     },
     {
@@ -869,8 +904,8 @@
     },
     {
       "path": "plugins/zite-prompt/skills/zite-prompt/SKILL.md",
-      "version": "1.3.1",
-      "sha256": "526504b7b4264a9cb8fdb90ae6be5002fcc537986d423469896783111fd4475b",
+      "version": "1.3.2",
+      "sha256": "ecd4b98e21da4595e20cc82953837363d2f56fbec4f25308c15894bb2d784fbb",
       "source": "plugins/zite-prompt/skills/zite-prompt/SKILL.md",
       "guide": "plugins/zite-prompt/skills/zite-prompt/README.md"
     },
@@ -1001,11 +1036,18 @@
       "guide": "review/README.md"
     },
     {
-      "path": "rubric/SKILL.md",
-      "version": "1.0.2",
-      "sha256": "6def21cfd87b684cb9584cf803e4f0dae8b204936efe74f4db4fde0318f1f98d",
-      "source": "rubric/SKILL.md",
-      "guide": "rubric/README.md"
+      "path": "rubric-evaluative/SKILL.md",
+      "version": "1.0.0",
+      "sha256": "b5fdbb61510affe35a700cd88884f10e14834a387d4b939f6a82263f73530f37",
+      "source": "rubric-evaluative/SKILL.md",
+      "guide": "rubric-evaluative/README.md"
+    },
+    {
+      "path": "rubric-iterative/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "cc696a68ef3efa5e37df423a51fec8d7eb635aef83aa4b2901b5e88c065c5f12",
+      "source": "rubric-iterative/SKILL.md",
+      "guide": "rubric-iterative/README.md"
     },
     {
       "path": "session-instincts-learner-local/SKILL.md",
@@ -1064,6 +1106,13 @@
       "guide": "systematic-debugging/README.md"
     },
     {
+      "path": "task-check/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "73b47c4a25ceacc3d77816f84699e9da74f50d593e1907a8450c03a44538b019",
+      "source": "task-check/SKILL.md",
+      "guide": "task-check/README.md"
+    },
+    {
       "path": "task-hygiene/SKILL.md",
       "version": "1.0.0",
       "sha256": "530ba28fedbc90f4bb547d8549e5450b7b44460bc68d6c89467098d6236ee320",
@@ -1097,6 +1146,13 @@
       "sha256": "e433f5c0f9655d1edcd77b0afc7eb6be25ef104cd26f7f3fbe2d753fc0f08249",
       "source": "thermo-nuclear-code-quality-review/SKILL.md",
       "guide": "thermo-nuclear-code-quality-review/README.md"
+    },
+    {
+      "path": "todays-focus/SKILL.md",
+      "version": "2.2.0",
+      "sha256": "cb2bd55afc620c1791582948f6edfdc28c326dfe01c4aa93cedb5d9a4b5070ea",
+      "source": "todays-focus/SKILL.md",
+      "guide": "todays-focus/README.md"
     },
     {
       "path": "token-check/SKILL.md",
@@ -1162,6 +1218,13 @@
       "guide": "update-projects/README.md"
     },
     {
+      "path": "user-framing-charity/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "527d787618c9045cfd71578d9d1a8aa22f709aa4c23209aa7fc8f773c785186a",
+      "source": "user-framing-charity/SKILL.md",
+      "guide": "user-framing-charity/README.md"
+    },
+    {
       "path": "using-git-worktrees/SKILL.md",
       "version": "1.0.1",
       "sha256": "3fa02e8833f297036993407cb4977ddfcc2bd0841d14c1c2396e3bc0b3b555a6",
@@ -1205,8 +1268,8 @@
     },
     {
       "path": "voice-align/SKILL.md",
-      "version": "1.0.1",
-      "sha256": "1ca8f6a6e063c5b8785030960a1fe9a882565482b9cda7004e03bdce2fd2f42e",
+      "version": "1.1.1",
+      "sha256": "7a2afcf9a8643bcfa07f40ebd0514d9d747cf36495791f2c8515188cd0496091",
       "source": "voice-align/SKILL.md",
       "guide": "voice-align/README.md"
     },
@@ -1468,6 +1531,13 @@
       "sha256": "7e7507d5d75c9bf7bddcc66351eabd0d736023c41bc2ae576ef15db328e32a99",
       "source": "week-in-rewind/SKILL.md",
       "guide": "week-in-rewind/README.md"
+    },
+    {
+      "path": "what-now/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "7c05555b9b80b11ce0f0b17698cde0731eccfa1699035e6fb4b98df2ce2c50c7",
+      "source": "what-now/SKILL.md",
+      "guide": "what-now/README.md"
     },
     {
       "path": "workflow-diagram/SKILL.md",
