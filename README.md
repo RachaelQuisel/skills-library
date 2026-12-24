@@ -84,7 +84,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 ## Skills in this repo
 
 <!-- skill-list:start -->
-This repo has 188 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
+This repo has 185 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
 
 ### Planning and requirements
 
@@ -146,9 +146,6 @@ This repo has 188 skills in top-level folders and 10 more inside `plugins`. Sele
 |---|---|
 | [`turn-off-ai-data-sharing`](turn-off-ai-data-sharing/SKILL.md) | AI accounts can come with settings that share more of your chats and files than you expect. This skill reviews accounts such as ChatGPT, Claude, and Gemini, then ranks the risky settings and shows you where to change each one. The agent doesn't change settings for you. For a client's account, the client needs to be the one signed in. |
 | [`vibe-safe`](vibe-safe/SKILL.md) | An agent can build a working endpoint, the address where an app receives requests, and leave out the check on who's allowed in. This skill has the agent add sign-in checks, permission checks, request limits, and input checks while writing the code. Error messages also leave out details that could help an attacker. |
-| [`vibe-safe-auth`](vibe-safe-auth/SKILL.md) | A login page can work perfectly and still store passwords unsafely or let someone guess passwords all day. This skill gives the agent security rules for sign-in, sign-up, and password resets, including protected passwords, limited login attempts, and error messages that don't reveal who has an account. Use this skill before the agent writes any login code. |
-| [`vibe-safe-errors`](vibe-safe-errors/SKILL.md) | An app's error message can show a stranger your file paths or database details. This skill has the agent save the full error in a private log and show the user a short, generic message instead. Use this skill when you're adding error handling to an app. |
-| [`vibe-safe-upload`](vibe-safe-upload/SKILL.md) | A harmful file can be renamed to look like an ordinary photo when somebody uploads the file to your app. This skill has the agent check the real file type, limit the file size, and store uploads in private storage with random names. Use this skill when you're building image or document uploads. |
 
 ### Airtable
 
