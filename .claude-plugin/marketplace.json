@@ -28,7 +28,7 @@
       "source": "./plugins/zite-prompt",
       "category": "development",
       "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/zite-prompt",
-      "version": "1.3.1"
+      "version": "1.3.2"
     },
     {
       "name": "automation-catalog",
@@ -285,7 +285,7 @@
       "source": "./plugins/find-fix-mistakes",
       "category": "productivity",
       "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/find-fix-mistakes",
-      "version": "1.0.4"
+      "version": "1.1.0"
     },
     {
       "name": "independent-check",
@@ -294,6 +294,29 @@
       "category": "productivity",
       "homepage": "https://github.com/RachaelQuisel/skills-library/tree/main/plugins/independent-check",
       "version": "1.0.0"
+    },
+    {
+      "name": "rule-gates",
+      "description": "Five working rules that check themselves: Zite verify-before-publish, review before --apply, a rubric before client-data changes, tests first, and checking a reviewer's claims. Skills hold each procedure; hooks refuse the step when the session shows it was skipped.",
+      "source": {
+        "source": "github",
+        "repo": "RachaelQuisel/rule-gates"
+      },
+      "category": "development",
+      "homepage": "https://github.com/RachaelQuisel/rule-gates",
+      "version": "1.0.0"
+    },
+    {
+      "name": "training-video",
+      "description": "Make a narrated walk-through video of any web app. Real screenshots, a highlight on each button, captions, and a friendly voice, checked before delivery.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/RachaelQuisel/training-videos.git",
+        "path": "plugins/training-video"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/RachaelQuisel/training-videos",
+      "version": "1.1.0"
     }
   ]
 }

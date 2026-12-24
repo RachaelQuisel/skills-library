@@ -1,14 +1,12 @@
 ---
 name: execute-and-reconcile-pain-points
-version: 1.0.1
-description: "Execute and reconcile pain points. Use when use this skill when approved implementation work also needs an update in the system that tracks the problem."
+version: 1.0.2
+description: "Complete approved work and update the records of the business problems it addresses. Use when approved implementation work also needs an update in the system that tracks the problem, such as a Pain Points table."
 ---
 
 # Execute and reconcile pain points
 
-## Purpose in plain English
-
-This skill helps you complete approved work and update the system that tracks the business problems it addresses.
+Complete approved work and update the records of the problems it addresses. A pain point is a documented problem that someone needs resolved.
 
 ## How to explain the result
 
@@ -17,7 +15,6 @@ For a client-facing explanation, use ordinary words and the requested format. Ex
 ## Following the process
 
 Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
-
 
 ## Inputs
 
@@ -28,7 +25,7 @@ Use the process below. Preserve its conditions, commands, checks, and approval r
 
 ## Workflow
 
-1. The assistant identifies the correct project and reads its live schema and status options.
+1. The assistant identifies the correct project and reads its current fields and status options.
 2. It matches the work to specific issue records.
 3. It saves the current implementation state and record values before making changes.
 4. It completes the approved work and gathers evidence of the result.
@@ -39,13 +36,24 @@ Use the process below. Preserve its conditions, commands, checks, and approval r
 
 The assistant preserves the original problem description and completion requirements unless changes to them were explicitly requested. It appends progress notes without replacing earlier entries. It does not invent time spent.
 
-## Required decisions
+## Save and compare the records
 
-Save before-state, exact intended writes, and post-write snapshots. Use stable field IDs where available. Preserve original descriptions, completion criteria, and unapproved time values. Check for concurrent edits immediately before writing. Compare snapshots using `python3 scripts/verify_reconciliation.py --before before.json --after after.json --manifest manifest.json`. Read [the artifact templates](references/artifact-templates.md) for JSON shapes. A PASS verifies supplied snapshots, not operational delivery.
+- Save the records before the change, the exact changes you intend to make and the records after the change.
+- Use field IDs where they are available.
+- Do not change time values without approval.
+- Check whether someone else edited a record immediately before you write to it.
+- Compare the saved records with this command:
+
+```bash
+python3 scripts/verify_reconciliation.py --before before.json --after after.json --manifest manifest.json
+```
+
+- Read [the artifact templates](references/artifact-templates.md) for the file formats.
+- A PASS result means that the saved records match the intended changes. It does not prove that the work solved the problem.
 
 ## Output
 
-- A saved before-state and an exact update manifest.
+- The saved records from before the change and the exact update manifest.
 - Evidence supporting each status decision.
 - A verification result for the changed records.
 - A change log with any unfinished requirements.

@@ -1,6 +1,6 @@
 ---
 name: zite-prompt
-version: 1.3.1
+version: 1.3.2
 description: "Create lean, paste-ready prompts for Zite. Use whenever the user asks what to tell Zite, asks for a Zite prompt, wants a Zite prompt shortened or corrected, or is stepping through a Zite build by pasting prompts into Zite. Keep expensive Zite usage focused on implementation: resolve research, codebase questions, schema details, conflicts, and known IDs outside Zite first, and ask the user when a genuine product decision or missing fact remains."
 ---
 
@@ -188,7 +188,6 @@ Before returning the prompt, verify:
 - Every staff action names the Airtable table and fields it saves to.
 - No "read-only" or "never write to Airtable" line, unless the user asked for one. Synced tables and computed fields are named as display-only.
 - A new app's first prompt lists the people tables, name fields, name automations, fields the app cannot save, status definitions, and test record. Name sections that do not apply are deleted.
-- A page for members, applicants, contractors, or the public limits records about a person to the signed-in person's own. Shared content lists for everyone. The limit has no toggle.
 - Saved Zite context is not repeated unnecessarily.
 - Deferred work is not mixed into the current step.
 - The user can paste the prompt into Zite without editing.
