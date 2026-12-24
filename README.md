@@ -84,7 +84,7 @@ claude plugin install zite-prompt@rachael-quisel-skills
 ## Skills in this repo
 
 <!-- skill-list:start -->
-This repo has 188 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
+This repo has 187 skills in top-level folders and 10 more inside `plugins`. Select a name to open the skill's `SKILL.md` file.
 
 ### Planning and requirements
 
@@ -262,7 +262,6 @@ This repo has 188 skills in top-level folders and 10 more inside `plugins`. Sele
 | [`proper-grammar`](proper-grammar/SKILL.md) | Agents love to add a comma where one doesn't belong, and that comma makes a client recap read like AI wrote the recap. This skill turns "I read the file, and updated the field" into "I read the file and updated the field." The rest of your wording stays the same. |
 | [`rachael-work-voice`](rachael-work-voice/SKILL.md) | Asking a client to change a habit can come across as a complaint, even when you mean well. This skill drafts client and staff messages the way Rachael writes them, with a focus on the reader, a question instead of an announcement, and honest estimates. You'll get a draft to review before anything is sent. |
 | [`voice-align`](voice-align/SKILL.md) | An agent's first draft can bury the point under jargon, filler, and a summary that repeats everything. This skill rewrites the draft in short, plain sentences and keeps the facts the same. Use this skill for client updates, process documents, and automation explanations. For writing that sounds like Rachael, add the humanizing skill. |
-| [`work-voice`](work-voice/SKILL.md) | Some work messages are hard to word, especially when a project is late or there's been a mix-up. This skill drafts or revises the message with clear options, honest estimates, and a specific next step. The agent won't invent praise, blame, or promises. You'll get a draft to review before anything is sent. |
 | [`xray-team-voice-shifter-local`](xray-team-voice-shifter-local/SKILL.md) | Internal Slack updates can come out sounding like a formal client email. This skill rewrites a message the way XRAY's engineers talk to each other, with short sentences, direct questions, and a little dry humor. The agent starts with the point and keeps the real technical terms. Save this skill for internal messages, not client messages. |
 
 ### Design, video, and social media
