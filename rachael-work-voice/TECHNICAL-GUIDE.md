@@ -1,5 +1,21 @@
 # rachael-work-voice
 
+## Trigger
+
+I use this skill to draft direct, considerate work messages. The reader should understand the request and what happens next without having to interpret vague language.
+
+## Try it with a fictional example
+
+Once the source skill is installed and configured, use a request like this:
+
+```text
+Use the rachael-work-voice skill to draft a fictional project update. Explain that the delivery estimate depends on receiving the sample data. Ask when the data will be available.
+```
+
+## Limits
+
+Drafting does not authorize sending.
+
 <!-- skill-maintenance:start -->
 ## Maintenance
 
